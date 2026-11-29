@@ -140,15 +140,20 @@ def official_gate_destinations(gate):
     return out
 
 
-def exit_name_and_desc(gate_name, dests, name_max=80):
-    """Concise stop_name; longer official landmark lists go in stop_desc."""
+def exit_name_and_desc(gate_name, dests):
+    """MBTA-style entrance name: '{gate} | {dest, dest, ...}'.
+
+    In the official MBTA GTFS (cdn.mbta.com/MBTA_GTFS.zip, retrieved
+    29 Nov 2026), numbered entrances put the exit number and the
+    destinations in stop_name, separated by ' | ', and copy the same
+    string into stop_desc. stop_code and platform_code are empty.
+    Multiple destinations are joined with ', ' and are not truncated
+    (e.g. '1 | Atlantic Ave, Dewey Sq, Summer St').
+    """
     if not dests:
-        return f"Exit {gate_name}", ""
-    full = ", ".join(dests)
-    long_name = f"Exit {gate_name} – {full}"
-    if len(long_name) <= name_max:
-        return long_name, (full if len(dests) > 1 else "")
-    return f"Exit {gate_name} – {dests[0]}", full
+        return gate_name, ""
+    label = f"{gate_name} | {', '.join(dests)}"
+    return label, label
 
 
 

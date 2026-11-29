@@ -55,120 +55,120 @@ L9_KASHIGAON,,Kashigaon,,19.277635,72.880243,0,,,
 L3_ARYJ,ARYJ,Aarey JVLR,,19.131010,72.884255,1,,1,
 L3_ARYJ_SB,,Aarey JVLR Platform No. 1,,19.131046,72.884197,0,L3_ARYJ,1,1
 L3_ARYJ_NB,,Aarey JVLR Platform No. 2,,19.131046,72.884197,0,L3_ARYJ,1,2
-L3_ARYJ_E_A1B1,,"Exit A1/B1 – Powai, Seepz","Powai, Seepz",19.130600,72.884272,2,L3_ARYJ,1,
+L3_ARYJ_E_A1B1,,"A1/B1 | Powai, Seepz","A1/B1 | Powai, Seepz",19.130600,72.884272,2,L3_ARYJ,1,
 L3_SEPZ,SEPZ,SEEPZ,,19.125780,72.873447,1,,1,
 L3_SEPZ_SB,,SEEPZ Platform No. 1,,19.125290,72.873270,0,L3_SEPZ,1,1
 L3_SEPZ_NB,,SEEPZ Platform No. 2,,19.125290,72.873270,0,L3_SEPZ,1,2
-L3_SEPZ_E_A1,,"Exit A1 – SEEPZ Gate No.1, To MIDC Andheri","SEEPZ Gate No.1, To MIDC Andheri",19.124677,72.872841,2,L3_SEPZ,1,
-L3_SEPZ_E_A2,,"Exit A2 – SEEPZ Bus Depot, JVLR Road","SEEPZ Bus Depot, JVLR Road",19.125773,72.873261,2,L3_SEPZ,1,
-L3_SEPZ_E_B1,,"Exit B1 – SEEPZ Gate No.3, MIDC Central Road","SEEPZ Gate No.3, MIDC Central Road",19.126611,72.874208,2,L3_SEPZ,2,
-L3_SEPZ_E_B2,,"Exit B2 – MIDC Central Road, Power System Operation Corporation","MIDC Central Road, Power System Operation Corporation",19.125824,72.873643,2,L3_SEPZ,2,
+L3_SEPZ_E_A1,,"A1 | SEEPZ Gate No.1, To MIDC Andheri","A1 | SEEPZ Gate No.1, To MIDC Andheri",19.124677,72.872841,2,L3_SEPZ,1,
+L3_SEPZ_E_A2,,"A2 | SEEPZ Bus Depot, JVLR Road","A2 | SEEPZ Bus Depot, JVLR Road",19.125773,72.873261,2,L3_SEPZ,1,
+L3_SEPZ_E_B1,,"B1 | SEEPZ Gate No.3, MIDC Central Road","B1 | SEEPZ Gate No.3, MIDC Central Road",19.126611,72.874208,2,L3_SEPZ,2,
+L3_SEPZ_E_B2,,"B2 | MIDC Central Road, Power System Operation Corporation","B2 | MIDC Central Road, Power System Operation Corporation",19.125824,72.873643,2,L3_SEPZ,2,
 L3_MIDC,MIDC,MIDC-Andheri,,19.117303,72.873820,1,,1,
 L3_MIDC_SB,,MIDC-Andheri Platform No. 1,,19.117287,72.874205,0,L3_MIDC,1,1
 L3_MIDC_NB,,MIDC-Andheri Platform No. 2,,19.117287,72.874205,0,L3_MIDC,1,2
-L3_MIDC_E_A1,,"Exit A1 – Road No.16, Seepz","Road No.16, Seepz",19.117519,72.873421,2,L3_MIDC,1,
-L3_MIDC_E_A2,,Exit A2 – Marol Gaon,,19.117519,72.873421,2,L3_MIDC,2,
-L3_MIDC_E_B1,,"Exit B1 – E. S. I. C, Akurti Center","E. S. I. C, Akurti Center",19.117553,72.872935,2,L3_MIDC,2,
-L3_MIDC_E_B2,,"Exit B2 – Road No.16, Seepz","Road No.16, Seepz",19.117266,72.873348,2,L3_MIDC,2,
+L3_MIDC_E_A1,,"A1 | Road No.16, Seepz","A1 | Road No.16, Seepz",19.117519,72.873421,2,L3_MIDC,1,
+L3_MIDC_E_A2,,A2 | Marol Gaon,A2 | Marol Gaon,19.117519,72.873421,2,L3_MIDC,2,
+L3_MIDC_E_B1,,"B1 | E. S. I. C, Akurti Center","B1 | E. S. I. C, Akurti Center",19.117553,72.872935,2,L3_MIDC,2,
+L3_MIDC_E_B2,,"B2 | Road No.16, Seepz","B2 | Road No.16, Seepz",19.117266,72.873348,2,L3_MIDC,2,
 L3_MNK,MNK,Marol Naka,,19.108436,72.878579,1,,0,
 L3_MNK_SB,,Marol Naka Platform No. 1,,19.108276,72.878694,0,L3_MNK,0,1
 L3_MNK_NB,,Marol Naka Platform No. 2,,19.108276,72.878694,0,L3_MNK,0,2
-L3_MNK_E_A1,,"Exit A1 – Metro Blue Line. Marol Station, Andheri - Kurla Road","Metro Blue Line. Marol Station, Andheri - Kurla Road",19.108325,72.878618,2,L3_MNK,2,
-L3_MNK_E_A2,,"Exit A2 – Andheri - Kurla Road, International Airport","Andheri - Kurla Road, International Airport",19.108436,72.878289,2,L3_MNK,2,
-L3_MNK_E_B1,,"Exit B1 – Metro Blue Line. Marol Station, Pearl Academy","Metro Blue Line. Marol Station, Pearl Academy",19.108674,72.878665,2,L3_MNK,2,
-L3_MNK_E_B2,,"Exit B2 – Marol Fire Brigade, Marol - Marushil Road","Marol Fire Brigade, Marol - Marushil Road",19.108754,72.878286,2,L3_MNK,2,
+L3_MNK_E_A1,,"A1 | Metro Blue Line. Marol Station, Andheri - Kurla Road","A1 | Metro Blue Line. Marol Station, Andheri - Kurla Road",19.108325,72.878618,2,L3_MNK,2,
+L3_MNK_E_A2,,"A2 | Andheri - Kurla Road, International Airport","A2 | Andheri - Kurla Road, International Airport",19.108436,72.878289,2,L3_MNK,2,
+L3_MNK_E_B1,,"B1 | Metro Blue Line. Marol Station, Pearl Academy","B1 | Metro Blue Line. Marol Station, Pearl Academy",19.108674,72.878665,2,L3_MNK,2,
+L3_MNK_E_B2,,"B2 | Marol Fire Brigade, Marol - Marushil Road","B2 | Marol Fire Brigade, Marol - Marushil Road",19.108754,72.878286,2,L3_MNK,2,
 L3_CSIA,CSIA,CSMI-Airport - T2,,19.102274,72.874413,1,,0,
 L3_CSIA_SB,,CSMI-Airport - T2 Platform No. 1,,19.102157,72.873666,0,L3_CSIA,0,1
 L3_CSIA_NB,,CSMI-Airport - T2 Platform No. 2,,19.102157,72.873666,0,L3_CSIA,0,2
-L3_CSIA_E_A1,,"Exit A1 – Sahar Cargo, Chhatrapati Shivaji Maharaj International Airport-T2","Sahar Cargo, Chhatrapati Shivaji Maharaj International Airport-T2",19.101761,72.874611,2,L3_CSIA,2,
-L3_CSIA_E_A2,,"Exit A2 – Sahar Cargo, Chhatrapati Shivaji Maharaj International Airport-T2","Sahar Cargo, Chhatrapati Shivaji Maharaj International Airport-T2",19.101993,72.873619,2,L3_CSIA,2,
+L3_CSIA_E_A1,,"A1 | Sahar Cargo, Chhatrapati Shivaji Maharaj International Airport-T2","A1 | Sahar Cargo, Chhatrapati Shivaji Maharaj International Airport-T2",19.101761,72.874611,2,L3_CSIA,2,
+L3_CSIA_E_A2,,"A2 | Sahar Cargo, Chhatrapati Shivaji Maharaj International Airport-T2","A2 | Sahar Cargo, Chhatrapati Shivaji Maharaj International Airport-T2",19.101993,72.873619,2,L3_CSIA,2,
 L3_SHRR,SHRR,Sahar Road,,19.102196,72.865299,1,,0,
 L3_SHRR_SB,,Sahar Road Platform No. 1,,19.102056,72.864711,0,L3_SHRR,0,1
 L3_SHRR_NB,,Sahar Road Platform No. 2,,19.102056,72.864711,0,L3_SHRR,0,2
-L3_SHRR_E_A1,,"Exit A1 – Western Express Highway, Marol","Western Express Highway, Marol",19.102111,72.866184,2,L3_SHRR,2,
-L3_SHRR_E_A2,,"Exit A2 – Sahar Village, Sahar Cargo","Sahar Village, Sahar Cargo",19.102913,72.865139,2,L3_SHRR,2,
-L3_SHRR_E_A3,,"Exit A3 – Sahar Village, Sahar Cargo","Sahar Village, Sahar Cargo",19.102929,72.865537,2,L3_SHRR,2,
-L3_SHRR_E_A4,,"Exit A4 – Sahar Village, Chakala [J.B Nagar]","Sahar Village, Chakala [J.B Nagar]",19.102661,72.865530,2,L3_SHRR,2,
-L3_SHRR_E_A5,,"Exit A5 – Sahar Village, Chakala [J.B Nagar]","Sahar Village, Chakala [J.B Nagar]",19.102644,72.865131,2,L3_SHRR,2,
-L3_SHRR_E_B1,,"Exit B1 – Sahar Cargo, Chakala [J.B Nagar]","Sahar Cargo, Chakala [J.B Nagar]",19.102654,72.865548,2,L3_SHRR,2,
+L3_SHRR_E_A1,,"A1 | Western Express Highway, Marol","A1 | Western Express Highway, Marol",19.102111,72.866184,2,L3_SHRR,2,
+L3_SHRR_E_A2,,"A2 | Sahar Village, Sahar Cargo","A2 | Sahar Village, Sahar Cargo",19.102913,72.865139,2,L3_SHRR,2,
+L3_SHRR_E_A3,,"A3 | Sahar Village, Sahar Cargo","A3 | Sahar Village, Sahar Cargo",19.102929,72.865537,2,L3_SHRR,2,
+L3_SHRR_E_A4,,"A4 | Sahar Village, Chakala [J.B Nagar]","A4 | Sahar Village, Chakala [J.B Nagar]",19.102661,72.865530,2,L3_SHRR,2,
+L3_SHRR_E_A5,,"A5 | Sahar Village, Chakala [J.B Nagar]","A5 | Sahar Village, Chakala [J.B Nagar]",19.102644,72.865131,2,L3_SHRR,2,
+L3_SHRR_E_B1,,"B1 | Sahar Cargo, Chakala [J.B Nagar]","B1 | Sahar Cargo, Chakala [J.B Nagar]",19.102654,72.865548,2,L3_SHRR,2,
 L3_CIAD,CIAD,CSMI Airport-T1,,19.093926,72.853447,1,,1,
 L3_CIAD_SB,,CSMI Airport-T1 Platform No. 1,,19.093620,72.853081,0,L3_CIAD,1,1
 L3_CIAD_NB,,CSMI Airport-T1 Platform No. 2,,19.093620,72.853081,0,L3_CIAD,1,2
-L3_CIAD_E_A1,,Exit A1 – Western Express Highway,"Western Express Highway, Chhatrapati Shivaji Maharaj International Airport-T1",19.093523,72.853744,2,L3_CIAD,1,
-L3_CIAD_E_B1,,"Exit B1 – Milan Flyover, Vile Parle Railway Station","Milan Flyover, Vile Parle Railway Station",19.095607,72.852099,2,L3_CIAD,1,
+L3_CIAD_E_A1,,"A1 | Western Express Highway, Chhatrapati Shivaji Maharaj International Airport-T1","A1 | Western Express Highway, Chhatrapati Shivaji Maharaj International Airport-T1",19.093523,72.853744,2,L3_CIAD,1,
+L3_CIAD_E_B1,,"B1 | Milan Flyover, Vile Parle Railway Station","B1 | Milan Flyover, Vile Parle Railway Station",19.095607,72.852099,2,L3_CIAD,1,
 L3_STZM,STZM,Santacruz Metro,,19.078528,72.847181,1,,1,
 L3_STZM_SB,,Santacruz Metro Platform No. 1,,19.078737,72.847139,0,L3_STZM,1,1
 L3_STZM_NB,,Santacruz Metro Platform No. 2,,19.078737,72.847139,0,L3_STZM,1,2
-L3_STZM_E_A2,,"Exit A2 – Hanuman Tekdi, Maratha Colony","Hanuman Tekdi, Maratha Colony",19.077721,72.846594,2,L3_STZM,2,
-L3_STZM_E_B1,,"Exit B1 – Vakola, Kalina Military Campus","Vakola, Kalina Military Campus",19.079873,72.847193,2,L3_STZM,1,
-L3_STZM_E_B2,,"Exit B2 – Santacruz Railway Station, Sen Nagar","Santacruz Railway Station, Sen Nagar",19.079504,72.846625,2,L3_STZM,1,
+L3_STZM_E_A2,,"A2 | Hanuman Tekdi, Maratha Colony","A2 | Hanuman Tekdi, Maratha Colony",19.077721,72.846594,2,L3_STZM,2,
+L3_STZM_E_B1,,"B1 | Vakola, Kalina Military Campus","B1 | Vakola, Kalina Military Campus",19.079873,72.847193,2,L3_STZM,1,
+L3_STZM_E_B2,,"B2 | Santacruz Railway Station, Sen Nagar","B2 | Santacruz Railway Station, Sen Nagar",19.079504,72.846625,2,L3_STZM,1,
 L3_VIDN,VIDN,Bandra Colony,,19.070103,72.849266,1,,1,
 L3_VIDN_SB,,Bandra Colony Platform No. 1,,19.069313,72.849840,0,L3_VIDN,1,1
 L3_VIDN_NB,,Bandra Colony Platform No. 2,,19.069313,72.849840,0,L3_VIDN,1,2
-L3_VIDN_E_A1,,"Exit A1 – Government Colony Bandra, I. E. S Junior College","Government Colony Bandra, I. E. S Junior College",19.069764,72.849452,2,L3_VIDN,2,
-L3_VIDN_E_A2,,"Exit A2 – University of Mumbai [Kalina University], Ascend International School","University of Mumbai [Kalina University], Ascend International School",19.069447,72.849989,2,L3_VIDN,2,
-L3_VIDN_E_B1,,"Exit B1 – Western Express Highway, Teacher's Colony","Western Express Highway, Teacher's Colony",19.070371,72.849107,2,L3_VIDN,2,
-L3_VIDN_E_B2,,"Exit B2 – University of Mumbai [Kalina University], Uttar Bhartiya Sangh","University of Mumbai [Kalina University], Uttar Bhartiya Sangh",19.070930,72.849170,2,L3_VIDN,1,
+L3_VIDN_E_A1,,"A1 | Government Colony Bandra, I. E. S Junior College","A1 | Government Colony Bandra, I. E. S Junior College",19.069764,72.849452,2,L3_VIDN,2,
+L3_VIDN_E_A2,,"A2 | University of Mumbai [Kalina University], Ascend International School","A2 | University of Mumbai [Kalina University], Ascend International School",19.069447,72.849989,2,L3_VIDN,2,
+L3_VIDN_E_B1,,"B1 | Western Express Highway, Teacher's Colony","B1 | Western Express Highway, Teacher's Colony",19.070371,72.849107,2,L3_VIDN,2,
+L3_VIDN_E_B2,,"B2 | University of Mumbai [Kalina University], Uttar Bhartiya Sangh","B2 | University of Mumbai [Kalina University], Uttar Bhartiya Sangh",19.070930,72.849170,2,L3_VIDN,1,
 L3_BDRM,BDRM,Bandra-Kurla Complex,,19.060216,72.854956,1,,1,
 L3_BDRM_SB,,Bandra-Kurla Complex Platform No. 3,,19.060234,72.854963,0,L3_BDRM,1,3
 L3_BDRM_NB,,Bandra-Kurla Complex Platform No. 2B,,19.060234,72.854963,0,L3_BDRM,1,2B
-L3_BDRM_E_A5,,Exit A5 – Bandra-Kurla Complex 'E' Block,"Bandra-Kurla Complex 'E' Block, Mumbai Metropolitian Region Development Authority[MMRDA]",19.058520,72.855365,2,L3_BDRM,2,
-L3_BDRM_E_A4,,"Exit A4 – ITO Junction, Family Court","ITO Junction, Family Court",19.059232,72.855302,2,L3_BDRM,1,
-L3_BDRM_E_A3,,"Exit A3 – ITO Junction, Kala Nagar","ITO Junction, Kala Nagar",19.059426,72.854842,2,L3_BDRM,1,
-L3_BDRM_E_B1,,"Exit B1 – Sant Dyaneshwar Nagar, Office of District Collector, Mumbai Surburban","Sant Dyaneshwar Nagar, Office of District Collector, Mumbai Surburban",19.061620,72.853844,2,L3_BDRM,1,
-L3_BDRM_E_A2,,"Exit A2 – Bharat Nagar, Asian Heart Institute","Bharat Nagar, Asian Heart Institute",19.059830,72.855375,2,L3_BDRM,2,
-L3_BDRM_E_A1,,"Exit A1 – Bandra-Kurla Complex 'E' Block, National Stock Exchange [NSE]","Bandra-Kurla Complex 'E' Block, National Stock Exchange [NSE]",19.059538,72.855765,2,L3_BDRM,2,
+L3_BDRM_E_A5,,"A5 | Bandra-Kurla Complex 'E' Block, Mumbai Metropolitian Region Development Authority[MMRDA]","A5 | Bandra-Kurla Complex 'E' Block, Mumbai Metropolitian Region Development Authority[MMRDA]",19.058520,72.855365,2,L3_BDRM,2,
+L3_BDRM_E_A4,,"A4 | ITO Junction, Family Court","A4 | ITO Junction, Family Court",19.059232,72.855302,2,L3_BDRM,1,
+L3_BDRM_E_A3,,"A3 | ITO Junction, Kala Nagar","A3 | ITO Junction, Kala Nagar",19.059426,72.854842,2,L3_BDRM,1,
+L3_BDRM_E_B1,,"B1 | Sant Dyaneshwar Nagar, Office of District Collector, Mumbai Surburban","B1 | Sant Dyaneshwar Nagar, Office of District Collector, Mumbai Surburban",19.061620,72.853844,2,L3_BDRM,1,
+L3_BDRM_E_A2,,"A2 | Bharat Nagar, Asian Heart Institute","A2 | Bharat Nagar, Asian Heart Institute",19.059830,72.855375,2,L3_BDRM,2,
+L3_BDRM_E_A1,,"A1 | Bandra-Kurla Complex 'E' Block, National Stock Exchange [NSE]","A1 | Bandra-Kurla Complex 'E' Block, National Stock Exchange [NSE]",19.059538,72.855765,2,L3_BDRM,2,
 L3_DHAV,DHAV,Dharavi,,19.046277,72.849952,1,,1,
 L3_DHAV_SB,,Dharavi Platform No. 1,,19.046152,72.849423,0,L3_DHAV,1,1
 L3_DHAV_NB,,Dharavi Platform No. 2,,19.046152,72.849423,0,L3_DHAV,1,2
-L3_DHAV_E_A2,,"Exit A2 – Dharavi 60 Feet Road, Khemkar Chowk","Dharavi 60 Feet Road, Khemkar Chowk",19.046304,72.849523,2,L3_DHAV,2,
-L3_DHAV_E_B2,,"Exit B2 – Leather Goods Market, Dharavi T Junction / Ganpatrao Tapase Chowk","Leather Goods Market, Dharavi T Junction / Ganpatrao Tapase Chowk",19.046577,72.850632,2,L3_DHAV,1,
-L3_DHAV_E_B1,,"Exit B1 – Sion Central Suburban Railway Station, Dharavi Bus Depot","Sion Central Suburban Railway Station, Dharavi Bus Depot",19.046302,72.851287,2,L3_DHAV,1,
-L3_DHAV_E_A1,,"Exit A1 – Dharavi 60 Feet Road, Sion Hospital & Medical College","Dharavi 60 Feet Road, Sion Hospital & Medical College",19.046018,72.849367,2,L3_DHAV,1,
+L3_DHAV_E_A2,,"A2 | Dharavi 60 Feet Road, Khemkar Chowk","A2 | Dharavi 60 Feet Road, Khemkar Chowk",19.046304,72.849523,2,L3_DHAV,2,
+L3_DHAV_E_B2,,"B2 | Leather Goods Market, Dharavi T Junction / Ganpatrao Tapase Chowk","B2 | Leather Goods Market, Dharavi T Junction / Ganpatrao Tapase Chowk",19.046577,72.850632,2,L3_DHAV,1,
+L3_DHAV_E_B1,,"B1 | Sion Central Suburban Railway Station, Dharavi Bus Depot","B1 | Sion Central Suburban Railway Station, Dharavi Bus Depot",19.046302,72.851287,2,L3_DHAV,1,
+L3_DHAV_E_A1,,"A1 | Dharavi 60 Feet Road, Sion Hospital & Medical College","A1 | Dharavi 60 Feet Road, Sion Hospital & Medical College",19.046018,72.849367,2,L3_DHAV,1,
 L3_SDIT,SDIT,Shitala Devi Mandir,,19.038390,72.842133,1,,0,
 L3_SDIT_SB,,Shitala Devi Mandir Platform No. 1,,19.038320,72.842042,0,L3_SDIT,0,1
 L3_SDIT_NB,,Shitala Devi Mandir Platform No. 2,,19.038320,72.842042,0,L3_SDIT,0,2
-L3_SDIT_E_B2,,"Exit B2 – Hazrat Makhdoom Shah Baba Dargah, Mahim Fort","Hazrat Makhdoom Shah Baba Dargah, Mahim Fort",19.037430,72.842140,2,L3_SDIT,2,
-L3_SDIT_E_B1,,"Exit B1 – Hazrat Fakhruddin Shah Baba Dargah, Wanjewadi","Hazrat Fakhruddin Shah Baba Dargah, Wanjewadi",19.037880,72.842080,2,L3_SDIT,2,
-L3_SDIT_E_A1,,"Exit A1 – P.D. Hinduja Hospital, Shree Shitaladevi Temple","P.D. Hinduja Hospital, Shree Shitaladevi Temple",19.039510,72.841600,2,L3_SDIT,2,
-L3_SDIT_E_A2,,"Exit A2 – Paradise E Square, Mahim Railway Station","Paradise E Square, Mahim Railway Station",19.038600,72.842130,2,L3_SDIT,2,
-L3_SDIT_E_B3,,"Exit B3 – Mahim Railway Station, St.Michal's Church","Mahim Railway Station, St.Michal's Church",19.038180,72.842230,2,L3_SDIT,2,
+L3_SDIT_E_B2,,"B2 | Hazrat Makhdoom Shah Baba Dargah, Mahim Fort","B2 | Hazrat Makhdoom Shah Baba Dargah, Mahim Fort",19.037430,72.842140,2,L3_SDIT,2,
+L3_SDIT_E_B1,,"B1 | Hazrat Fakhruddin Shah Baba Dargah, Wanjewadi","B1 | Hazrat Fakhruddin Shah Baba Dargah, Wanjewadi",19.037880,72.842080,2,L3_SDIT,2,
+L3_SDIT_E_A1,,"A1 | P.D. Hinduja Hospital, Shree Shitaladevi Temple","A1 | P.D. Hinduja Hospital, Shree Shitaladevi Temple",19.039510,72.841600,2,L3_SDIT,2,
+L3_SDIT_E_A2,,"A2 | Paradise E Square, Mahim Railway Station","A2 | Paradise E Square, Mahim Railway Station",19.038600,72.842130,2,L3_SDIT,2,
+L3_SDIT_E_B3,,"B3 | Mahim Railway Station, St.Michal's Church","B3 | Mahim Railway Station, St.Michal's Church",19.038180,72.842230,2,L3_SDIT,2,
 L3_DDRM,DDRM,Dadar Metro,,19.023667,72.839300,1,,0,
 L3_DDRM_SB,,Dadar Metro Platform No. 1,,19.023353,72.839047,0,L3_DDRM,0,1
 L3_DDRM_NB,,Dadar Metro Platform No. 2,,19.023353,72.839047,0,L3_DDRM,0,2
-L3_DDRM_E_A3,,"Exit A3 – Shushrusha Hospital, Dadar Chowpatty","Shushrusha Hospital, Dadar Chowpatty",19.022620,72.838330,2,L3_DDRM,2,
-L3_DDRM_E_A4,,Exit A4 – Chatrapati Shivaiji Maharaj Park,"Chatrapati Shivaiji Maharaj Park, Dr.Babasaheb Ambedkar (Smarak) Chaitybhoomi, Institute of Hotel Management(Catering College), Dadar",19.023020,72.838600,2,L3_DDRM,2,
-L3_DDRM_E_B3,,"Exit B3 – Chatrapati Shivaiji Maharaj Park, Balasaheb Thackeray Rashtriya Smarak","Chatrapati Shivaiji Maharaj Park, Balasaheb Thackeray Rashtriya Smarak",19.024500,72.839920,2,L3_DDRM,2,
-L3_DDRM_E_B1,,"Exit B1 – Shiv Sena Bhawan, Plaza Cinema","Shiv Sena Bhawan, Plaza Cinema",19.024270,72.839980,2,L3_DDRM,2,
-L3_DDRM_E_A2,,"Exit A2 – Ranade Road, Dadar Railway Station","Ranade Road, Dadar Railway Station",19.022530,72.838400,2,L3_DDRM,2,
+L3_DDRM_E_A3,,"A3 | Shushrusha Hospital, Dadar Chowpatty","A3 | Shushrusha Hospital, Dadar Chowpatty",19.022620,72.838330,2,L3_DDRM,2,
+L3_DDRM_E_A4,,"A4 | Chatrapati Shivaiji Maharaj Park, Dr.Babasaheb Ambedkar (Smarak) Chaitybhoomi, Institute of Hotel Management(Catering College), Dadar","A4 | Chatrapati Shivaiji Maharaj Park, Dr.Babasaheb Ambedkar (Smarak) Chaitybhoomi, Institute of Hotel Management(Catering College), Dadar",19.023020,72.838600,2,L3_DDRM,2,
+L3_DDRM_E_B3,,"B3 | Chatrapati Shivaiji Maharaj Park, Balasaheb Thackeray Rashtriya Smarak","B3 | Chatrapati Shivaiji Maharaj Park, Balasaheb Thackeray Rashtriya Smarak",19.024500,72.839920,2,L3_DDRM,2,
+L3_DDRM_E_B1,,"B1 | Shiv Sena Bhawan, Plaza Cinema","B1 | Shiv Sena Bhawan, Plaza Cinema",19.024270,72.839980,2,L3_DDRM,2,
+L3_DDRM_E_A2,,"A2 | Ranade Road, Dadar Railway Station","A2 | Ranade Road, Dadar Railway Station",19.022530,72.838400,2,L3_DDRM,2,
 L3_SIDV,SIDV,Siddhivinayak,,19.015876,72.830735,1,,0,
 L3_SIDV_SB,,Siddhivinayak Platform No. 1,,19.015959,72.830562,0,L3_SIDV,0,1
 L3_SIDV_NB,,Siddhivinayak Platform No. 2,,19.015959,72.830562,0,L3_SIDV,0,2
-L3_SIDV_E_A2,,"Exit A2 – Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya","Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya",19.016930,72.829740,2,L3_SIDV,2,
-L3_SIDV_E_A3,,"Exit A3 – Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya","Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya",19.016790,72.829890,2,L3_SIDV,2,
-L3_SIDV_E_A4,,"Exit A4 – Shree Siddhivinayak Mandir, Kakasaheb Gadgil Marg","Shree Siddhivinayak Mandir, Kakasaheb Gadgil Marg",19.016510,72.830500,2,L3_SIDV,2,
-L3_SIDV_E_B1,,"Exit B1 – Kakasaheb Gadgil Marg, Convent Girls High School","Kakasaheb Gadgil Marg, Convent Girls High School",19.015740,72.831720,2,L3_SIDV,2,
-L3_SIDV_E_A5,,"Exit A5 – Ravindra Natya Mandir, Sayani Marg","Ravindra Natya Mandir, Sayani Marg",19.015370,72.829960,2,L3_SIDV,2,
-L3_SIDV_E_A1,,"Exit A1 – Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya","Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya",19.016220,72.828900,2,L3_SIDV,2,
-L3_SIDV_E_B2,,"Exit B2 – Rachna Sansad Academy, Appasaheb Marathe Marg","Rachna Sansad Academy, Appasaheb Marathe Marg",19.015510,72.832030,2,L3_SIDV,2,
+L3_SIDV_E_A2,,"A2 | Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya","A2 | Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya",19.016930,72.829740,2,L3_SIDV,2,
+L3_SIDV_E_A3,,"A3 | Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya","A3 | Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya",19.016790,72.829890,2,L3_SIDV,2,
+L3_SIDV_E_A4,,"A4 | Shree Siddhivinayak Mandir, Kakasaheb Gadgil Marg","A4 | Shree Siddhivinayak Mandir, Kakasaheb Gadgil Marg",19.016510,72.830500,2,L3_SIDV,2,
+L3_SIDV_E_B1,,"B1 | Kakasaheb Gadgil Marg, Convent Girls High School","B1 | Kakasaheb Gadgil Marg, Convent Girls High School",19.015740,72.831720,2,L3_SIDV,2,
+L3_SIDV_E_A5,,"A5 | Ravindra Natya Mandir, Sayani Marg","A5 | Ravindra Natya Mandir, Sayani Marg",19.015370,72.829960,2,L3_SIDV,2,
+L3_SIDV_E_A1,,"A1 | Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya","A1 | Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya",19.016220,72.828900,2,L3_SIDV,2,
+L3_SIDV_E_B2,,"B2 | Rachna Sansad Academy, Appasaheb Marathe Marg","B2 | Rachna Sansad Academy, Appasaheb Marathe Marg",19.015510,72.832030,2,L3_SIDV,2,
 L3_WOR,WOR,Worli,,19.008780,72.819401,1,,1,
 L3_WOR_SB,,Worli Platform No. 1,,19.008596,72.819294,0,L3_WOR,1,1
 L3_WOR_NB,,Worli Platform No. 2,,19.008596,72.819294,0,L3_WOR,1,2
-L3_WOR_E_A1,,Exit A1 – Worli Police Station,"Worli Police Station, Maharashtra State Police Housing & Welfare Corporation Ltd",19.007800,72.818700,2,L3_WOR,2,
-L3_WOR_E_B1,,Exit B1 – Glaxo Smith Kline,,19.008700,72.819200,2,L3_WOR,1,
-L3_WOR_E_B3,,"Exit B3 – Worli Fire Station, Maharastra Riffle Association","Worli Fire Station, Maharastra Riffle Association",19.009300,72.819600,2,L3_WOR,1,
-L3_WOR_E_B4,,"Exit B4 – Aditya Birla Center, BMC Pay & Park","Aditya Birla Center, BMC Pay & Park",19.008800,72.820000,2,L3_WOR,2,
-L3_WOR_E_A2,,"Exit A2 – Kamala Mills Compound, Lodha World One","Kamala Mills Compound, Lodha World One",19.008000,72.819200,2,L3_WOR,1,
-L3_WOR_E_B2,,Exit B2 – Dr. Ravindra Kulkarni Chowk Sasmira,,19.009025,72.819337,2,L3_WOR,2,
+L3_WOR_E_A1,,"A1 | Worli Police Station, Maharashtra State Police Housing & Welfare Corporation Ltd","A1 | Worli Police Station, Maharashtra State Police Housing & Welfare Corporation Ltd",19.007800,72.818700,2,L3_WOR,2,
+L3_WOR_E_B1,,B1 | Glaxo Smith Kline,B1 | Glaxo Smith Kline,19.008700,72.819200,2,L3_WOR,1,
+L3_WOR_E_B3,,"B3 | Worli Fire Station, Maharastra Riffle Association","B3 | Worli Fire Station, Maharastra Riffle Association",19.009300,72.819600,2,L3_WOR,1,
+L3_WOR_E_B4,,"B4 | Aditya Birla Center, BMC Pay & Park","B4 | Aditya Birla Center, BMC Pay & Park",19.008800,72.820000,2,L3_WOR,2,
+L3_WOR_E_A2,,"A2 | Kamala Mills Compound, Lodha World One","A2 | Kamala Mills Compound, Lodha World One",19.008000,72.819200,2,L3_WOR,1,
+L3_WOR_E_B2,,B2 | Dr. Ravindra Kulkarni Chowk Sasmira,B2 | Dr. Ravindra Kulkarni Chowk Sasmira,19.009025,72.819337,2,L3_WOR,2,
 L3_ACA,ACA,Acharya Atre Chowk,,18.997126,72.818179,1,,1,
 L3_ACA_SB,,Acharya Atre Chowk Platform No. 1,,18.997826,72.817740,0,L3_ACA,1,1
 L3_ACA_NB,,Acharya Atre Chowk Platform No. 2,,18.997826,72.817740,0,L3_ACA,1,2
-L3_ACA_E_A2,,Exit A2 – MCGM Worli Engineering Hub,,18.996300,72.818400,2,L3_ACA,2,
-L3_ACA_E_B2,,Exit B2 – Acharya Atre Chowk,,18.997700,72.817600,2,L3_ACA,1,
-L3_ACA_E_B5,,Exit B5 – Consulate General Of The Republic Of Korea [South Korea],"Consulate General Of The Republic Of Korea [South Korea], Acharya Atre Chowk",18.997600,72.818000,2,L3_ACA,2,
-L3_ACA_E_A4,,"Exit A4 – Mahanagar Palika Yangraha Bus Stop, Ambe International Humane","Mahanagar Palika Yangraha Bus Stop, Ambe International Humane",18.996000,72.818800,2,L3_ACA,1,
-L3_ACA_E_A3,,Exit A3 – Konark Empress,,18.997417,72.818134,2,L3_ACA,2,
-L3_ACA_E_A1,,"Exit A1 – MCGM Engineering Hub, Nehru Science Centre","MCGM Engineering Hub, Nehru Science Centre",18.995932,72.818847,2,L3_ACA,2,
+L3_ACA_E_A2,,A2 | MCGM Worli Engineering Hub,A2 | MCGM Worli Engineering Hub,18.996300,72.818400,2,L3_ACA,2,
+L3_ACA_E_B2,,B2 | Acharya Atre Chowk,B2 | Acharya Atre Chowk,18.997700,72.817600,2,L3_ACA,1,
+L3_ACA_E_B5,,"B5 | Consulate General Of The Republic Of Korea [South Korea], Acharya Atre Chowk","B5 | Consulate General Of The Republic Of Korea [South Korea], Acharya Atre Chowk",18.997600,72.818000,2,L3_ACA,2,
+L3_ACA_E_A4,,"A4 | Mahanagar Palika Yangraha Bus Stop, Ambe International Humane","A4 | Mahanagar Palika Yangraha Bus Stop, Ambe International Humane",18.996000,72.818800,2,L3_ACA,1,
+L3_ACA_E_A3,,A3 | Konark Empress,A3 | Konark Empress,18.997417,72.818134,2,L3_ACA,2,
+L3_ACA_E_A1,,"A1 | MCGM Engineering Hub, Nehru Science Centre","A1 | MCGM Engineering Hub, Nehru Science Centre",18.995932,72.818847,2,L3_ACA,2,
 L3_SCMU,SCMU,Science Centre,,18.990318,72.821770,1,,0,
 L3_SCMU_SB,,Science Centre Platform No. 1,,18.990901,72.821376,0,L3_SCMU,0,1
 L3_SCMU_NB,,Science Centre Platform No. 2,,18.990901,72.821376,0,L3_SCMU,0,2
@@ -187,22 +187,22 @@ L3_GIRG_NB,,Girgaon Platform No. 2,,18.952126,72.822235,0,L3_GIRG,0,2
 L3_KLBD,KLBD,Kalbadevi,,18.946899,72.826943,1,,0,
 L3_KLBD_SB,,Kalbadevi Platform No. 1,,18.946345,72.827204,0,L3_KLBD,0,1
 L3_KLBD_NB,,Kalbadevi Platform No. 2,,18.946345,72.827204,0,L3_KLBD,0,2
-L3_KLBD_E_B1,,"Exit B1 – Kalbadevi Temple, Zaveri Bazar","Kalbadevi Temple, Zaveri Bazar",18.947411,72.826617,2,L3_KLBD,2,
+L3_KLBD_E_B1,,"B1 | Kalbadevi Temple, Zaveri Bazar","B1 | Kalbadevi Temple, Zaveri Bazar",18.947411,72.826617,2,L3_KLBD,2,
 L3_CSTM,CSTM,Chhatrapati Shivaji Maharaj Terminus Metro,,18.940664,72.832170,1,,0,
 L3_CSTM_SB,,Chhatrapati Shivaji Maharaj Terminus Metro Platform No. 1,,18.940873,72.831900,0,L3_CSTM,0,1
 L3_CSTM_NB,,Chhatrapati Shivaji Maharaj Terminus Metro Platform No. 2,,18.940873,72.831900,0,L3_CSTM,0,2
 L3_HUC,HUC,Hutatma Chowk,,18.934579,72.832826,1,,0,
 L3_HUC_SB,,Hutatma Chowk Platform No. 1,,18.934170,72.832520,0,L3_HUC,0,1
 L3_HUC_NB,,Hutatma Chowk Platform No. 2,,18.934170,72.832520,0,L3_HUC,0,2
-L3_HUC_E_B2,,"Exit B2 – Jeevan Udyog Building, The Cathedral & John Cannon Middle School","Jeevan Udyog Building, The Cathedral & John Cannon Middle School",18.934671,72.832746,2,L3_HUC,2,
-L3_HUC_E_B3,,"Exit B3 – Navsari Building, Bandhkam Bhavan","Navsari Building, Bandhkam Bhavan",18.935497,72.833216,2,L3_HUC,2,
-L3_HUC_E_B4,,"Exit B4 – Chhatrapati Shivaji Maharaj Terminus, Bora Bazar","Chhatrapati Shivaji Maharaj Terminus, Bora Bazar",18.936146,72.833937,2,L3_HUC,2,
+L3_HUC_E_B2,,"B2 | Jeevan Udyog Building, The Cathedral & John Cannon Middle School","B2 | Jeevan Udyog Building, The Cathedral & John Cannon Middle School",18.934671,72.832746,2,L3_HUC,2,
+L3_HUC_E_B3,,"B3 | Navsari Building, Bandhkam Bhavan","B3 | Navsari Building, Bandhkam Bhavan",18.935497,72.833216,2,L3_HUC,2,
+L3_HUC_E_B4,,"B4 | Chhatrapati Shivaji Maharaj Terminus, Bora Bazar","B4 | Chhatrapati Shivaji Maharaj Terminus, Bora Bazar",18.936146,72.833937,2,L3_HUC,2,
 L3_CHGM,CHGM,Churchgate Metro,,18.930663,72.826163,1,,0,
 L3_CHGM_SB,,Churchgate Metro Platform No. 1,,18.931482,72.826962,0,L3_CHGM,0,1
 L3_CHGM_NB,,Churchgate Metro Platform No. 2,,18.931482,72.826962,0,L3_CHGM,0,2
-L3_CHGM_E_A2,,"Exit A2 – Air India Building, Life Insurrance Corporation Of India","Air India Building, Life Insurrance Corporation Of India",18.929731,72.825298,2,L3_CHGM,2,
-L3_CHGM_E_B2,,"Exit B2 – Churchgate Railway Station, Wankhede Stadium","Churchgate Railway Station, Wankhede Stadium",18.931647,72.826641,2,L3_CHGM,2,
-L3_CHGM_E_B1,,"Exit B1 – Eros Cinema, Cross Maidan","Eros Cinema, Cross Maidan",18.931676,72.827252,2,L3_CHGM,2,
+L3_CHGM_E_A2,,"A2 | Air India Building, Life Insurrance Corporation Of India","A2 | Air India Building, Life Insurrance Corporation Of India",18.929731,72.825298,2,L3_CHGM,2,
+L3_CHGM_E_B2,,"B2 | Churchgate Railway Station, Wankhede Stadium","B2 | Churchgate Railway Station, Wankhede Stadium",18.931647,72.826641,2,L3_CHGM,2,
+L3_CHGM_E_B1,,"B1 | Eros Cinema, Cross Maidan","B1 | Eros Cinema, Cross Maidan",18.931676,72.827252,2,L3_CHGM,2,
 L3_VIDB,VIDB,Vidhan Bhavan,,18.924696,72.825616,1,,0,
 L3_VIDB_SB,,Vidhan Bhavan Platform No. 1,,18.924809,72.825550,0,L3_VIDB,0,1
 L3_VIDB_NB,,Vidhan Bhavan Platform No. 2,,18.924809,72.825550,0,L3_VIDB,0,2
