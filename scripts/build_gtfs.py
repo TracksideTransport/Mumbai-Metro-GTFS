@@ -141,19 +141,24 @@ def official_gate_destinations(gate):
 
 
 def exit_name_and_desc(gate_name, dests):
-    """MBTA-style entrance name: '{gate} | {dest, dest, ...}'.
+    """GTFS Schedule convention for a numbered entrance (location_type=2).
 
-    In the official MBTA GTFS (cdn.mbta.com/MBTA_GTFS.zip, retrieved
-    29 Nov 2026), numbered entrances put the exit number and the
-    destinations in stop_name, separated by ' | ', and copy the same
-    string into stop_desc. stop_code and platform_code are empty.
-    Multiple destinations are joined with ', ' and are not truncated
-    (e.g. '1 | Atlantic Ave, Dewey Sq, Summer St').
+    From the GTFS Schedule Reference (gtfs.org, revised 26 Nov 2026):
+    - stop_code is "short text or a number that identifies the location
+      for riders" and "should be left empty for locations without a
+      code presented to riders" — the official gate letter (A1, B2).
+    - stop_name is the rider-facing name of the location. Destinations
+      from official gates[].locations are kept in official order and
+      joined with ', ', with no truncation (the spec has no length
+      limit). The gate number is not repeated here (best practice:
+      do not add stop codes to stop_name).
+    - stop_desc "should not be a duplicate of stop_name", so it is
+      left empty unless a distinct description exists (none does).
+    - platform_code is "for a platform stop", so it stays empty.
     """
     if not dests:
         return gate_name, ""
-    label = f"{gate_name} | {', '.join(dests)}"
-    return label, label
+    return ", ".join(dests), ""
 
 
 
@@ -442,7 +447,7 @@ def build_line3_hierarchy():
             stop_name, stop_desc = exit_name_and_desc(gname, dests)
             L3_EXTRA_STOPS.append({
                 "stop_id": eid, "name": stop_name, "loc_type": 2,
-                "parent": parent_id, "code": g.get("gate_code") or "",
+                "parent": parent_id, "code": gname,
                 "wheelchair": "1" if g.get("divyang_friendly") else "2",
                 "platform_code": "", "desc": stop_desc,
             })

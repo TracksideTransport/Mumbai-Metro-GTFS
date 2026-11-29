@@ -2,9 +2,16 @@
 
 Official gate lists come from `data/source/mmrcl/station-detail/{CODE}.json` (public `station-detail` API, retrieved 29 Nov 2026, America/New_York). Build notes are also written to `data/source/mmrcl/entrance-notes.txt`.
 
-**76 open gates** are in `stops.txt` as entrances (`location_type=2`, parent = the Line 3 station). Naming follows the official MBTA GTFS convention for numbered subway entrances (cdn.mbta.com/MBTA_GTFS.zip, retrieved 29 Nov 2026): the gate letter and the destinations share `stop_name`, written `{gate} | {dest, dest, ...}` (for example `A1 | Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya`), and `stop_desc` is a copy of that same string. `stop_code` and `platform_code` are left empty, as in the MBTA feed. MBTA does not put the exit number in a separate field from the destination. Multiple official `locations` are kept in official order and joined with `, `; none are dropped or truncated. Official wording is tidied only for whitespace. **47 open gates are omitted** rather than given invented coordinates; their official destinations are listed below. Closed official gates are omitted and listed below. There is no `pathways.txt` (lift from/to codes were empty).
+**76 open gates** are in `stops.txt` as entrances (`location_type=2`, parent = the Line 3 station). Field use follows the [GTFS Schedule Reference](https://gtfs.org/schedule/reference/#stopstxt) for `stops.txt` (revised 26 November 2026), not the MBTA combined-name style:
 
-Every official gate in the 29 Nov 2026 station-detail payload had at least one destination, so no included or omitted open exit is missing a landmark. MobilityData gtfs-validator 8.0.1 reports `same_name_and_description_for_stop` as a warning on these 76 rows because `stop_name` equals `stop_desc`, which is also how the MBTA feed is published; it is not an error.
+- `stop_code` is the official gate letter (for example `A1`). The spec defines it as “Short text or a number that identifies the location for riders. These codes are often used in phone-based transit information systems or printed on signage to make it easier for riders to get information for a particular location. […] This field should be left empty for locations without a code presented to riders.”
+- `stop_name` is the rider-facing name of the location: every official `gates[].locations` entry, in official order, joined with `, `, with no truncation (the spec has no length limit). Example: `Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya`. The gate number is not repeated in `stop_name`.
+- `stop_desc` is left empty. The spec says it “Should not be a duplicate of `stop_name`,” and there is no distinct official description beyond the destinations already in `stop_name`.
+- `platform_code` is left empty. The spec defines it as a “Platform identifier for a platform stop,” which does not apply to entrances (`location_type=2`).
+
+Official wording is tidied only for whitespace. **47 open gates are omitted** rather than given invented coordinates; their official destinations are listed below. Closed official gates are omitted and listed below. There is no `pathways.txt` (lift from/to codes were empty).
+
+Every official gate in the 29 Nov 2026 station-detail payload had at least one destination, so no included or omitted open exit is missing a landmark.
 
 ## How coordinates were chosen
 
