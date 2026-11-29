@@ -1,0 +1,707 @@
+facility_id,facility_code,facility_class,facility_type,stop_id,facility_short_name,facility_long_name,facility_desc,facility_lat,facility_lon,wheelchair_facility
+fac_L3_ARYJ_001,L3,1,elevator,L3_ARYJ,L3,Aarey JVLR Elevator L3 (PLATFORM TO 1st FLOOR),PLATFORM TO 1st FLOOR; Inside station,,,1
+fac_L3_ARYJ_002,L4,1,elevator,L3_ARYJ,L4,Aarey JVLR Elevator L4 (Subway To Platform),Subway To Platform; Inside station,,,1
+fac_L3_ARYJ_003,L5,1,elevator,L3_ARYJ,L5,Aarey JVLR Elevator L5 (Subway To Platform),Subway To Platform; Inside station,,,1
+fac_L3_ARYJ_004,L7,1,elevator,L3_ARYJ,L7,Aarey JVLR Elevator L7 (Subway To Platform),Subway To Platform; Inside station,,,1
+fac_L3_ARYJ_005,L8,1,elevator,L3_ARYJ,L8,Aarey JVLR Elevator L8 (Subway To Platform),Subway To Platform; Inside,,,1
+fac_L3_ARYJ_006,L6,1,elevator,L3_ARYJ,L6,Aarey JVLR Elevator L6 (Subway To Platform),Subway To Platform; Inside station,,,1
+fac_L3_ARYJ_007,L2,1,elevator,L3_ARYJ,L2,Aarey JVLR Elevator L2 (PLATFORM TO 1st FLOOR),PLATFORM TO 1st FLOOR; Inside,,,1
+fac_L3_ARYJ_008,,6,other,L3_ARYJ,First Aid Assistance,Aarey JVLR: First Aid Assistance,,,,0
+fac_L3_ARYJ_009,,4,other,L3_ARYJ,Extra Wide Automatic Flag Gates,Aarey JVLR: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_ARYJ_010,,6,other,L3_ARYJ,Separate Toilets,Aarey JVLR: Separate Toilets,,,,0
+fac_L3_ARYJ_011,,4,fare-vending-machine,L3_ARYJ,Ticket vending & Card recharge,Aarey JVLR: Ticket vending & Card recharge,,,,0
+fac_L3_ARYJ_012,,4,other,L3_ARYJ,Group Ticketing,Aarey JVLR: Group Ticketing,,,,0
+fac_L3_ARYJ_013,,5,other,L3_ARYJ,Customer care,Aarey JVLR: Customer care,,,,0
+fac_L3_ARYJ_014,,6,other,L3_ARYJ,Drinking water facility,Aarey JVLR: Drinking water facility,,,,0
+fac_L3_ARYJ_015,,6,other,L3_ARYJ,Public Wifi Available,Aarey JVLR: Public Wifi Available,,,,0
+fac_L3_ARYJ_016,,3,parking-area,L3_ARYJ,Parking Facilities,Aarey JVLR: Parking Facilities,,,,0
+fac_L3_ARYJ_017,,5,other,L3_ARYJ,Female CISF Staff,Aarey JVLR: Female CISF Staff,,,,0
+fac_L3_SEPZ_001,L1,1,elevator,L3_SEPZ,L1,SEEPZ Elevator L1 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_SEPZ_002,L3,1,elevator,L3_SEPZ,L3,SEEPZ Elevator L3 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_SEPZ_003,L4,1,elevator,L3_SEPZ,L4,SEEPZ Elevator L4 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_SEPZ_004,L5,1,elevator,L3_SEPZ,L5,SEEPZ Elevator L5 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_SEPZ_005,S-C,1,escalator,L3_SEPZ,S-C,SEEPZ Escalator S-C (Street to Concourse),Street to Concourse; Inside station,,,2
+fac_L3_SEPZ_006,C-P,1,escalator,L3_SEPZ,C-P,SEEPZ Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_SEPZ_007,C-P,1,escalator,L3_SEPZ,C-P,SEEPZ Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_SEPZ_008,C-P,1,escalator,L3_SEPZ,C-P,SEEPZ Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_SEPZ_009,C-P,1,escalator,L3_SEPZ,C-P,SEEPZ Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_SEPZ_010,,6,other,L3_SEPZ,First Aid Assistance,SEEPZ: First Aid Assistance,,,,0
+fac_L3_SEPZ_011,,6,other,L3_SEPZ,Separate Toilets,SEEPZ: Separate Toilets,,,,0
+fac_L3_SEPZ_012,,4,other,L3_SEPZ,Extra Wide Automatic Flag Gates,SEEPZ: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_SEPZ_013,,4,fare-vending-machine,L3_SEPZ,Ticket vending & Card recharge,SEEPZ: Ticket vending & Card recharge,,,,0
+fac_L3_SEPZ_014,,4,other,L3_SEPZ,Group Ticketing,SEEPZ: Group Ticketing,,,,0
+fac_L3_SEPZ_015,,5,other,L3_SEPZ,Customer care,SEEPZ: Customer care,,,,0
+fac_L3_SEPZ_016,,6,other,L3_SEPZ,Drinking water facility,SEEPZ: Drinking water facility,,,,0
+fac_L3_SEPZ_017,,6,other,L3_SEPZ,Public Wifi Available,SEEPZ: Public Wifi Available,,,,0
+fac_L3_SEPZ_018,,5,other,L3_SEPZ,Female CISF Staff,SEEPZ: Female CISF Staff,,,,0
+fac_L3_MIDC_001,L2,1,elevator,L3_MIDC,L2,MIDC-Andheri Elevator L2 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_MIDC_002,L4,1,elevator,L3_MIDC,L4,MIDC-Andheri Elevator L4 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_MIDC_003,L5,1,elevator,L3_MIDC,L5,MIDC-Andheri Elevator L5 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_MIDC_004,S-C,1,escalator,L3_MIDC,S-C,MIDC-Andheri Escalator S-C (Street to Concourse),Street to Concourse; Inside station,,,2
+fac_L3_MIDC_005,S-C,1,escalator,L3_MIDC,S-C,MIDC-Andheri Escalator S-C (Street to Concourse),Street to Concourse; Inside station,,,2
+fac_L3_MIDC_006,S-C,1,escalator,L3_MIDC,S-C,MIDC-Andheri Escalator S-C (Street to Concourse),Street to Concourse; Inside station,,,2
+fac_L3_MIDC_007,C-P,1,escalator,L3_MIDC,C-P,MIDC-Andheri Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_MIDC_008,C-P,1,escalator,L3_MIDC,C-P,MIDC-Andheri Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_MIDC_009,C-P,1,escalator,L3_MIDC,C-P,MIDC-Andheri Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_MIDC_010,C-P,1,escalator,L3_MIDC,C-P,MIDC-Andheri Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_MIDC_011,L3,1,elevator,L3_MIDC,L3,MIDC-Andheri Elevator L3 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_MIDC_012,,6,other,L3_MIDC,First Aid Assistance,MIDC-Andheri: First Aid Assistance,,,,0
+fac_L3_MIDC_013,,6,other,L3_MIDC,Separate Toilets,MIDC-Andheri: Separate Toilets,,,,0
+fac_L3_MIDC_014,,4,other,L3_MIDC,Extra Wide Automatic Flag Gates,MIDC-Andheri: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_MIDC_015,,4,fare-vending-machine,L3_MIDC,Ticket vending & Card recharge,MIDC-Andheri: Ticket vending & Card recharge,,,,0
+fac_L3_MIDC_016,,4,other,L3_MIDC,Group Ticketing,MIDC-Andheri: Group Ticketing,,,,0
+fac_L3_MIDC_017,,5,other,L3_MIDC,Customer care,MIDC-Andheri: Customer care,,,,0
+fac_L3_MIDC_018,,6,other,L3_MIDC,Drinking water facility,MIDC-Andheri: Drinking water facility,,,,0
+fac_L3_MIDC_019,,6,other,L3_MIDC,Public Wifi Available,MIDC-Andheri: Public Wifi Available,,,,0
+fac_L3_MIDC_020,,5,other,L3_MIDC,Female CISF Staff,MIDC-Andheri: Female CISF Staff,,,,0
+fac_L3_MNK_001,L2,1,elevator,L3_MNK,L2,Marol Naka Elevator L2 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_MNK_002,L3,1,elevator,L3_MNK,L3,Marol Naka Elevator L3 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_MNK_003,L4,1,elevator,L3_MNK,L4,Marol Naka Elevator L4 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_MNK_004,L6,1,elevator,L3_MNK,L6,Marol Naka Elevator L6 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_MNK_005,L7,1,elevator,L3_MNK,L7,Marol Naka Elevator L7 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_MNK_006,L8,1,elevator,L3_MNK,L8,Marol Naka Elevator L8 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_MNK_007,L9,1,elevator,L3_MNK,L9,Marol Naka Elevator L9 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_MNK_008,S-C,1,escalator,L3_MNK,S-C,Marol Naka Escalator S-C (Street to Concourse),Street to Concourse; Inside station,,,2
+fac_L3_MNK_009,C-P,1,escalator,L3_MNK,C-P,Marol Naka Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_MNK_010,C-P,1,escalator,L3_MNK,C-P,Marol Naka Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_MNK_011,C-P,1,escalator,L3_MNK,C-P,Marol Naka Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_MNK_012,C-P,1,escalator,L3_MNK,C-P,Marol Naka Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_MNK_013,C-P,1,escalator,L3_MNK,C-P,Marol Naka Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_MNK_014,C-P,1,escalator,L3_MNK,C-P,Marol Naka Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_MNK_015,S-C,1,escalator,L3_MNK,S-C,Marol Naka Escalator S-C (Street to Concourse),Street to Concourse; Inside station,,,2
+fac_L3_MNK_016,L1,1,elevator,L3_MNK,L1,Marol Naka Elevator L1 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_MNK_017,,6,other,L3_MNK,First Aid Assistance,Marol Naka: First Aid Assistance,,,,0
+fac_L3_MNK_018,,6,other,L3_MNK,Separate Toilets,Marol Naka: Separate Toilets,,,,0
+fac_L3_MNK_019,,4,other,L3_MNK,Group Ticketing,Marol Naka: Group Ticketing,,,,0
+fac_L3_MNK_020,,4,fare-vending-machine,L3_MNK,Ticket vending & Card recharge,Marol Naka: Ticket vending & Card recharge,,,,0
+fac_L3_MNK_021,,5,other,L3_MNK,Customer care,Marol Naka: Customer care,,,,0
+fac_L3_MNK_022,,6,other,L3_MNK,Drinking water facility,Marol Naka: Drinking water facility,,,,0
+fac_L3_MNK_023,,6,other,L3_MNK,Public Wifi Available,Marol Naka: Public Wifi Available,,,,0
+fac_L3_MNK_024,,5,other,L3_MNK,Female CISF Staff,Marol Naka: Female CISF Staff,,,,0
+fac_L3_CSIA_001,L2,1,elevator,L3_CSIA,L2,CSMI-Airport - T2 Elevator L2 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_CSIA_002,L3,1,elevator,L3_CSIA,L3,CSMI-Airport - T2 Elevator L3 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_CSIA_003,L4,1,elevator,L3_CSIA,L4,CSMI-Airport - T2 Elevator L4 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_CSIA_004,L5,1,elevator,L3_CSIA,L5,CSMI-Airport - T2 Elevator L5 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_CSIA_005,C-P,1,escalator,L3_CSIA,C-P,CSMI-Airport - T2 Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_CSIA_006,C-P,1,escalator,L3_CSIA,C-P,CSMI-Airport - T2 Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_CSIA_007,C-P,1,escalator,L3_CSIA,C-P,CSMI-Airport - T2 Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_CSIA_008,C-P,1,escalator,L3_CSIA,C-P,CSMI-Airport - T2 Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_CSIA_009,C-P,1,escalator,L3_CSIA,C-P,CSMI-Airport - T2 Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_CSIA_010,C-P,1,escalator,L3_CSIA,C-P,CSMI-Airport - T2 Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_CSIA_011,S-C,1,escalator,L3_CSIA,S-C,CSMI-Airport - T2 Escalator S-C (Street to Concourse),Street to Concourse; Inside station,,,2
+fac_L3_CSIA_012,S-C,1,escalator,L3_CSIA,S-C,CSMI-Airport - T2 Escalator S-C (Street to Concourse),Street to Concourse; Inside station,,,2
+fac_L3_CSIA_013,S-C,1,escalator,L3_CSIA,S-C,CSMI-Airport - T2 Escalator S-C (Street to Concourse),Street to Concourse; Inside station,,,2
+fac_L3_CSIA_014,L1,1,elevator,L3_CSIA,L1,CSMI-Airport - T2 Elevator L1 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_CSIA_015,S-C,1,escalator,L3_CSIA,S-C,CSMI-Airport - T2 Escalator S-C (Street to Concourse),Street to Concourse; Inside station,,,2
+fac_L3_CSIA_016,,6,other,L3_CSIA,First Aid Assistance,CSMI-Airport - T2: First Aid Assistance,,,,0
+fac_L3_CSIA_017,,4,other,L3_CSIA,Extra Wide Automatic Flag Gates,CSMI-Airport - T2: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_CSIA_018,,6,other,L3_CSIA,Separate Toilets,CSMI-Airport - T2: Separate Toilets,,,,0
+fac_L3_CSIA_019,,4,other,L3_CSIA,Group Ticketing,CSMI-Airport - T2: Group Ticketing,,,,0
+fac_L3_CSIA_020,,4,fare-vending-machine,L3_CSIA,Ticket vending & Card recharge,CSMI-Airport - T2: Ticket vending & Card recharge,,,,0
+fac_L3_CSIA_021,,5,other,L3_CSIA,Customer care,CSMI-Airport - T2: Customer care,,,,0
+fac_L3_CSIA_022,,6,other,L3_CSIA,Drinking water facility,CSMI-Airport - T2: Drinking water facility,,,,0
+fac_L3_CSIA_023,,6,other,L3_CSIA,Public Wifi Available,CSMI-Airport - T2: Public Wifi Available,,,,0
+fac_L3_CSIA_024,,5,other,L3_CSIA,Female CISF Staff,CSMI-Airport - T2: Female CISF Staff,,,,0
+fac_L3_SHRR_001,L1,1,elevator,L3_SHRR,L1,Sahar Road Elevator L1 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_SHRR_002,L2,1,elevator,L3_SHRR,L2,Sahar Road Elevator L2 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_SHRR_003,L3,1,elevator,L3_SHRR,L3,Sahar Road Elevator L3 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_SHRR_004,L4,1,elevator,L3_SHRR,L4,Sahar Road Elevator L4 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_SHRR_005,L5,1,elevator,L3_SHRR,L5,Sahar Road Elevator L5 (Subway),Subway; Inside station,,,1
+fac_L3_SHRR_006,L6,1,elevator,L3_SHRR,L6,Sahar Road Elevator L6 (Subway),Subway; Inside station,,,1
+fac_L3_SHRR_007,C-P,1,escalator,L3_SHRR,C-P,Sahar Road Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_SHRR_008,C-P,1,escalator,L3_SHRR,C-P,Sahar Road Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_SHRR_009,C-P,1,escalator,L3_SHRR,C-P,Sahar Road Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_SHRR_010,C-P,1,escalator,L3_SHRR,C-P,Sahar Road Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_SHRR_011,C-P,1,escalator,L3_SHRR,C-P,Sahar Road Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_SHRR_012,C-P,1,escalator,L3_SHRR,C-P,Sahar Road Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_SHRR_013,,6,other,L3_SHRR,First Aid Assistance,Sahar Road: First Aid Assistance,,,,0
+fac_L3_SHRR_014,,4,other,L3_SHRR,Extra Wide Automatic Flag Gates,Sahar Road: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_SHRR_015,,6,other,L3_SHRR,Separate Toilets,Sahar Road: Separate Toilets,,,,0
+fac_L3_SHRR_016,,4,other,L3_SHRR,Group Ticketing,Sahar Road: Group Ticketing,,,,0
+fac_L3_SHRR_017,,4,fare-vending-machine,L3_SHRR,Ticket vending & Card recharge,Sahar Road: Ticket vending & Card recharge,,,,0
+fac_L3_SHRR_018,,5,other,L3_SHRR,Customer care,Sahar Road: Customer care,,,,0
+fac_L3_SHRR_019,,6,other,L3_SHRR,Drinking water facility,Sahar Road: Drinking water facility,,,,0
+fac_L3_SHRR_020,,6,other,L3_SHRR,Public Wifi Available,Sahar Road: Public Wifi Available,,,,0
+fac_L3_SHRR_021,,3,parking-area,L3_SHRR,Parking Facilities,Sahar Road: Parking Facilities,,,,0
+fac_L3_SHRR_022,,5,other,L3_SHRR,Female CISF Staff,Sahar Road: Female CISF Staff,,,,0
+fac_L3_CIAD_001,L1,1,elevator,L3_CIAD,L1,CSMI Airport-T1 Elevator L1 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_CIAD_002,L2,1,elevator,L3_CIAD,L2,CSMI Airport-T1 Elevator L2 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_CIAD_003,L3,1,elevator,L3_CIAD,L3,CSMI Airport-T1 Elevator L3 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_CIAD_004,L4,1,elevator,L3_CIAD,L4,CSMI Airport-T1 Elevator L4 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_CIAD_005,L5,1,elevator,L3_CIAD,L5,CSMI Airport-T1 Elevator L5 (Subway),Subway; Inside station,,,1
+fac_L3_CIAD_006,C-P,1,escalator,L3_CIAD,C-P,CSMI Airport-T1 Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_CIAD_007,C-P,1,escalator,L3_CIAD,C-P,CSMI Airport-T1 Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_CIAD_008,C-P,1,escalator,L3_CIAD,C-P,CSMI Airport-T1 Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_CIAD_009,C-P,1,escalator,L3_CIAD,C-P,CSMI Airport-T1 Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_CIAD_010,C-P,1,escalator,L3_CIAD,C-P,CSMI Airport-T1 Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_CIAD_011,C-P,1,escalator,L3_CIAD,C-P,CSMI Airport-T1 Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_CIAD_012,,6,other,L3_CIAD,First Aid Assistance,CSMI Airport-T1: First Aid Assistance,,,,0
+fac_L3_CIAD_013,,4,other,L3_CIAD,Extra Wide Automatic Flag Gates,CSMI Airport-T1: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_CIAD_014,,6,other,L3_CIAD,Separate Toilets,CSMI Airport-T1: Separate Toilets,,,,0
+fac_L3_CIAD_015,,4,other,L3_CIAD,Group Ticketing,CSMI Airport-T1: Group Ticketing,,,,0
+fac_L3_CIAD_016,,4,fare-vending-machine,L3_CIAD,Ticket vending & Card recharge,CSMI Airport-T1: Ticket vending & Card recharge,,,,0
+fac_L3_CIAD_017,,5,other,L3_CIAD,Customer care,CSMI Airport-T1: Customer care,,,,0
+fac_L3_CIAD_018,,6,other,L3_CIAD,Drinking water facility,CSMI Airport-T1: Drinking water facility,,,,0
+fac_L3_CIAD_019,,6,other,L3_CIAD,Public Wifi Available,CSMI Airport-T1: Public Wifi Available,,,,0
+fac_L3_CIAD_020,,5,other,L3_CIAD,Female CISF Staff,CSMI Airport-T1: Female CISF Staff,,,,0
+fac_L3_STZM_001,L3,1,elevator,L3_STZM,L3,Santacruz Metro Elevator L3 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_STZM_002,L4,1,elevator,L3_STZM,L4,Santacruz Metro Elevator L4 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_STZM_003,L5,1,elevator,L3_STZM,L5,Santacruz Metro Elevator L5 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_STZM_004,L2,1,elevator,L3_STZM,L2,Santacruz Metro Elevator L2 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_STZM_005,S-C,1,escalator,L3_STZM,S-C,Santacruz Metro Escalator S-C (Street to Concourse),Street to Concourse; Inside station,,,2
+fac_L3_STZM_006,C-P,1,escalator,L3_STZM,C-P,Santacruz Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_STZM_007,C-P,1,escalator,L3_STZM,C-P,Santacruz Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_STZM_008,C-P,1,escalator,L3_STZM,C-P,Santacruz Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_STZM_009,C-P,1,escalator,L3_STZM,C-P,Santacruz Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_STZM_010,C-P,1,escalator,L3_STZM,C-P,Santacruz Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_STZM_011,S-C,1,escalator,L3_STZM,S-C,Santacruz Metro Escalator S-C (Street to Concourse),Street to Concourse; Inside station,,,2
+fac_L3_STZM_012,S-C,1,escalator,L3_STZM,S-C,Santacruz Metro Escalator S-C (Street to Concourse),Street to Concourse; Inside station,,,2
+fac_L3_STZM_013,C-P,1,escalator,L3_STZM,C-P,Santacruz Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_STZM_014,L1,1,elevator,L3_STZM,L1,Santacruz Metro Elevator L1 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_STZM_015,L6,1,elevator,L3_STZM,L6,Santacruz Metro Elevator L6 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_STZM_016,,6,other,L3_STZM,First Aid Assistance,Santacruz Metro: First Aid Assistance,,,,0
+fac_L3_STZM_017,,4,other,L3_STZM,Extra Wide Automatic Flag Gates,Santacruz Metro: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_STZM_018,,6,other,L3_STZM,Separate Toilets,Santacruz Metro: Separate Toilets,,,,0
+fac_L3_STZM_019,,4,other,L3_STZM,Group Ticketing,Santacruz Metro: Group Ticketing,,,,0
+fac_L3_STZM_020,,4,fare-vending-machine,L3_STZM,Ticket vending & Card recharge,Santacruz Metro: Ticket vending & Card recharge,,,,0
+fac_L3_STZM_021,,5,other,L3_STZM,Customer care,Santacruz Metro: Customer care,,,,0
+fac_L3_STZM_022,,6,other,L3_STZM,Drinking water facility,Santacruz Metro: Drinking water facility,,,,0
+fac_L3_STZM_023,,6,other,L3_STZM,Public Wifi Available,Santacruz Metro: Public Wifi Available,,,,0
+fac_L3_STZM_024,,5,other,L3_STZM,Female CISF Staff,Santacruz Metro: Female CISF Staff,,,,0
+fac_L3_VIDN_001,L1,1,elevator,L3_VIDN,L1,Bandra Colony Elevator L1 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_VIDN_002,L2,1,elevator,L3_VIDN,L2,Bandra Colony Elevator L2 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_VIDN_003,L3,1,elevator,L3_VIDN,L3,Bandra Colony Elevator L3 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_VIDN_004,L4,1,elevator,L3_VIDN,L4,Bandra Colony Elevator L4 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_VIDN_005,L5,1,elevator,L3_VIDN,L5,Bandra Colony Elevator L5 (Ancillery),Ancillery; outside station,,,1
+fac_L3_VIDN_006,C-P,1,escalator,L3_VIDN,C-P,Bandra Colony Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_VIDN_007,C-P,1,escalator,L3_VIDN,C-P,Bandra Colony Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_VIDN_008,C-P,1,escalator,L3_VIDN,C-P,Bandra Colony Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_VIDN_009,C-P,1,escalator,L3_VIDN,C-P,Bandra Colony Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_VIDN_010,C-P,1,escalator,L3_VIDN,C-P,Bandra Colony Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_VIDN_011,S-C,1,escalator,L3_VIDN,S-C,Bandra Colony Escalator S-C (Street to Concourse),Street to Concourse; Inside station,,,2
+fac_L3_VIDN_012,C-P,1,escalator,L3_VIDN,C-P,Bandra Colony Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_VIDN_013,,6,other,L3_VIDN,First Aid Assistance,Bandra Colony: First Aid Assistance,,,,0
+fac_L3_VIDN_014,,4,other,L3_VIDN,Extra Wide Automatic Flag Gates,Bandra Colony: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_VIDN_015,,6,other,L3_VIDN,Separate Toilets,Bandra Colony: Separate Toilets,,,,0
+fac_L3_VIDN_016,,4,other,L3_VIDN,Group Ticketing,Bandra Colony: Group Ticketing,,,,0
+fac_L3_VIDN_017,,4,fare-vending-machine,L3_VIDN,Ticket vending & Card recharge,Bandra Colony: Ticket vending & Card recharge,,,,0
+fac_L3_VIDN_018,,5,other,L3_VIDN,Customer care,Bandra Colony: Customer care,,,,0
+fac_L3_VIDN_019,,6,other,L3_VIDN,Drinking water facility,Bandra Colony: Drinking water facility,,,,0
+fac_L3_VIDN_020,,6,other,L3_VIDN,Public Wifi Available,Bandra Colony: Public Wifi Available,,,,0
+fac_L3_VIDN_021,,5,other,L3_VIDN,Female CISF Staff,Bandra Colony: Female CISF Staff,,,,0
+fac_L3_BDRM_001,L4,1,elevator,L3_BDRM,L4,Bandra-Kurla Complex Elevator L4 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_BDRM_002,L5,1,elevator,L3_BDRM,L5,Bandra-Kurla Complex Elevator L5 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_BDRM_003,L6,1,elevator,L3_BDRM,L6,Bandra-Kurla Complex Elevator L6 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_BDRM_004,L7,1,elevator,L3_BDRM,L7,Bandra-Kurla Complex Elevator L7 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_BDRM_005,L8,1,elevator,L3_BDRM,L8,Bandra-Kurla Complex Elevator L8 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_BDRM_006,L12,1,elevator,L3_BDRM,L12,Bandra-Kurla Complex Elevator L12 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_BDRM_007,L3,1,elevator,L3_BDRM,L3,Bandra-Kurla Complex Elevator L3 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_BDRM_008,S-Fob,1,escalator,L3_BDRM,S-Fob,Bandra-Kurla Complex Escalator S-Fob (Street to Foot Over Bridge),Street to Foot Over Bridge; outside station,,,2
+fac_L3_BDRM_009,C-P,1,escalator,L3_BDRM,C-P,Bandra-Kurla Complex Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_BDRM_010,C-P,1,escalator,L3_BDRM,C-P,Bandra-Kurla Complex Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_BDRM_011,C-P,1,escalator,L3_BDRM,C-P,Bandra-Kurla Complex Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_BDRM_012,C-P,1,escalator,L3_BDRM,C-P,Bandra-Kurla Complex Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_BDRM_013,C-P,1,escalator,L3_BDRM,C-P,Bandra-Kurla Complex Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_BDRM_014,C-P,1,escalator,L3_BDRM,C-P,Bandra-Kurla Complex Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_BDRM_015,C-P,1,escalator,L3_BDRM,C-P,Bandra-Kurla Complex Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_BDRM_016,C-P,1,escalator,L3_BDRM,C-P,Bandra-Kurla Complex Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_BDRM_017,L1,1,elevator,L3_BDRM,L1,Bandra-Kurla Complex Elevator L1 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_BDRM_018,L2,1,elevator,L3_BDRM,L2,Bandra-Kurla Complex Elevator L2 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_BDRM_019,S-Fob,1,escalator,L3_BDRM,S-Fob,Bandra-Kurla Complex Escalator S-Fob (Street to Foot Over Bridge),Street to Foot Over Bridge; outside station,,,2
+fac_L3_BDRM_020,,6,other,L3_BDRM,First Aid Assistance,Bandra-Kurla Complex: First Aid Assistance,,,,0
+fac_L3_BDRM_021,,4,other,L3_BDRM,Extra Wide Automatic Flag Gates,Bandra-Kurla Complex: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_BDRM_022,,6,other,L3_BDRM,Separate Toilets,Bandra-Kurla Complex: Separate Toilets,,,,0
+fac_L3_BDRM_023,,4,other,L3_BDRM,Group Ticketing,Bandra-Kurla Complex: Group Ticketing,,,,0
+fac_L3_BDRM_024,,4,fare-vending-machine,L3_BDRM,Ticket vending & Card recharge,Bandra-Kurla Complex: Ticket vending & Card recharge,,,,0
+fac_L3_BDRM_025,,5,other,L3_BDRM,Customer care,Bandra-Kurla Complex: Customer care,,,,0
+fac_L3_BDRM_026,,6,other,L3_BDRM,Drinking water facility,Bandra-Kurla Complex: Drinking water facility,,,,0
+fac_L3_BDRM_027,,6,other,L3_BDRM,Public Wifi Available,Bandra-Kurla Complex: Public Wifi Available,,,,0
+fac_L3_BDRM_028,,5,other,L3_BDRM,Female CISF Staff,Bandra-Kurla Complex: Female CISF Staff,,,,0
+fac_L3_DHAV_001,C-P,1,escalator,L3_DHAV,C-P,Dharavi Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DHAV_002,C-P,1,escalator,L3_DHAV,C-P,Dharavi Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DHAV_003,C-P,1,escalator,L3_DHAV,C-P,Dharavi Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DHAV_004,C-P,1,escalator,L3_DHAV,C-P,Dharavi Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DHAV_005,C-P,1,escalator,L3_DHAV,C-P,Dharavi Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DHAV_006,C-P,1,escalator,L3_DHAV,C-P,Dharavi Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DHAV_007,L5,1,elevator,L3_DHAV,L5,Dharavi Elevator L5 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_DHAV_008,L4,1,elevator,L3_DHAV,L4,Dharavi Elevator L4 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_DHAV_009,L3,1,elevator,L3_DHAV,L3,Dharavi Elevator L3 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_DHAV_010,L2,1,elevator,L3_DHAV,L2,Dharavi Elevator L2 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_DHAV_011,L1,1,elevator,L3_DHAV,L1,Dharavi Elevator L1 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_DHAV_012,,6,other,L3_DHAV,First Aid Assistance,Dharavi: First Aid Assistance,,,,0
+fac_L3_DHAV_013,,4,other,L3_DHAV,Extra Wide Automatic Flag Gates,Dharavi: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_DHAV_014,,6,other,L3_DHAV,Separate Toilets,Dharavi: Separate Toilets,,,,0
+fac_L3_DHAV_015,,4,other,L3_DHAV,Group Ticketing,Dharavi: Group Ticketing,,,,0
+fac_L3_DHAV_016,,4,fare-vending-machine,L3_DHAV,Ticket vending & Card recharge,Dharavi: Ticket vending & Card recharge,,,,0
+fac_L3_DHAV_017,,5,other,L3_DHAV,Customer care,Dharavi: Customer care,,,,0
+fac_L3_DHAV_018,,6,other,L3_DHAV,Drinking water facility,Dharavi: Drinking water facility,,,,0
+fac_L3_DHAV_019,,6,other,L3_DHAV,Public Wifi Available,Dharavi: Public Wifi Available,,,,0
+fac_L3_DHAV_020,,5,other,L3_DHAV,Female CISF Staff,Dharavi: Female CISF Staff,,,,0
+fac_L3_SDIT_001,S-C,1,escalator,L3_SDIT,S-C,Shitala Devi Mandir Escalator S-C (Street to Concourse),Street to Concourse; Inside station,,,2
+fac_L3_SDIT_002,M-P,1,escalator,L3_SDIT,M-P,Shitala Devi Mandir Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside station,,,2
+fac_L3_SDIT_003,M-P,1,escalator,L3_SDIT,M-P,Shitala Devi Mandir Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside station,,,2
+fac_L3_SDIT_004,C-M,1,escalator,L3_SDIT,C-M,Shitala Devi Mandir Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside station,,,2
+fac_L3_SDIT_005,C-M,1,escalator,L3_SDIT,C-M,Shitala Devi Mandir Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside station,,,2
+fac_L3_SDIT_006,M-P,1,escalator,L3_SDIT,M-P,Shitala Devi Mandir Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside station,,,2
+fac_L3_SDIT_007,C-M,1,escalator,L3_SDIT,C-M,Shitala Devi Mandir Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside station,,,2
+fac_L3_SDIT_008,M-P,1,escalator,L3_SDIT,M-P,Shitala Devi Mandir Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside station,,,2
+fac_L3_SDIT_009,M-P,1,escalator,L3_SDIT,M-P,Shitala Devi Mandir Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside station,,,2
+fac_L3_SDIT_010,C-M,1,escalator,L3_SDIT,C-M,Shitala Devi Mandir Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside station,,,2
+fac_L3_SDIT_011,C-M,1,escalator,L3_SDIT,C-M,Shitala Devi Mandir Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside station,,,2
+fac_L3_SDIT_012,M-P,1,escalator,L3_SDIT,M-P,Shitala Devi Mandir Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside station,,,2
+fac_L3_SDIT_013,M-P,1,escalator,L3_SDIT,M-P,Shitala Devi Mandir Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside station,,,2
+fac_L3_SDIT_014,C-M,1,escalator,L3_SDIT,C-M,Shitala Devi Mandir Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside station,,,2
+fac_L3_SDIT_015,C-M,1,escalator,L3_SDIT,C-M,Shitala Devi Mandir Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside station,,,2
+fac_L3_SDIT_016,L6,1,elevator,L3_SDIT,L6,Shitala Devi Mandir Elevator L6 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_SDIT_017,L5,1,elevator,L3_SDIT,L5,Shitala Devi Mandir Elevator L5 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_SDIT_018,L3,1,elevator,L3_SDIT,L3,Shitala Devi Mandir Elevator L3 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_SDIT_019,L2,1,elevator,L3_SDIT,L2,Shitala Devi Mandir Elevator L2 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_SDIT_020,L1,1,elevator,L3_SDIT,L1,Shitala Devi Mandir Elevator L1 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_SDIT_021,,6,other,L3_SDIT,First Aid Assistance,Shitala Devi Mandir: First Aid Assistance,,,,0
+fac_L3_SDIT_022,,4,other,L3_SDIT,Extra Wide Automatic Flag Gates,Shitala Devi Mandir: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_SDIT_023,,6,other,L3_SDIT,Separate Toilets,Shitala Devi Mandir: Separate Toilets,,,,0
+fac_L3_SDIT_024,,4,other,L3_SDIT,Group Ticketing,Shitala Devi Mandir: Group Ticketing,,,,0
+fac_L3_SDIT_025,,4,fare-vending-machine,L3_SDIT,Ticket vending & Card recharge,Shitala Devi Mandir: Ticket vending & Card recharge,,,,0
+fac_L3_SDIT_026,,5,other,L3_SDIT,Customer care,Shitala Devi Mandir: Customer care,,,,0
+fac_L3_SDIT_027,,6,other,L3_SDIT,Drinking water facility,Shitala Devi Mandir: Drinking water facility,,,,0
+fac_L3_SDIT_028,,6,other,L3_SDIT,Public Wifi Available,Shitala Devi Mandir: Public Wifi Available,,,,0
+fac_L3_SDIT_029,,5,other,L3_SDIT,Female CISF Staff,Shitala Devi Mandir: Female CISF Staff,,,,0
+fac_L3_DDRM_001,C-P,1,escalator,L3_DDRM,C-P,Dadar Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DDRM_002,C-P,1,escalator,L3_DDRM,C-P,Dadar Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DDRM_003,C-P,1,escalator,L3_DDRM,C-P,Dadar Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DDRM_004,C-P,1,escalator,L3_DDRM,C-P,Dadar Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DDRM_005,C-P,1,escalator,L3_DDRM,C-P,Dadar Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DDRM_006,C-P,1,escalator,L3_DDRM,C-P,Dadar Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DDRM_007,C-P,1,escalator,L3_DDRM,C-P,Dadar Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DDRM_008,C-P,1,escalator,L3_DDRM,C-P,Dadar Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DDRM_009,C-P,1,escalator,L3_DDRM,C-P,Dadar Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DDRM_010,C-P,1,escalator,L3_DDRM,C-P,Dadar Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DDRM_011,C-P,1,escalator,L3_DDRM,C-P,Dadar Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DDRM_012,C-P,1,escalator,L3_DDRM,C-P,Dadar Metro Escalator C-P (Concourse to Platfrom),Concourse to Platfrom; Inside station,,,2
+fac_L3_DDRM_013,L4,1,elevator,L3_DDRM,L4,Dadar Metro Elevator L4 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_DDRM_014,L3,1,elevator,L3_DDRM,L3,Dadar Metro Elevator L3 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_DDRM_015,L2,1,elevator,L3_DDRM,L2,Dadar Metro Elevator L2 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_DDRM_016,L1,1,elevator,L3_DDRM,L1,Dadar Metro Elevator L1 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_DDRM_017,,6,other,L3_DDRM,First Aid Assistance,Dadar Metro: First Aid Assistance,,,,0
+fac_L3_DDRM_018,,4,other,L3_DDRM,Extra Wide Automatic Flag Gates,Dadar Metro: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_DDRM_019,,6,other,L3_DDRM,Separate Toilets,Dadar Metro: Separate Toilets,,,,0
+fac_L3_DDRM_020,,4,other,L3_DDRM,Group Ticketing,Dadar Metro: Group Ticketing,,,,0
+fac_L3_DDRM_021,,4,fare-vending-machine,L3_DDRM,Ticket vending & Card recharge,Dadar Metro: Ticket vending & Card recharge,,,,0
+fac_L3_DDRM_022,,5,other,L3_DDRM,Customer care,Dadar Metro: Customer care,,,,0
+fac_L3_DDRM_023,,6,other,L3_DDRM,Drinking water facility,Dadar Metro: Drinking water facility,,,,0
+fac_L3_DDRM_024,,6,other,L3_DDRM,Public Wifi Available,Dadar Metro: Public Wifi Available,,,,0
+fac_L3_DDRM_025,,5,other,L3_DDRM,Female CISF Staff,Dadar Metro: Female CISF Staff,,,,0
+fac_L3_SIDV_001,C-P,1,escalator,L3_SIDV,C-P,Siddhivinayak Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_SIDV_002,C-P,1,escalator,L3_SIDV,C-P,Siddhivinayak Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_SIDV_003,C-P,1,escalator,L3_SIDV,C-P,Siddhivinayak Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_SIDV_004,C-P,1,escalator,L3_SIDV,C-P,Siddhivinayak Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_SIDV_005,C-P,1,escalator,L3_SIDV,C-P,Siddhivinayak Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_SIDV_006,L6,1,elevator,L3_SIDV,L6,Siddhivinayak Elevator L6 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_SIDV_007,C-P,1,escalator,L3_SIDV,C-P,Siddhivinayak Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_SIDV_008,C-P,1,escalator,L3_SIDV,C-P,Siddhivinayak Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_SIDV_009,C-P,1,escalator,L3_SIDV,C-P,Siddhivinayak Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_SIDV_010,S-C,1,escalator,L3_SIDV,S-C,Siddhivinayak Escalator S-C (Subway to Concourse),Subway to Concourse; Inside station,,,2
+fac_L3_SIDV_011,S-S,1,escalator,L3_SIDV,S-S,Siddhivinayak Escalator S-S (Street to Subway),Street to Subway; Inside station,,,2
+fac_L3_SIDV_012,S-C,1,escalator,L3_SIDV,S-C,Siddhivinayak Escalator S-C (Subway to Concourse),Subway to Concourse; Inside station,,,2
+fac_L3_SIDV_013,S-S,1,escalator,L3_SIDV,S-S,Siddhivinayak Escalator S-S (Street to Subway),Street to Subway; Inside station,,,2
+fac_L3_SIDV_014,L5,1,elevator,L3_SIDV,L5,Siddhivinayak Elevator L5 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_SIDV_015,L4,1,elevator,L3_SIDV,L4,Siddhivinayak Elevator L4 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_SIDV_016,L3,1,elevator,L3_SIDV,L3,Siddhivinayak Elevator L3 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_SIDV_017,L2,1,elevator,L3_SIDV,L2,Siddhivinayak Elevator L2 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_SIDV_018,L1,1,elevator,L3_SIDV,L1,Siddhivinayak Elevator L1 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_SIDV_019,,6,other,L3_SIDV,First Aid Assistance,Siddhivinayak: First Aid Assistance,,,,0
+fac_L3_SIDV_020,,4,other,L3_SIDV,Extra Wide Automatic Flag Gates,Siddhivinayak: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_SIDV_021,,6,other,L3_SIDV,Separate Toilets,Siddhivinayak: Separate Toilets,,,,0
+fac_L3_SIDV_022,,4,other,L3_SIDV,Group Ticketing,Siddhivinayak: Group Ticketing,,,,0
+fac_L3_SIDV_023,,4,fare-vending-machine,L3_SIDV,Ticket vending & Card recharge,Siddhivinayak: Ticket vending & Card recharge,,,,0
+fac_L3_SIDV_024,,5,other,L3_SIDV,Customer care,Siddhivinayak: Customer care,,,,0
+fac_L3_SIDV_025,,6,other,L3_SIDV,Drinking water facility,Siddhivinayak: Drinking water facility,,,,0
+fac_L3_SIDV_026,,6,other,L3_SIDV,Public Wifi Available,Siddhivinayak: Public Wifi Available,,,,0
+fac_L3_SIDV_027,,5,other,L3_SIDV,Female CISF Staff,Siddhivinayak: Female CISF Staff,,,,0
+fac_L3_WOR_001,C-P,1,escalator,L3_WOR,C-P,Worli Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_WOR_002,C-P,1,escalator,L3_WOR,C-P,Worli Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_WOR_003,C-P,1,escalator,L3_WOR,C-P,Worli Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_WOR_004,C-P,1,escalator,L3_WOR,C-P,Worli Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_WOR_005,C-P,1,escalator,L3_WOR,C-P,Worli Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_WOR_006,C-P,1,escalator,L3_WOR,C-P,Worli Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_WOR_007,L4,1,elevator,L3_WOR,L4,Worli Elevator L4 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_WOR_008,L3,1,elevator,L3_WOR,L3,Worli Elevator L3 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_WOR_009,L2,1,elevator,L3_WOR,L2,Worli Elevator L2 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_WOR_010,L1,1,elevator,L3_WOR,L1,Worli Elevator L1 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_WOR_011,,6,other,L3_WOR,First Aid Assistance,Worli: First Aid Assistance,,,,0
+fac_L3_WOR_012,,4,other,L3_WOR,Extra Wide Automatic Flag Gates,Worli: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_WOR_013,,6,other,L3_WOR,Separate Toilets,Worli: Separate Toilets,,,,0
+fac_L3_WOR_014,,4,other,L3_WOR,Group Ticketing,Worli: Group Ticketing,,,,0
+fac_L3_WOR_015,,4,fare-vending-machine,L3_WOR,Ticket vending & Card recharge,Worli: Ticket vending & Card recharge,,,,0
+fac_L3_WOR_016,,5,other,L3_WOR,Customer care,Worli: Customer care,,,,0
+fac_L3_WOR_017,,6,other,L3_WOR,Drinking water facility,Worli: Drinking water facility,,,,0
+fac_L3_WOR_018,,6,other,L3_WOR,Public Wifi Available,Worli: Public Wifi Available,,,,0
+fac_L3_WOR_019,,5,other,L3_WOR,Female CISF Staff,Worli: Female CISF Staff,,,,0
+fac_L3_ACA_001,C-P,1,escalator,L3_ACA,C-P,Acharya Atre Chowk Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_ACA_002,C-P,1,escalator,L3_ACA,C-P,Acharya Atre Chowk Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_ACA_003,C-P,1,escalator,L3_ACA,C-P,Acharya Atre Chowk Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_ACA_004,C-P,1,escalator,L3_ACA,C-P,Acharya Atre Chowk Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_ACA_005,C-P,1,escalator,L3_ACA,C-P,Acharya Atre Chowk Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_ACA_006,C-P,1,escalator,L3_ACA,C-P,Acharya Atre Chowk Escalator C-P (Concourse to Platform),Concourse to Platform; Inside station,,,2
+fac_L3_ACA_007,L5,1,elevator,L3_ACA,L5,Acharya Atre Chowk Elevator L5 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_ACA_008,L4,1,elevator,L3_ACA,L4,Acharya Atre Chowk Elevator L4 (Concourse To Platform),Concourse To Platform; Inside station,,,1
+fac_L3_ACA_009,L3,1,elevator,L3_ACA,L3,Acharya Atre Chowk Elevator L3 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_ACA_010,L2,1,elevator,L3_ACA,L2,Acharya Atre Chowk Elevator L2 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_ACA_011,L1,1,elevator,L3_ACA,L1,Acharya Atre Chowk Elevator L1 (Ground To Concourse),Ground To Concourse; outside station,,,1
+fac_L3_ACA_012,,6,other,L3_ACA,First Aid Assistance,Acharya Atre Chowk: First Aid Assistance,,,,0
+fac_L3_ACA_013,,4,other,L3_ACA,Extra Wide Automatic Flag Gates,Acharya Atre Chowk: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_ACA_014,,6,other,L3_ACA,Separate Toilets,Acharya Atre Chowk: Separate Toilets,,,,0
+fac_L3_ACA_015,,4,other,L3_ACA,Group Ticketing,Acharya Atre Chowk: Group Ticketing,,,,0
+fac_L3_ACA_016,,4,fare-vending-machine,L3_ACA,Ticket vending & Card recharge,Acharya Atre Chowk: Ticket vending & Card recharge,,,,0
+fac_L3_ACA_017,,5,other,L3_ACA,Customer care,Acharya Atre Chowk: Customer care,,,,0
+fac_L3_ACA_018,,6,other,L3_ACA,Drinking water facility,Acharya Atre Chowk: Drinking water facility,,,,0
+fac_L3_ACA_019,,6,other,L3_ACA,Public Wifi Available,Acharya Atre Chowk: Public Wifi Available,,,,0
+fac_L3_ACA_020,,5,other,L3_ACA,Female CISF Staff,Acharya Atre Chowk: Female CISF Staff,,,,0
+fac_L3_SCMU_001,C-P,1,escalator,L3_SCMU,C-P,Science Centre Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_SCMU_002,L6,1,elevator,L3_SCMU,L6,Science Centre Elevator L6 (Ancillery),Ancillery; Outside,,,1
+fac_L3_SCMU_003,L5,1,elevator,L3_SCMU,L5,Science Centre Elevator L5 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_SCMU_004,L4,1,elevator,L3_SCMU,L4,Science Centre Elevator L4 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_SCMU_005,L3,1,elevator,L3_SCMU,L3,Science Centre Elevator L3 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_SCMU_006,L2,1,elevator,L3_SCMU,L2,Science Centre Elevator L2 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_SCMU_007,L1,1,elevator,L3_SCMU,L1,Science Centre Elevator L1 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_SCMU_008,S-M,1,escalator,L3_SCMU,S-M,Science Centre Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_SCMU_009,S-M,1,escalator,L3_SCMU,S-M,Science Centre Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_SCMU_010,S-M,1,escalator,L3_SCMU,S-M,Science Centre Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_SCMU_011,S-M,1,escalator,L3_SCMU,S-M,Science Centre Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_SCMU_012,S-M,1,escalator,L3_SCMU,S-M,Science Centre Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_SCMU_013,M-C,1,escalator,L3_SCMU,M-C,Science Centre Escalator M-C (Mid Landing to Concourse),Mid Landing to Concourse; Inside,,,2
+fac_L3_SCMU_014,M-C,1,escalator,L3_SCMU,M-C,Science Centre Escalator M-C (Mid Landing to Concourse),Mid Landing to Concourse; Inside,,,2
+fac_L3_SCMU_015,M-C,1,escalator,L3_SCMU,M-C,Science Centre Escalator M-C (Mid Landing to Concourse),Mid Landing to Concourse; Inside,,,2
+fac_L3_SCMU_016,M-C,1,escalator,L3_SCMU,M-C,Science Centre Escalator M-C (Mid Landing to Concourse),Mid Landing to Concourse; Inside,,,2
+fac_L3_SCMU_017,M-C,1,escalator,L3_SCMU,M-C,Science Centre Escalator M-C (Mid Landing to Concourse),Mid Landing to Concourse; Inside,,,2
+fac_L3_SCMU_018,C-P,1,escalator,L3_SCMU,C-P,Science Centre Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_SCMU_019,C-P,1,escalator,L3_SCMU,C-P,Science Centre Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_SCMU_020,C-P,1,escalator,L3_SCMU,C-P,Science Centre Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_SCMU_021,C-P,1,escalator,L3_SCMU,C-P,Science Centre Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_SCMU_022,C-P,1,escalator,L3_SCMU,C-P,Science Centre Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_SCMU_023,,6,other,L3_SCMU,First Aid Assistance,Science Centre: First Aid Assistance,,,,0
+fac_L3_SCMU_024,,4,other,L3_SCMU,Extra Wide Automatic Flag Gates,Science Centre: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_SCMU_025,,6,other,L3_SCMU,Separate Toilets,Science Centre: Separate Toilets,,,,0
+fac_L3_SCMU_026,,4,fare-vending-machine,L3_SCMU,Ticket vending & Card recharge,Science Centre: Ticket vending & Card recharge,,,,0
+fac_L3_SCMU_027,,4,other,L3_SCMU,Group Ticketing,Science Centre: Group Ticketing,,,,0
+fac_L3_SCMU_028,,5,other,L3_SCMU,Customer care,Science Centre: Customer care,,,,0
+fac_L3_SCMU_029,,6,other,L3_SCMU,Drinking water facility,Science Centre: Drinking water facility,,,,0
+fac_L3_SCMU_030,,5,other,L3_SCMU,Female CISF Staff,Science Centre: Female CISF Staff,,,,0
+fac_L3_MLXM_001,C-P,1,escalator,L3_MLXM,C-P,Mahalaxmi Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_MLXM_002,L6,1,elevator,L3_MLXM,L6,Mahalaxmi Metro Elevator L6 (Ancillery),Ancillery; Outside,,,1
+fac_L3_MLXM_003,L1,1,elevator,L3_MLXM,L1,Mahalaxmi Metro Elevator L1 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_MLXM_004,L2,1,elevator,L3_MLXM,L2,Mahalaxmi Metro Elevator L2 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_MLXM_005,L3,1,elevator,L3_MLXM,L3,Mahalaxmi Metro Elevator L3 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_MLXM_006,L4,1,elevator,L3_MLXM,L4,Mahalaxmi Metro Elevator L4 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_MLXM_007,L5,1,elevator,L3_MLXM,L5,Mahalaxmi Metro Elevator L5 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_MLXM_008,S-M,1,escalator,L3_MLXM,S-M,Mahalaxmi Metro Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_MLXM_009,S-T,1,escalator,L3_MLXM,S-T,Mahalaxmi Metro Escalator S-T (Street to Top of Box),Street to Top of Box; Inside,,,2
+fac_L3_MLXM_010,S-C,1,escalator,L3_MLXM,S-C,Mahalaxmi Metro Escalator S-C (Street to Concourse),Street to Concourse; Inside,,,2
+fac_L3_MLXM_011,S-C,1,escalator,L3_MLXM,S-C,Mahalaxmi Metro Escalator S-C (Street to Concourse),Street to Concourse; Inside,,,2
+fac_L3_MLXM_012,T-C,1,escalator,L3_MLXM,T-C,Mahalaxmi Metro Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_MLXM_013,T-C,1,escalator,L3_MLXM,T-C,Mahalaxmi Metro Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_MLXM_014,C-P,1,escalator,L3_MLXM,C-P,Mahalaxmi Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_MLXM_015,C-P,1,escalator,L3_MLXM,C-P,Mahalaxmi Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_MLXM_016,C-P,1,escalator,L3_MLXM,C-P,Mahalaxmi Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_MLXM_017,C-P,1,escalator,L3_MLXM,C-P,Mahalaxmi Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_MLXM_018,C-P,1,escalator,L3_MLXM,C-P,Mahalaxmi Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_MLXM_019,,6,other,L3_MLXM,First Aid Assistance,Mahalaxmi Metro: First Aid Assistance,,,,0
+fac_L3_MLXM_020,,4,other,L3_MLXM,Extra Wide Automatic Flag Gates,Mahalaxmi Metro: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_MLXM_021,,6,other,L3_MLXM,Separate Toilets,Mahalaxmi Metro: Separate Toilets,,,,0
+fac_L3_MLXM_022,,4,fare-vending-machine,L3_MLXM,Ticket vending & Card recharge,Mahalaxmi Metro: Ticket vending & Card recharge,,,,0
+fac_L3_MLXM_023,,4,other,L3_MLXM,Group Ticketing,Mahalaxmi Metro: Group Ticketing,,,,0
+fac_L3_MLXM_024,,5,other,L3_MLXM,Customer care,Mahalaxmi Metro: Customer care,,,,0
+fac_L3_MLXM_025,,6,other,L3_MLXM,Drinking water facility,Mahalaxmi Metro: Drinking water facility,,,,0
+fac_L3_MLXM_026,,6,other,L3_MLXM,Public Wifi Available,Mahalaxmi Metro: Public Wifi Available,,,,0
+fac_L3_MLXM_027,,5,other,L3_MLXM,Female CISF Staff,Mahalaxmi Metro: Female CISF Staff,,,,0
+fac_L3_MCLM_001,C-P,1,escalator,L3_MCLM,C-P,Jagannath Shankar Sheth Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_MCLM_002,L3,1,elevator,L3_MCLM,L3,Jagannath Shankar Sheth Metro Elevator L3 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_MCLM_003,L1,1,elevator,L3_MCLM,L1,Jagannath Shankar Sheth Metro Elevator L1 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_MCLM_004,L2,1,elevator,L3_MCLM,L2,Jagannath Shankar Sheth Metro Elevator L2 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_MCLM_005,L4,1,elevator,L3_MCLM,L4,Jagannath Shankar Sheth Metro Elevator L4 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_MCLM_006,L5,1,elevator,L3_MCLM,L5,Jagannath Shankar Sheth Metro Elevator L5 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_MCLM_007,L6,1,elevator,L3_MCLM,L6,Jagannath Shankar Sheth Metro Elevator L6 (Ancillery),Ancillery; Outside,,,1
+fac_L3_MCLM_008,S-M,1,escalator,L3_MCLM,S-M,Jagannath Shankar Sheth Metro Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_MCLM_009,S-M,1,escalator,L3_MCLM,S-M,Jagannath Shankar Sheth Metro Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_MCLM_010,S-M,1,escalator,L3_MCLM,S-M,Jagannath Shankar Sheth Metro Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_MCLM_011,S-M,1,escalator,L3_MCLM,S-M,Jagannath Shankar Sheth Metro Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_MCLM_012,S-T,1,escalator,L3_MCLM,S-T,Jagannath Shankar Sheth Metro Escalator S-T (Street to Top of Box),Street to Top of Box; Inside,,,2
+fac_L3_MCLM_013,S-T,1,escalator,L3_MCLM,S-T,Jagannath Shankar Sheth Metro Escalator S-T (Street to Top of Box),Street to Top of Box; Inside,,,2
+fac_L3_MCLM_014,S-T,1,escalator,L3_MCLM,S-T,Jagannath Shankar Sheth Metro Escalator S-T (Street to Top of Box),Street to Top of Box; Inside,,,2
+fac_L3_MCLM_015,M-C,1,escalator,L3_MCLM,M-C,Jagannath Shankar Sheth Metro Escalator M-C (Mid Landing to Concourse),Mid Landing to Concourse; Inside,,,2
+fac_L3_MCLM_016,M-C,1,escalator,L3_MCLM,M-C,Jagannath Shankar Sheth Metro Escalator M-C (Mid Landing to Concourse),Mid Landing to Concourse; Inside,,,2
+fac_L3_MCLM_017,T-C,1,escalator,L3_MCLM,T-C,Jagannath Shankar Sheth Metro Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_MCLM_018,T-C,1,escalator,L3_MCLM,T-C,Jagannath Shankar Sheth Metro Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_MCLM_019,T-C,1,escalator,L3_MCLM,T-C,Jagannath Shankar Sheth Metro Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_MCLM_020,M-C,1,escalator,L3_MCLM,M-C,Jagannath Shankar Sheth Metro Escalator M-C (Mid Landing to Concourse),Mid Landing to Concourse; Inside,,,2
+fac_L3_MCLM_021,M-C,1,escalator,L3_MCLM,M-C,Jagannath Shankar Sheth Metro Escalator M-C (Mid Landing to Concourse),Mid Landing to Concourse; Inside,,,2
+fac_L3_MCLM_022,C-P,1,escalator,L3_MCLM,C-P,Jagannath Shankar Sheth Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_MCLM_023,C-P,1,escalator,L3_MCLM,C-P,Jagannath Shankar Sheth Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_MCLM_024,C-P,1,escalator,L3_MCLM,C-P,Jagannath Shankar Sheth Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_MCLM_025,C-P,1,escalator,L3_MCLM,C-P,Jagannath Shankar Sheth Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_MCLM_026,C-P,1,escalator,L3_MCLM,C-P,Jagannath Shankar Sheth Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_MCLM_027,,6,other,L3_MCLM,First Aid Assistance,Jagannath Shankar Sheth Metro: First Aid Assistance,,,,0
+fac_L3_MCLM_028,,4,other,L3_MCLM,Extra Wide Automatic Flag Gates,Jagannath Shankar Sheth Metro: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_MCLM_029,,6,other,L3_MCLM,Separate Toilets,Jagannath Shankar Sheth Metro: Separate Toilets,,,,0
+fac_L3_MCLM_030,,4,fare-vending-machine,L3_MCLM,Ticket vending & Card recharge,Jagannath Shankar Sheth Metro: Ticket vending & Card recharge,,,,0
+fac_L3_MCLM_031,,4,other,L3_MCLM,Group Ticketing,Jagannath Shankar Sheth Metro: Group Ticketing,,,,0
+fac_L3_MCLM_032,,5,other,L3_MCLM,Customer care,Jagannath Shankar Sheth Metro: Customer care,,,,0
+fac_L3_MCLM_033,,6,other,L3_MCLM,Drinking water facility,Jagannath Shankar Sheth Metro: Drinking water facility,,,,0
+fac_L3_MCLM_034,,6,other,L3_MCLM,Public Wifi Available,Jagannath Shankar Sheth Metro: Public Wifi Available,,,,0
+fac_L3_MCLM_035,,5,other,L3_MCLM,Female CISF Staff,Jagannath Shankar Sheth Metro: Female CISF Staff,,,,0
+fac_L3_GTRM_001,M-P,1,escalator,L3_GTRM,M-P,Grant Road Metro Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside,,,2
+fac_L3_GTRM_002,G-T,1,escalator,L3_GTRM,G-T,Grant Road Metro Escalator G-T (Ground to Top of Box),Ground to Top of Box; Inside,,,2
+fac_L3_GTRM_003,L1,1,elevator,L3_GTRM,L1,Grant Road Metro Elevator L1 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_GTRM_004,L2,1,elevator,L3_GTRM,L2,Grant Road Metro Elevator L2 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_GTRM_005,L3,1,elevator,L3_GTRM,L3,Grant Road Metro Elevator L3 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_GTRM_006,L4,1,elevator,L3_GTRM,L4,Grant Road Metro Elevator L4 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_GTRM_007,L5,1,elevator,L3_GTRM,L5,Grant Road Metro Elevator L5 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_GTRM_008,L6,1,elevator,L3_GTRM,L6,Grant Road Metro Elevator L6 (Ancillery),Ancillery; Outside,,,1
+fac_L3_GTRM_009,G-T,1,escalator,L3_GTRM,G-T,Grant Road Metro Escalator G-T (Ground to Top of Box),Ground to Top of Box; Inside,,,2
+fac_L3_GTRM_010,G-T,1,escalator,L3_GTRM,G-T,Grant Road Metro Escalator G-T (Ground to Top of Box),Ground to Top of Box; Inside,,,2
+fac_L3_GTRM_011,G-T,1,escalator,L3_GTRM,G-T,Grant Road Metro Escalator G-T (Ground to Top of Box),Ground to Top of Box; Inside,,,2
+fac_L3_GTRM_012,T-C,1,escalator,L3_GTRM,T-C,Grant Road Metro Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_GTRM_013,T-C,1,escalator,L3_GTRM,T-C,Grant Road Metro Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_GTRM_014,T-C,1,escalator,L3_GTRM,T-C,Grant Road Metro Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_GTRM_015,T-C,1,escalator,L3_GTRM,T-C,Grant Road Metro Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_GTRM_016,C-P,1,escalator,L3_GTRM,C-P,Grant Road Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_GTRM_017,C-P,1,escalator,L3_GTRM,C-P,Grant Road Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_GTRM_018,C-P,1,escalator,L3_GTRM,C-P,Grant Road Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_GTRM_019,C-M,1,escalator,L3_GTRM,C-M,Grant Road Metro Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside,,,2
+fac_L3_GTRM_020,C-M,1,escalator,L3_GTRM,C-M,Grant Road Metro Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside,,,2
+fac_L3_GTRM_021,C-P,1,escalator,L3_GTRM,C-P,Grant Road Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_GTRM_022,C-P,1,escalator,L3_GTRM,C-P,Grant Road Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_GTRM_023,C-P,1,escalator,L3_GTRM,C-P,Grant Road Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_GTRM_024,M-P,1,escalator,L3_GTRM,M-P,Grant Road Metro Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside,,,2
+fac_L3_GTRM_025,,6,other,L3_GTRM,First Aid Assistance,Grant Road Metro: First Aid Assistance,,,,0
+fac_L3_GTRM_026,,4,other,L3_GTRM,Extra Wide Automatic Flag Gates,Grant Road Metro: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_GTRM_027,,6,other,L3_GTRM,Separate Toilets,Grant Road Metro: Separate Toilets,,,,0
+fac_L3_GTRM_028,,4,fare-vending-machine,L3_GTRM,Ticket vending & Card recharge,Grant Road Metro: Ticket vending & Card recharge,,,,0
+fac_L3_GTRM_029,,4,other,L3_GTRM,Group Ticketing,Grant Road Metro: Group Ticketing,,,,0
+fac_L3_GTRM_030,,5,other,L3_GTRM,Customer care,Grant Road Metro: Customer care,,,,0
+fac_L3_GTRM_031,,6,other,L3_GTRM,Drinking water facility,Grant Road Metro: Drinking water facility,,,,0
+fac_L3_GTRM_032,,6,other,L3_GTRM,Public Wifi Available,Grant Road Metro: Public Wifi Available,,,,0
+fac_L3_GTRM_033,,5,other,L3_GTRM,Female CISF Staff,Grant Road Metro: Female CISF Staff,,,,0
+fac_L3_GIRG_001,G-T,1,escalator,L3_GIRG,G-T,Girgaon Escalator G-T (Ground to Top of Box),Ground to Top of Box; Inside,,,2
+fac_L3_GIRG_002,L1,1,elevator,L3_GIRG,L1,Girgaon Elevator L1 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_GIRG_003,L2,1,elevator,L3_GIRG,L2,Girgaon Elevator L2 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_GIRG_004,L3,1,elevator,L3_GIRG,L3,Girgaon Elevator L3 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_GIRG_005,L4,1,elevator,L3_GIRG,L4,Girgaon Elevator L4 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_GIRG_006,L5,1,elevator,L3_GIRG,L5,Girgaon Elevator L5 (Ancillery),Ancillery; Outside,,,1
+fac_L3_GIRG_007,G-T,1,escalator,L3_GIRG,G-T,Girgaon Escalator G-T (Ground to Top of Box),Ground to Top of Box; Inside,,,2
+fac_L3_GIRG_008,G-T,1,escalator,L3_GIRG,G-T,Girgaon Escalator G-T (Ground to Top of Box),Ground to Top of Box; Inside,,,2
+fac_L3_GIRG_009,G-T,1,escalator,L3_GIRG,G-T,Girgaon Escalator G-T (Ground to Top of Box),Ground to Top of Box; Inside,,,2
+fac_L3_GIRG_010,T-C,1,escalator,L3_GIRG,T-C,Girgaon Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_GIRG_011,T-C,1,escalator,L3_GIRG,T-C,Girgaon Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_GIRG_012,T-C,1,escalator,L3_GIRG,T-C,Girgaon Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_GIRG_013,T-C,1,escalator,L3_GIRG,T-C,Girgaon Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_GIRG_014,C-M,1,escalator,L3_GIRG,C-M,Girgaon Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside,,,2
+fac_L3_GIRG_015,C-P,1,escalator,L3_GIRG,C-P,Girgaon Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_GIRG_016,C-P,1,escalator,L3_GIRG,C-P,Girgaon Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_GIRG_017,C-P,1,escalator,L3_GIRG,C-P,Girgaon Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_GIRG_018,C-P,1,escalator,L3_GIRG,C-P,Girgaon Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_GIRG_019,C-P,1,escalator,L3_GIRG,C-P,Girgaon Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_GIRG_020,C-P,1,escalator,L3_GIRG,C-P,Girgaon Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_GIRG_021,C-P,1,escalator,L3_GIRG,C-P,Girgaon Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_GIRG_022,,6,other,L3_GIRG,First Aid Assistance,Girgaon: First Aid Assistance,,,,0
+fac_L3_GIRG_023,,4,other,L3_GIRG,Extra Wide Automatic Flag Gates,Girgaon: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_GIRG_024,,6,other,L3_GIRG,Separate Toilets,Girgaon: Separate Toilets,,,,0
+fac_L3_GIRG_025,,4,fare-vending-machine,L3_GIRG,Ticket vending & Card recharge,Girgaon: Ticket vending & Card recharge,,,,0
+fac_L3_GIRG_026,,4,other,L3_GIRG,Group Ticketing,Girgaon: Group Ticketing,,,,0
+fac_L3_GIRG_027,,5,other,L3_GIRG,Customer care,Girgaon: Customer care,,,,0
+fac_L3_GIRG_028,,6,other,L3_GIRG,Drinking water facility,Girgaon: Drinking water facility,,,,0
+fac_L3_GIRG_029,,6,other,L3_GIRG,Public Wifi Available,Girgaon: Public Wifi Available,,,,0
+fac_L3_GIRG_030,,5,other,L3_GIRG,Female CISF Staff,Girgaon: Female CISF Staff,,,,0
+fac_L3_KLBD_001,G-T,1,escalator,L3_KLBD,G-T,Kalbadevi Escalator G-T (Ground to Top of Box),Ground to Top of Box; Inside,,,2
+fac_L3_KLBD_002,L1,1,elevator,L3_KLBD,L1,Kalbadevi Elevator L1 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_KLBD_003,L2,1,elevator,L3_KLBD,L2,Kalbadevi Elevator L2 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_KLBD_004,L3,1,elevator,L3_KLBD,L3,Kalbadevi Elevator L3 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_KLBD_005,L4,1,elevator,L3_KLBD,L4,Kalbadevi Elevator L4 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_KLBD_006,L5,1,elevator,L3_KLBD,L5,Kalbadevi Elevator L5 (Ancillery),Ancillery; Outside,,,1
+fac_L3_KLBD_007,G-I,1,escalator,L3_KLBD,G-I,Kalbadevi Escalator G-I (Ground to Intermediate),Ground to Intermediate; Inside,,,2
+fac_L3_KLBD_008,G-I,1,escalator,L3_KLBD,G-I,Kalbadevi Escalator G-I (Ground to Intermediate),Ground to Intermediate; Inside,,,2
+fac_L3_KLBD_009,G-T,1,escalator,L3_KLBD,G-T,Kalbadevi Escalator G-T (Ground to Top of Box),Ground to Top of Box; Inside,,,2
+fac_L3_KLBD_010,I-C,1,escalator,L3_KLBD,I-C,Kalbadevi Escalator I-C (Intermediate to Concourse),Intermediate to Concourse; Inside,,,2
+fac_L3_KLBD_011,I-C,1,escalator,L3_KLBD,I-C,Kalbadevi Escalator I-C (Intermediate to Concourse),Intermediate to Concourse; Inside,,,2
+fac_L3_KLBD_012,T-C,1,escalator,L3_KLBD,T-C,Kalbadevi Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_KLBD_013,T-C,1,escalator,L3_KLBD,T-C,Kalbadevi Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_KLBD_014,C-M,1,escalator,L3_KLBD,C-M,Kalbadevi Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside,,,2
+fac_L3_KLBD_015,C-M,1,escalator,L3_KLBD,C-M,Kalbadevi Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside,,,2
+fac_L3_KLBD_016,C-M,1,escalator,L3_KLBD,C-M,Kalbadevi Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside,,,2
+fac_L3_KLBD_017,C-M,1,escalator,L3_KLBD,C-M,Kalbadevi Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside,,,2
+fac_L3_KLBD_018,M-P,1,escalator,L3_KLBD,M-P,Kalbadevi Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside,,,2
+fac_L3_KLBD_019,M-P,1,escalator,L3_KLBD,M-P,Kalbadevi Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside,,,2
+fac_L3_KLBD_020,M-P,1,escalator,L3_KLBD,M-P,Kalbadevi Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside,,,2
+fac_L3_KLBD_021,M-P,1,escalator,L3_KLBD,M-P,Kalbadevi Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside,,,2
+fac_L3_KLBD_022,M-P,1,escalator,L3_KLBD,M-P,Kalbadevi Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside,,,2
+fac_L3_KLBD_023,M-P,1,escalator,L3_KLBD,M-P,Kalbadevi Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside,,,2
+fac_L3_KLBD_024,,6,other,L3_KLBD,First Aid Assistance,Kalbadevi: First Aid Assistance,,,,0
+fac_L3_KLBD_025,,4,other,L3_KLBD,Extra Wide Automatic Flag Gates,Kalbadevi: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_KLBD_026,,6,other,L3_KLBD,Separate Toilets,Kalbadevi: Separate Toilets,,,,0
+fac_L3_KLBD_027,,4,fare-vending-machine,L3_KLBD,Ticket vending & Card recharge,Kalbadevi: Ticket vending & Card recharge,,,,0
+fac_L3_KLBD_028,,4,other,L3_KLBD,Group Ticketing,Kalbadevi: Group Ticketing,,,,0
+fac_L3_KLBD_029,,5,other,L3_KLBD,Customer care,Kalbadevi: Customer care,,,,0
+fac_L3_KLBD_030,,6,other,L3_KLBD,Drinking water facility,Kalbadevi: Drinking water facility,,,,0
+fac_L3_KLBD_031,,6,other,L3_KLBD,Public Wifi Available,Kalbadevi: Public Wifi Available,,,,0
+fac_L3_KLBD_032,,5,other,L3_KLBD,Female CISF Staff,Kalbadevi: Female CISF Staff,,,,0
+fac_L3_CSTM_001,G-T,1,escalator,L3_CSTM,G-T,Chhatrapati Shivaji Maharaj Terminus Metro Escalator G-T (Ground to Top of Box),Ground to Top of Box; Inside,,,2
+fac_L3_CSTM_002,L1,1,elevator,L3_CSTM,L1,Chhatrapati Shivaji Maharaj Terminus Metro Elevator L1 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_CSTM_003,L2,1,elevator,L3_CSTM,L2,Chhatrapati Shivaji Maharaj Terminus Metro Elevator L2 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_CSTM_004,L3,1,elevator,L3_CSTM,L3,Chhatrapati Shivaji Maharaj Terminus Metro Elevator L3 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_CSTM_005,L4,1,elevator,L3_CSTM,L4,Chhatrapati Shivaji Maharaj Terminus Metro Elevator L4 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_CSTM_006,L5,1,elevator,L3_CSTM,L5,Chhatrapati Shivaji Maharaj Terminus Metro Elevator L5 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_CSTM_007,L6,1,elevator,L3_CSTM,L6,Chhatrapati Shivaji Maharaj Terminus Metro Elevator L6 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_CSTM_008,L7,1,elevator,L3_CSTM,L7,Chhatrapati Shivaji Maharaj Terminus Metro Elevator L7 (Ancillery),Ancillery; Outside,,,1
+fac_L3_CSTM_009,G-T,1,escalator,L3_CSTM,G-T,Chhatrapati Shivaji Maharaj Terminus Metro Escalator G-T (Ground to Top of Box),Ground to Top of Box; Inside,,,2
+fac_L3_CSTM_010,G-T,1,escalator,L3_CSTM,G-T,Chhatrapati Shivaji Maharaj Terminus Metro Escalator G-T (Ground to Top of Box),Ground to Top of Box; Inside,,,2
+fac_L3_CSTM_011,G-T,1,escalator,L3_CSTM,G-T,Chhatrapati Shivaji Maharaj Terminus Metro Escalator G-T (Ground to Top of Box),Ground to Top of Box; Inside,,,2
+fac_L3_CSTM_012,G-T,1,escalator,L3_CSTM,G-T,Chhatrapati Shivaji Maharaj Terminus Metro Escalator G-T (Ground to Top of Box),Ground to Top of Box; Inside,,,2
+fac_L3_CSTM_013,T-C,1,escalator,L3_CSTM,T-C,Chhatrapati Shivaji Maharaj Terminus Metro Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_CSTM_014,T-C,1,escalator,L3_CSTM,T-C,Chhatrapati Shivaji Maharaj Terminus Metro Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_CSTM_015,T-C,1,escalator,L3_CSTM,T-C,Chhatrapati Shivaji Maharaj Terminus Metro Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_CSTM_016,T-C,1,escalator,L3_CSTM,T-C,Chhatrapati Shivaji Maharaj Terminus Metro Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_CSTM_017,T-C,1,escalator,L3_CSTM,T-C,Chhatrapati Shivaji Maharaj Terminus Metro Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_CSTM_018,C-P,1,escalator,L3_CSTM,C-P,Chhatrapati Shivaji Maharaj Terminus Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CSTM_019,C-P,1,escalator,L3_CSTM,C-P,Chhatrapati Shivaji Maharaj Terminus Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CSTM_020,C-P,1,escalator,L3_CSTM,C-P,Chhatrapati Shivaji Maharaj Terminus Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CSTM_021,C-P,1,escalator,L3_CSTM,C-P,Chhatrapati Shivaji Maharaj Terminus Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CSTM_022,C-P,1,escalator,L3_CSTM,C-P,Chhatrapati Shivaji Maharaj Terminus Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CSTM_023,C-P,1,escalator,L3_CSTM,C-P,Chhatrapati Shivaji Maharaj Terminus Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CSTM_024,C-P,1,escalator,L3_CSTM,C-P,Chhatrapati Shivaji Maharaj Terminus Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CSTM_025,C-P,1,escalator,L3_CSTM,C-P,Chhatrapati Shivaji Maharaj Terminus Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CSTM_026,,6,other,L3_CSTM,First Aid Assistance,Chhatrapati Shivaji Maharaj Terminus Metro: First Aid Assistance,,,,0
+fac_L3_CSTM_027,,4,other,L3_CSTM,Extra Wide Automatic Flag Gates,Chhatrapati Shivaji Maharaj Terminus Metro: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_CSTM_028,,6,other,L3_CSTM,Separate Toilets,Chhatrapati Shivaji Maharaj Terminus Metro: Separate Toilets,,,,0
+fac_L3_CSTM_029,,4,fare-vending-machine,L3_CSTM,Ticket vending & Card recharge,Chhatrapati Shivaji Maharaj Terminus Metro: Ticket vending & Card recharge,,,,0
+fac_L3_CSTM_030,,4,other,L3_CSTM,Group Ticketing,Chhatrapati Shivaji Maharaj Terminus Metro: Group Ticketing,,,,0
+fac_L3_CSTM_031,,5,other,L3_CSTM,Customer care,Chhatrapati Shivaji Maharaj Terminus Metro: Customer care,,,,0
+fac_L3_CSTM_032,,6,other,L3_CSTM,Drinking water facility,Chhatrapati Shivaji Maharaj Terminus Metro: Drinking water facility,,,,0
+fac_L3_CSTM_033,,6,other,L3_CSTM,Public Wifi Available,Chhatrapati Shivaji Maharaj Terminus Metro: Public Wifi Available,,,,0
+fac_L3_CSTM_034,,5,other,L3_CSTM,Female CISF Staff,Chhatrapati Shivaji Maharaj Terminus Metro: Female CISF Staff,,,,0
+fac_L3_HUC_001,S-T,1,escalator,L3_HUC,S-T,Hutatma Chowk Escalator S-T (Street to Top of Box),Street to Top of Box; Inside,,,2
+fac_L3_HUC_002,L1,1,elevator,L3_HUC,L1,Hutatma Chowk Elevator L1 (Ground To Concourse),Ground To Concourse; Inside,,,1
+fac_L3_HUC_003,L2,1,elevator,L3_HUC,L2,Hutatma Chowk Elevator L2 (Ground To Concourse),Ground To Concourse; Inside,,,1
+fac_L3_HUC_004,L3,1,elevator,L3_HUC,L3,Hutatma Chowk Elevator L3 (Ground To Concourse),Ground To Concourse; Inside,,,1
+fac_L3_HUC_005,L4,1,elevator,L3_HUC,L4,Hutatma Chowk Elevator L4 (Ground To Concourse),Ground To Concourse; Inside,,,1
+fac_L3_HUC_006,L5,1,elevator,L3_HUC,L5,Hutatma Chowk Elevator L5 (Ground To Concourse),Ground To Concourse; Inside,,,1
+fac_L3_HUC_007,L6,1,elevator,L3_HUC,L6,Hutatma Chowk Elevator L6 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_HUC_008,L7,1,elevator,L3_HUC,L7,Hutatma Chowk Elevator L7 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_HUC_009,L8,1,elevator,L3_HUC,L8,Hutatma Chowk Elevator L8 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_HUC_010,L9,1,elevator,L3_HUC,L9,Hutatma Chowk Elevator L9 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_HUC_011,L10,1,elevator,L3_HUC,L10,Hutatma Chowk Elevator L10 (Ground To Concourse),Ground To Concourse; Outside,,,1
+fac_L3_HUC_012,S-T,1,escalator,L3_HUC,S-T,Hutatma Chowk Escalator S-T (Street to Top of Box),Street to Top of Box; Inside,,,2
+fac_L3_HUC_013,T-C,1,escalator,L3_HUC,T-C,Hutatma Chowk Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_HUC_014,S-T,1,escalator,L3_HUC,S-T,Hutatma Chowk Escalator S-T (Street to Top of Box),Street to Top of Box; Inside,,,2
+fac_L3_HUC_015,T-C,1,escalator,L3_HUC,T-C,Hutatma Chowk Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_HUC_016,T-C,1,escalator,L3_HUC,T-C,Hutatma Chowk Escalator T-C (Top of Box to Concourse),Top of Box to Concourse; Inside,,,2
+fac_L3_HUC_017,S-C,1,escalator,L3_HUC,S-C,Hutatma Chowk Escalator S-C (Street to Concourse),Street to Concourse; Inside,,,2
+fac_L3_HUC_018,C-M,1,escalator,L3_HUC,C-M,Hutatma Chowk Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside,,,2
+fac_L3_HUC_019,C-M,1,escalator,L3_HUC,C-M,Hutatma Chowk Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside,,,2
+fac_L3_HUC_020,C-M,1,escalator,L3_HUC,C-M,Hutatma Chowk Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside,,,2
+fac_L3_HUC_021,C-M,1,escalator,L3_HUC,C-M,Hutatma Chowk Escalator C-M (Concourse to Mezzanine),Concourse to Mezzanine; Inside,,,2
+fac_L3_HUC_022,M-P,1,escalator,L3_HUC,M-P,Hutatma Chowk Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside,,,2
+fac_L3_HUC_023,M-P,1,escalator,L3_HUC,M-P,Hutatma Chowk Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside,,,2
+fac_L3_HUC_024,M-P,1,escalator,L3_HUC,M-P,Hutatma Chowk Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside,,,2
+fac_L3_HUC_025,M-P,1,escalator,L3_HUC,M-P,Hutatma Chowk Escalator M-P (Mezzanine to Platform),Mezzanine to Platform; Inside,,,2
+fac_L3_HUC_026,,6,other,L3_HUC,First Aid Assistance,Hutatma Chowk: First Aid Assistance,,,,0
+fac_L3_HUC_027,,4,other,L3_HUC,Extra Wide Automatic Flag Gates,Hutatma Chowk: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_HUC_028,,6,other,L3_HUC,Separate Toilets,Hutatma Chowk: Separate Toilets,,,,0
+fac_L3_HUC_029,,4,fare-vending-machine,L3_HUC,Ticket vending & Card recharge,Hutatma Chowk: Ticket vending & Card recharge,,,,0
+fac_L3_HUC_030,,4,other,L3_HUC,Group Ticketing,Hutatma Chowk: Group Ticketing,,,,0
+fac_L3_HUC_031,,5,other,L3_HUC,Customer care,Hutatma Chowk: Customer care,,,,0
+fac_L3_HUC_032,,6,other,L3_HUC,Drinking water facility,Hutatma Chowk: Drinking water facility,,,,0
+fac_L3_HUC_033,,6,other,L3_HUC,Public Wifi Available,Hutatma Chowk: Public Wifi Available,,,,0
+fac_L3_HUC_034,,5,other,L3_HUC,Female CISF Staff,Hutatma Chowk: Female CISF Staff,,,,0
+fac_L3_CHGM_001,S-M,1,escalator,L3_CHGM,S-M,Churchgate Metro Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_CHGM_002,L6,1,elevator,L3_CHGM,L6,Churchgate Metro Elevator L6 (Ancillery),Ancillery; Outside,,,1
+fac_L3_CHGM_003,L1,1,elevator,L3_CHGM,L1,Churchgate Metro Elevator L1 (Ground To Concourse),Ground To Concourse; Inside,,,1
+fac_L3_CHGM_004,L2,1,elevator,L3_CHGM,L2,Churchgate Metro Elevator L2 (Ground To Concourse),Ground To Concourse; Inside,,,1
+fac_L3_CHGM_005,L3,1,elevator,L3_CHGM,L3,Churchgate Metro Elevator L3 (Ground To Concourse),Ground To Concourse; Inside,,,1
+fac_L3_CHGM_006,L4,1,elevator,L3_CHGM,L4,Churchgate Metro Elevator L4 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_CHGM_007,L5,1,elevator,L3_CHGM,L5,Churchgate Metro Elevator L5 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_CHGM_008,M-C,1,escalator,L3_CHGM,M-C,Churchgate Metro Escalator M-C (Mid Landing to Concourse),Mid Landing to Concourse; Inside,,,2
+fac_L3_CHGM_009,S-M,1,escalator,L3_CHGM,S-M,Churchgate Metro Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_CHGM_010,M-C,1,escalator,L3_CHGM,M-C,Churchgate Metro Escalator M-C (Mid Landing to Concourse),Mid Landing to Concourse; Inside,,,2
+fac_L3_CHGM_011,S-M,1,escalator,L3_CHGM,S-M,Churchgate Metro Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_CHGM_012,M-C,1,escalator,L3_CHGM,M-C,Churchgate Metro Escalator M-C (Mid Landing to Concourse),Mid Landing to Concourse; Inside,,,2
+fac_L3_CHGM_013,S-M,1,escalator,L3_CHGM,S-M,Churchgate Metro Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_CHGM_014,C-P,1,escalator,L3_CHGM,C-P,Churchgate Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CHGM_015,C-P,1,escalator,L3_CHGM,C-P,Churchgate Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CHGM_016,C-P,1,escalator,L3_CHGM,C-P,Churchgate Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CHGM_017,C-P,1,escalator,L3_CHGM,C-P,Churchgate Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CHGM_018,C-P,1,escalator,L3_CHGM,C-P,Churchgate Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CHGM_019,C-P,1,escalator,L3_CHGM,C-P,Churchgate Metro Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CHGM_020,,6,other,L3_CHGM,First Aid Assistance,Churchgate Metro: First Aid Assistance,,,,0
+fac_L3_CHGM_021,,4,other,L3_CHGM,Extra Wide Automatic Flag Gates,Churchgate Metro: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_CHGM_022,,6,other,L3_CHGM,Separate Toilets,Churchgate Metro: Separate Toilets,,,,0
+fac_L3_CHGM_023,,4,fare-vending-machine,L3_CHGM,Ticket vending & Card recharge,Churchgate Metro: Ticket vending & Card recharge,,,,0
+fac_L3_CHGM_024,,4,other,L3_CHGM,Group Ticketing,Churchgate Metro: Group Ticketing,,,,0
+fac_L3_CHGM_025,,5,other,L3_CHGM,Customer care,Churchgate Metro: Customer care,,,,0
+fac_L3_CHGM_026,,6,other,L3_CHGM,Drinking water facility,Churchgate Metro: Drinking water facility,,,,0
+fac_L3_CHGM_027,,6,other,L3_CHGM,Public Wifi Available,Churchgate Metro: Public Wifi Available,,,,0
+fac_L3_CHGM_028,,5,other,L3_CHGM,Female CISF Staff,Churchgate Metro: Female CISF Staff,,,,0
+fac_L3_VIDB_001,C-P,1,escalator,L3_VIDB,C-P,Vidhan Bhavan Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_VIDB_002,M-C,1,escalator,L3_VIDB,M-C,Vidhan Bhavan Escalator M-C (Mezzanine to Concourse),Mezzanine to Concourse; Inside,,,2
+fac_L3_VIDB_003,L1,1,elevator,L3_VIDB,L1,Vidhan Bhavan Elevator L1 (Ground To Concourse),Ground To Concourse; Inside,,,1
+fac_L3_VIDB_004,L2,1,elevator,L3_VIDB,L2,Vidhan Bhavan Elevator L2 (Ground To Concourse),Ground To Concourse; Inside,,,1
+fac_L3_VIDB_005,L3,1,elevator,L3_VIDB,L3,Vidhan Bhavan Elevator L3 (Ground To Concourse),Ground To Concourse; Inside,,,1
+fac_L3_VIDB_006,L4,1,elevator,L3_VIDB,L4,Vidhan Bhavan Elevator L4 (Ground To Concourse),Ground To Concourse; Inside,,,1
+fac_L3_VIDB_007,L5,1,elevator,L3_VIDB,L5,Vidhan Bhavan Elevator L5 (Ground To Concourse),Ground To Concourse; Inside,,,1
+fac_L3_VIDB_008,L6,1,elevator,L3_VIDB,L6,Vidhan Bhavan Elevator L6 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_VIDB_009,L7,1,elevator,L3_VIDB,L7,Vidhan Bhavan Elevator L7 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_VIDB_010,L8,1,elevator,L3_VIDB,L8,Vidhan Bhavan Elevator L8 (Ancillery),Ancillery; Outside,,,1
+fac_L3_VIDB_011,S-M,1,escalator,L3_VIDB,S-M,Vidhan Bhavan Escalator S-M (Street to Mezzanine),Street to Mezzanine; Inside,,,2
+fac_L3_VIDB_012,S-M,1,escalator,L3_VIDB,S-M,Vidhan Bhavan Escalator S-M (Street to Mezzanine),Street to Mezzanine; Inside,,,2
+fac_L3_VIDB_013,S-M,1,escalator,L3_VIDB,S-M,Vidhan Bhavan Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_VIDB_014,S-M,1,escalator,L3_VIDB,S-M,Vidhan Bhavan Escalator S-M (Street to Mezzanine),Street to Mezzanine; Inside,,,2
+fac_L3_VIDB_015,S-M,1,escalator,L3_VIDB,S-M,Vidhan Bhavan Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_VIDB_016,M-C,1,escalator,L3_VIDB,M-C,Vidhan Bhavan Escalator M-C (Mezzanine to Concourse),Mezzanine to Concourse; Inside,,,2
+fac_L3_VIDB_017,M-C,1,escalator,L3_VIDB,M-C,Vidhan Bhavan Escalator M-C (Mezzanine to Concourse),Mezzanine to Concourse; Inside,,,2
+fac_L3_VIDB_018,M-C,1,escalator,L3_VIDB,M-C,Vidhan Bhavan Escalator M-C (Mid Landing to Concourse),Mid Landing to Concourse; Inside,,,2
+fac_L3_VIDB_019,M-C,1,escalator,L3_VIDB,M-C,Vidhan Bhavan Escalator M-C (Mid Landing to Concourse),Mid Landing to Concourse; Inside,,,2
+fac_L3_VIDB_020,C-P,1,escalator,L3_VIDB,C-P,Vidhan Bhavan Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_VIDB_021,C-P,1,escalator,L3_VIDB,C-P,Vidhan Bhavan Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_VIDB_022,C-P,1,escalator,L3_VIDB,C-P,Vidhan Bhavan Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_VIDB_023,C-P,1,escalator,L3_VIDB,C-P,Vidhan Bhavan Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_VIDB_024,C-P,1,escalator,L3_VIDB,C-P,Vidhan Bhavan Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_VIDB_025,S-S,1,escalator,L3_VIDB,S-S,Vidhan Bhavan Escalator S-S (Street to Subway lvl 01),Street to Subway lvl 01; Inside,,,2
+fac_L3_VIDB_026,S-S,1,escalator,L3_VIDB,S-S,Vidhan Bhavan Escalator S-S (Street to Subway lvl 01),Street to Subway lvl 01; Inside,,,2
+fac_L3_VIDB_027,S-M,1,escalator,L3_VIDB,S-M,Vidhan Bhavan Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_VIDB_028,S-M,1,escalator,L3_VIDB,S-M,Vidhan Bhavan Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_VIDB_029,S-S,1,escalator,L3_VIDB,S-S,Vidhan Bhavan Escalator S-S (Subway lvl 01 to Subway lvl 02),Subway lvl 01 to Subway lvl 02; Inside,,,2
+fac_L3_VIDB_030,S-S,1,escalator,L3_VIDB,S-S,Vidhan Bhavan Escalator S-S (Subway lvl 01 to Subway lvl 02),Subway lvl 01 to Subway lvl 02; Inside,,,2
+fac_L3_VIDB_031,M-S2,1,escalator,L3_VIDB,M-S2,Vidhan Bhavan Escalator M-S2 (Mid Landing to Subway lvl 02),Mid Landing to Subway lvl 02; Inside,,,2
+fac_L3_VIDB_032,M-S2,1,escalator,L3_VIDB,M-S2,Vidhan Bhavan Escalator M-S2 (Mid Landing to Subway lvl 02),Mid Landing to Subway lvl 02; Inside,,,2
+fac_L3_VIDB_033,,6,other,L3_VIDB,First Aid Assistance,Vidhan Bhavan: First Aid Assistance,,,,0
+fac_L3_VIDB_034,,4,other,L3_VIDB,Extra Wide Automatic Flag Gates,Vidhan Bhavan: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_VIDB_035,,6,other,L3_VIDB,Separate Toilets,Vidhan Bhavan: Separate Toilets,,,,0
+fac_L3_VIDB_036,,4,fare-vending-machine,L3_VIDB,Ticket vending & Card recharge,Vidhan Bhavan: Ticket vending & Card recharge,,,,0
+fac_L3_VIDB_037,,4,other,L3_VIDB,Group Ticketing,Vidhan Bhavan: Group Ticketing,,,,0
+fac_L3_VIDB_038,,5,other,L3_VIDB,Customer care,Vidhan Bhavan: Customer care,,,,0
+fac_L3_VIDB_039,,6,other,L3_VIDB,Drinking water facility,Vidhan Bhavan: Drinking water facility,,,,0
+fac_L3_VIDB_040,,6,other,L3_VIDB,Public Wifi Available,Vidhan Bhavan: Public Wifi Available,,,,0
+fac_L3_VIDB_041,,5,other,L3_VIDB,Female CISF Staff,Vidhan Bhavan: Female CISF Staff,,,,0
+fac_L3_CUP_001,S-M,1,escalator,L3_CUP,S-M,Cuffe Parade Escalator S-M (Street to Mid Landing),Street to Mid Landing; Inside,,,2
+fac_L3_CUP_002,S-P,1,escalator,L3_CUP,S-P,Cuffe Parade Escalator S-P (Street to Parking level),Street to Parking level; Inside,,,2
+fac_L3_CUP_003,S-P,1,escalator,L3_CUP,S-P,Cuffe Parade Escalator S-P (Street to Parking level),Street to Parking level; Inside,,,2
+fac_L3_CUP_004,L1,1,elevator,L3_CUP,L1,Cuffe Parade Elevator L1 (Ancillery),Ancillery; Outside,,,1
+fac_L3_CUP_005,L2,1,elevator,L3_CUP,L2,Cuffe Parade Elevator L2 (Ground To Concourse),Ground To Concourse; Inside,,,1
+fac_L3_CUP_006,L3,1,elevator,L3_CUP,L3,Cuffe Parade Elevator L3 (Ground To Concourse),Ground To Concourse; Inside,,,1
+fac_L3_CUP_007,L6,1,elevator,L3_CUP,L6,Cuffe Parade Elevator L6 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_CUP_008,L7,1,elevator,L3_CUP,L7,Cuffe Parade Elevator L7 (Concourse To Platform),Concourse To Platform; Inside,,,1
+fac_L3_CUP_009,P-C,1,escalator,L3_CUP,P-C,Cuffe Parade Escalator P-C (Parking level to Concourse),Parking level to Concourse; Inside,,,2
+fac_L3_CUP_010,P-C,1,escalator,L3_CUP,P-C,Cuffe Parade Escalator P-C (Parking level to Concourse),Parking level to Concourse; Inside,,,2
+fac_L3_CUP_011,M-C,1,escalator,L3_CUP,M-C,Cuffe Parade Escalator M-C (Mid Landing to Concourse),Mid Landing to Concourse; Inside,,,2
+fac_L3_CUP_012,C-P,1,escalator,L3_CUP,C-P,Cuffe Parade Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CUP_013,C-P,1,escalator,L3_CUP,C-P,Cuffe Parade Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CUP_014,C-P,1,escalator,L3_CUP,C-P,Cuffe Parade Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CUP_015,C-P,1,escalator,L3_CUP,C-P,Cuffe Parade Escalator C-P (Concourse to Platform),Concourse to Platform; Inside,,,2
+fac_L3_CUP_016,,6,other,L3_CUP,First Aid Assistance,Cuffe Parade: First Aid Assistance,,,,0
+fac_L3_CUP_017,,4,other,L3_CUP,Extra Wide Automatic Flag Gates,Cuffe Parade: Extra Wide Automatic Flag Gates,,,,0
+fac_L3_CUP_018,,6,other,L3_CUP,Separate Toilets,Cuffe Parade: Separate Toilets,,,,0
+fac_L3_CUP_019,,4,fare-vending-machine,L3_CUP,Ticket vending & Card recharge,Cuffe Parade: Ticket vending & Card recharge,,,,0
+fac_L3_CUP_020,,4,other,L3_CUP,Group Ticketing,Cuffe Parade: Group Ticketing,,,,0
+fac_L3_CUP_021,,5,other,L3_CUP,Customer care,Cuffe Parade: Customer care,,,,0
+fac_L3_CUP_022,,6,other,L3_CUP,Drinking water facility,Cuffe Parade: Drinking water facility,,,,0
+fac_L3_CUP_023,,6,other,L3_CUP,Public Wifi Available,Cuffe Parade: Public Wifi Available,,,,0
+fac_L3_CUP_024,,5,other,L3_CUP,Female CISF Staff,Cuffe Parade: Female CISF Staff,,,,0

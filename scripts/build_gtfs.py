@@ -460,6 +460,86 @@ def build_line3_hierarchy():
 
 build_line3_hierarchy()
 
+# Station-level amenities from station-detail station_facilities.
+# facility_class / facility_type follow the MBTA experimental GTFS-Facilities
+# schema (https://github.com/mbta/gtfs-documentation/blob/master/reference/gtfs.md).
+# Types not in that enum are recorded as "other" with the official name.
+L3_AMENITY_MAP = {
+    "First Aid Assistance": (6, "other"),
+    "Separate Toilets": (6, "other"),
+    "Extra Wide Automatic Flag Gates": (4, "other"),
+    "Group Ticketing": (4, "other"),
+    "Ticket vending & Card recharge": (4, "fare-vending-machine"),
+    "Customer care": (5, "other"),
+    "Drinking water facility": (6, "other"),
+    "Public Wifi Available": (6, "other"),
+    "Female CISF Staff": (5, "other"),
+    "Parking Facilities": (3, "parking-area"),
+}
+# Station-wide flags or on-board features, not a station facility:
+L3_AMENITY_SKIP = {
+    "Differently Abled Friendly",
+    "Reserved Spaces for wheelchair in train",
+}
+
+
+def line3_facilities():
+    """Build experimental GTFS-Facilities rows for Line 3 parent stations."""
+    facilities, properties = [], []
+    for s in STATIONS["lines"]["L3"]:
+        code = s["stop_code"]
+        parent_id = s["stop_id"]
+        station_name = s["name"]
+        detail = json.loads((DATA / "source" / "mmrcl" / "station-detail" / f"{code}.json").read_text())
+        seq = 0
+
+        def add_fac(ftype, fclass, short, long_name, desc, wheelchair, fcode=""):
+            nonlocal seq
+            seq += 1
+            fid = f"fac_{parent_id}_{seq:03d}"
+            facilities.append((
+                fid, fcode or "", fclass, ftype, parent_id,
+                short, long_name, desc or "", "", "", wheelchair,
+            ))
+            return fid
+
+        for item in detail.get("lifts") or []:
+            raw_type = (item.get("lift_type") or "").strip().lower()
+            if raw_type == "lift":
+                ftype, fclass, kind = "elevator", 1, "Elevator"
+            elif raw_type == "escalator":
+                ftype, fclass, kind = "escalator", 1, "Escalator"
+            else:
+                ftype, fclass, kind = "other", 0, item.get("lift_type") or "Equipment"
+            fcode = tidy_official(item.get("code") or "")
+            loc = tidy_official(item.get("description_location") or "")
+            place = tidy_official(item.get("available_outside_inside") or "")
+            short = fcode or kind
+            long_name = f"{station_name} {kind}" + (f" {fcode}" if fcode else "")
+            if loc:
+                long_name += f" ({loc})"
+            desc_parts = [part for part in (loc, place) if part]
+            wh = "1" if item.get("divyang_friendly") else "2"
+            fid = add_fac(ftype, fclass, short, long_name, "; ".join(desc_parts), wh, fcode)
+            if desc_parts:
+                properties.append((fid, "note", "; ".join(desc_parts)))
+
+        for kind in detail.get("station_facilities") or []:
+            for det in kind.get("detail_list") or []:
+                name = tidy_official(det.get("facility_name") or "")
+                if not name or name in L3_AMENITY_SKIP:
+                    continue
+                fclass, ftype = L3_AMENITY_MAP.get(name, (6, "other"))
+                long_name = f"{station_name}: {name}"
+                add_fac(ftype, fclass, name, long_name, "", "0")
+
+    definitions = [(
+        "note",
+        "Additional notes or information about the facility, such as the official location description.",
+        "Text",
+    )]
+    return facilities, properties, definitions
+
 
 def route_def(route_id):
     for r in NETWORK["routes"]:
@@ -1172,6 +1252,17 @@ def main():
     write_gtfs("attributions.txt", attributions,
                ["attribution_id", "organization_name", "is_producer", "is_operator", "is_authority", "attribution_url"])
 
+    # Experimental GTFS-Facilities extension (not in the official Schedule spec).
+    facilities, fac_props, fac_defs = line3_facilities()
+    write_gtfs("facilities.txt", facilities,
+               ["facility_id", "facility_code", "facility_class", "facility_type", "stop_id",
+                "facility_short_name", "facility_long_name", "facility_desc",
+                "facility_lat", "facility_lon", "wheelchair_facility"])
+    write_gtfs("facilities_properties.txt", fac_props,
+               ["facility_id", "property_id", "value"])
+    write_gtfs("facilities_properties_definitions.txt", fac_defs,
+               ["property_id", "definition", "possible_values"])
+
     # also root attributions.txt (same as suburban repos)
     (ROOT / "attributions.txt").write_text((OUT / "attributions.txt").read_text())
 
@@ -1201,7 +1292,8 @@ def main():
           f"frequencies {len(frequencies)} shapes {len({s[0] for s in shapes})} "
           f"leg_rules {len(leg_rules)} products {len({p[0] for p in products})} "
           f"transfers {len(transfers)} flagged {len(flagged)} "
-          f"l3_entrances {n_ent} open_omitted {n_omit} stations_with_closed {n_closed}")
+          f"l3_entrances {n_ent} open_omitted {n_omit} stations_with_closed {n_closed} "
+          f"facilities {len(facilities)} fac_props {len(fac_props)}")
     print("wrote", zip_path)
 
 

@@ -1,0 +1,464 @@
+facility_id,property_id,value
+fac_L3_ARYJ_001,note,PLATFORM TO 1st FLOOR; Inside station
+fac_L3_ARYJ_002,note,Subway To Platform; Inside station
+fac_L3_ARYJ_003,note,Subway To Platform; Inside station
+fac_L3_ARYJ_004,note,Subway To Platform; Inside station
+fac_L3_ARYJ_005,note,Subway To Platform; Inside
+fac_L3_ARYJ_006,note,Subway To Platform; Inside station
+fac_L3_ARYJ_007,note,PLATFORM TO 1st FLOOR; Inside
+fac_L3_SEPZ_001,note,Ground To Concourse; outside station
+fac_L3_SEPZ_002,note,Ground To Concourse; outside station
+fac_L3_SEPZ_003,note,Concourse To Platform; Inside station
+fac_L3_SEPZ_004,note,Concourse To Platform; Inside station
+fac_L3_SEPZ_005,note,Street to Concourse; Inside station
+fac_L3_SEPZ_006,note,Concourse to Platfrom; Inside station
+fac_L3_SEPZ_007,note,Concourse to Platfrom; Inside station
+fac_L3_SEPZ_008,note,Concourse to Platfrom; Inside station
+fac_L3_SEPZ_009,note,Concourse to Platfrom; Inside station
+fac_L3_MIDC_001,note,Ground To Concourse; outside station
+fac_L3_MIDC_002,note,Concourse To Platform; Inside station
+fac_L3_MIDC_003,note,Concourse To Platform; Inside station
+fac_L3_MIDC_004,note,Street to Concourse; Inside station
+fac_L3_MIDC_005,note,Street to Concourse; Inside station
+fac_L3_MIDC_006,note,Street to Concourse; Inside station
+fac_L3_MIDC_007,note,Concourse to Platfrom; Inside station
+fac_L3_MIDC_008,note,Concourse to Platfrom; Inside station
+fac_L3_MIDC_009,note,Concourse to Platfrom; Inside station
+fac_L3_MIDC_010,note,Concourse to Platfrom; Inside station
+fac_L3_MIDC_011,note,Ground To Concourse; outside station
+fac_L3_MNK_001,note,Ground To Concourse; outside station
+fac_L3_MNK_002,note,Ground To Concourse; outside station
+fac_L3_MNK_003,note,Ground To Concourse; outside station
+fac_L3_MNK_004,note,Concourse To Platform; Inside station
+fac_L3_MNK_005,note,Concourse To Platform; Inside station
+fac_L3_MNK_006,note,Concourse To Platform; Inside station
+fac_L3_MNK_007,note,Concourse To Platform; Inside station
+fac_L3_MNK_008,note,Street to Concourse; Inside station
+fac_L3_MNK_009,note,Concourse to Platfrom; Inside station
+fac_L3_MNK_010,note,Concourse to Platfrom; Inside station
+fac_L3_MNK_011,note,Concourse to Platfrom; Inside station
+fac_L3_MNK_012,note,Concourse to Platfrom; Inside station
+fac_L3_MNK_013,note,Concourse to Platfrom; Inside station
+fac_L3_MNK_014,note,Concourse to Platfrom; Inside station
+fac_L3_MNK_015,note,Street to Concourse; Inside station
+fac_L3_MNK_016,note,Ground To Concourse; outside station
+fac_L3_CSIA_001,note,Concourse To Platform; Inside station
+fac_L3_CSIA_002,note,Ground To Concourse; outside station
+fac_L3_CSIA_003,note,Ground To Concourse; outside station
+fac_L3_CSIA_004,note,Ground To Concourse; outside station
+fac_L3_CSIA_005,note,Concourse to Platfrom; Inside station
+fac_L3_CSIA_006,note,Concourse to Platfrom; Inside station
+fac_L3_CSIA_007,note,Concourse to Platfrom; Inside station
+fac_L3_CSIA_008,note,Concourse to Platfrom; Inside station
+fac_L3_CSIA_009,note,Concourse to Platfrom; Inside station
+fac_L3_CSIA_010,note,Concourse to Platfrom; Inside station
+fac_L3_CSIA_011,note,Street to Concourse; Inside station
+fac_L3_CSIA_012,note,Street to Concourse; Inside station
+fac_L3_CSIA_013,note,Street to Concourse; Inside station
+fac_L3_CSIA_014,note,Concourse To Platform; Inside station
+fac_L3_CSIA_015,note,Street to Concourse; Inside station
+fac_L3_SHRR_001,note,Concourse To Platform; Inside station
+fac_L3_SHRR_002,note,Concourse To Platform; Inside station
+fac_L3_SHRR_003,note,Ground To Concourse; outside station
+fac_L3_SHRR_004,note,Ground To Concourse; outside station
+fac_L3_SHRR_005,note,Subway; Inside station
+fac_L3_SHRR_006,note,Subway; Inside station
+fac_L3_SHRR_007,note,Concourse to Platfrom; Inside station
+fac_L3_SHRR_008,note,Concourse to Platfrom; Inside station
+fac_L3_SHRR_009,note,Concourse to Platfrom; Inside station
+fac_L3_SHRR_010,note,Concourse to Platfrom; Inside station
+fac_L3_SHRR_011,note,Concourse to Platfrom; Inside station
+fac_L3_SHRR_012,note,Concourse to Platfrom; Inside station
+fac_L3_CIAD_001,note,Concourse To Platform; Inside station
+fac_L3_CIAD_002,note,Concourse To Platform; Inside station
+fac_L3_CIAD_003,note,Ground To Concourse; outside station
+fac_L3_CIAD_004,note,Ground To Concourse; outside station
+fac_L3_CIAD_005,note,Subway; Inside station
+fac_L3_CIAD_006,note,Concourse to Platfrom; Inside station
+fac_L3_CIAD_007,note,Concourse to Platfrom; Inside station
+fac_L3_CIAD_008,note,Concourse to Platfrom; Inside station
+fac_L3_CIAD_009,note,Concourse to Platfrom; Inside station
+fac_L3_CIAD_010,note,Concourse to Platfrom; Inside station
+fac_L3_CIAD_011,note,Concourse to Platfrom; Inside station
+fac_L3_STZM_001,note,Ground To Concourse; outside station
+fac_L3_STZM_002,note,Ground To Concourse; outside station
+fac_L3_STZM_003,note,Ground To Concourse; outside station
+fac_L3_STZM_004,note,Concourse To Platform; Inside station
+fac_L3_STZM_005,note,Street to Concourse; Inside station
+fac_L3_STZM_006,note,Concourse to Platfrom; Inside station
+fac_L3_STZM_007,note,Concourse to Platfrom; Inside station
+fac_L3_STZM_008,note,Concourse to Platfrom; Inside station
+fac_L3_STZM_009,note,Concourse to Platfrom; Inside station
+fac_L3_STZM_010,note,Concourse to Platfrom; Inside station
+fac_L3_STZM_011,note,Street to Concourse; Inside station
+fac_L3_STZM_012,note,Street to Concourse; Inside station
+fac_L3_STZM_013,note,Concourse to Platfrom; Inside station
+fac_L3_STZM_014,note,Concourse To Platform; Inside station
+fac_L3_STZM_015,note,Ground To Concourse; outside station
+fac_L3_VIDN_001,note,Concourse To Platform; Inside station
+fac_L3_VIDN_002,note,Concourse To Platform; Inside station
+fac_L3_VIDN_003,note,Ground To Concourse; outside station
+fac_L3_VIDN_004,note,Ground To Concourse; outside station
+fac_L3_VIDN_005,note,Ancillery; outside station
+fac_L3_VIDN_006,note,Concourse to Platfrom; Inside station
+fac_L3_VIDN_007,note,Concourse to Platfrom; Inside station
+fac_L3_VIDN_008,note,Concourse to Platfrom; Inside station
+fac_L3_VIDN_009,note,Concourse to Platfrom; Inside station
+fac_L3_VIDN_010,note,Concourse to Platfrom; Inside station
+fac_L3_VIDN_011,note,Street to Concourse; Inside station
+fac_L3_VIDN_012,note,Concourse to Platfrom; Inside station
+fac_L3_BDRM_001,note,Concourse To Platform; Inside station
+fac_L3_BDRM_002,note,Ground To Concourse; outside station
+fac_L3_BDRM_003,note,Ground To Concourse; outside station
+fac_L3_BDRM_004,note,Ground To Concourse; outside station
+fac_L3_BDRM_005,note,Ground To Concourse; outside station
+fac_L3_BDRM_006,note,Ground To Concourse; outside station
+fac_L3_BDRM_007,note,Concourse To Platform; Inside station
+fac_L3_BDRM_008,note,Street to Foot Over Bridge; outside station
+fac_L3_BDRM_009,note,Concourse to Platfrom; Inside station
+fac_L3_BDRM_010,note,Concourse to Platfrom; Inside station
+fac_L3_BDRM_011,note,Concourse to Platfrom; Inside station
+fac_L3_BDRM_012,note,Concourse to Platfrom; Inside station
+fac_L3_BDRM_013,note,Concourse to Platfrom; Inside station
+fac_L3_BDRM_014,note,Concourse to Platfrom; Inside station
+fac_L3_BDRM_015,note,Concourse to Platfrom; Inside station
+fac_L3_BDRM_016,note,Concourse to Platfrom; Inside station
+fac_L3_BDRM_017,note,Concourse To Platform; Inside station
+fac_L3_BDRM_018,note,Concourse To Platform; Inside station
+fac_L3_BDRM_019,note,Street to Foot Over Bridge; outside station
+fac_L3_DHAV_001,note,Concourse to Platfrom; Inside station
+fac_L3_DHAV_002,note,Concourse to Platfrom; Inside station
+fac_L3_DHAV_003,note,Concourse to Platfrom; Inside station
+fac_L3_DHAV_004,note,Concourse to Platfrom; Inside station
+fac_L3_DHAV_005,note,Concourse to Platfrom; Inside station
+fac_L3_DHAV_006,note,Concourse to Platfrom; Inside station
+fac_L3_DHAV_007,note,Ground To Concourse; outside station
+fac_L3_DHAV_008,note,Ground To Concourse; outside station
+fac_L3_DHAV_009,note,Ground To Concourse; outside station
+fac_L3_DHAV_010,note,Concourse To Platform; Inside station
+fac_L3_DHAV_011,note,Concourse To Platform; Inside station
+fac_L3_SDIT_001,note,Street to Concourse; Inside station
+fac_L3_SDIT_002,note,Mezzanine to Platform; Inside station
+fac_L3_SDIT_003,note,Mezzanine to Platform; Inside station
+fac_L3_SDIT_004,note,Concourse to Mezzanine; Inside station
+fac_L3_SDIT_005,note,Concourse to Mezzanine; Inside station
+fac_L3_SDIT_006,note,Mezzanine to Platform; Inside station
+fac_L3_SDIT_007,note,Concourse to Mezzanine; Inside station
+fac_L3_SDIT_008,note,Mezzanine to Platform; Inside station
+fac_L3_SDIT_009,note,Mezzanine to Platform; Inside station
+fac_L3_SDIT_010,note,Concourse to Mezzanine; Inside station
+fac_L3_SDIT_011,note,Concourse to Mezzanine; Inside station
+fac_L3_SDIT_012,note,Mezzanine to Platform; Inside station
+fac_L3_SDIT_013,note,Mezzanine to Platform; Inside station
+fac_L3_SDIT_014,note,Concourse to Mezzanine; Inside station
+fac_L3_SDIT_015,note,Concourse to Mezzanine; Inside station
+fac_L3_SDIT_016,note,Concourse To Platform; Inside station
+fac_L3_SDIT_017,note,Concourse To Platform; Inside station
+fac_L3_SDIT_018,note,Ground To Concourse; outside station
+fac_L3_SDIT_019,note,Ground To Concourse; outside station
+fac_L3_SDIT_020,note,Ground To Concourse; outside station
+fac_L3_DDRM_001,note,Concourse to Platfrom; Inside station
+fac_L3_DDRM_002,note,Concourse to Platfrom; Inside station
+fac_L3_DDRM_003,note,Concourse to Platfrom; Inside station
+fac_L3_DDRM_004,note,Concourse to Platfrom; Inside station
+fac_L3_DDRM_005,note,Concourse to Platfrom; Inside station
+fac_L3_DDRM_006,note,Concourse to Platfrom; Inside station
+fac_L3_DDRM_007,note,Concourse to Platfrom; Inside station
+fac_L3_DDRM_008,note,Concourse to Platfrom; Inside station
+fac_L3_DDRM_009,note,Concourse to Platfrom; Inside station
+fac_L3_DDRM_010,note,Concourse to Platfrom; Inside station
+fac_L3_DDRM_011,note,Concourse to Platfrom; Inside station
+fac_L3_DDRM_012,note,Concourse to Platfrom; Inside station
+fac_L3_DDRM_013,note,Concourse To Platform; Inside station
+fac_L3_DDRM_014,note,Concourse To Platform; Inside station
+fac_L3_DDRM_015,note,Ground To Concourse; outside station
+fac_L3_DDRM_016,note,Ground To Concourse; outside station
+fac_L3_SIDV_001,note,Concourse to Platform; Inside station
+fac_L3_SIDV_002,note,Concourse to Platform; Inside station
+fac_L3_SIDV_003,note,Concourse to Platform; Inside station
+fac_L3_SIDV_004,note,Concourse to Platform; Inside station
+fac_L3_SIDV_005,note,Concourse to Platform; Inside station
+fac_L3_SIDV_006,note,Concourse To Platform; Inside station
+fac_L3_SIDV_007,note,Concourse to Platform; Inside station
+fac_L3_SIDV_008,note,Concourse to Platform; Inside station
+fac_L3_SIDV_009,note,Concourse to Platform; Inside station
+fac_L3_SIDV_010,note,Subway to Concourse; Inside station
+fac_L3_SIDV_011,note,Street to Subway; Inside station
+fac_L3_SIDV_012,note,Subway to Concourse; Inside station
+fac_L3_SIDV_013,note,Street to Subway; Inside station
+fac_L3_SIDV_014,note,Concourse To Platform; Inside station
+fac_L3_SIDV_015,note,Ground To Concourse; outside station
+fac_L3_SIDV_016,note,Ground To Concourse; outside station
+fac_L3_SIDV_017,note,Ground To Concourse; outside station
+fac_L3_SIDV_018,note,Ground To Concourse; outside station
+fac_L3_WOR_001,note,Concourse to Platform; Inside station
+fac_L3_WOR_002,note,Concourse to Platform; Inside station
+fac_L3_WOR_003,note,Concourse to Platform; Inside station
+fac_L3_WOR_004,note,Concourse to Platform; Inside station
+fac_L3_WOR_005,note,Concourse to Platform; Inside station
+fac_L3_WOR_006,note,Concourse to Platform; Inside station
+fac_L3_WOR_007,note,Concourse To Platform; Inside station
+fac_L3_WOR_008,note,Concourse To Platform; Inside station
+fac_L3_WOR_009,note,Ground To Concourse; outside station
+fac_L3_WOR_010,note,Ground To Concourse; outside station
+fac_L3_ACA_001,note,Concourse to Platform; Inside station
+fac_L3_ACA_002,note,Concourse to Platform; Inside station
+fac_L3_ACA_003,note,Concourse to Platform; Inside station
+fac_L3_ACA_004,note,Concourse to Platform; Inside station
+fac_L3_ACA_005,note,Concourse to Platform; Inside station
+fac_L3_ACA_006,note,Concourse to Platform; Inside station
+fac_L3_ACA_007,note,Concourse To Platform; Inside station
+fac_L3_ACA_008,note,Concourse To Platform; Inside station
+fac_L3_ACA_009,note,Ground To Concourse; outside station
+fac_L3_ACA_010,note,Ground To Concourse; outside station
+fac_L3_ACA_011,note,Ground To Concourse; outside station
+fac_L3_SCMU_001,note,Concourse to Platform; Inside
+fac_L3_SCMU_002,note,Ancillery; Outside
+fac_L3_SCMU_003,note,Concourse To Platform; Inside
+fac_L3_SCMU_004,note,Concourse To Platform; Inside
+fac_L3_SCMU_005,note,Ground To Concourse; Outside
+fac_L3_SCMU_006,note,Ground To Concourse; Outside
+fac_L3_SCMU_007,note,Ground To Concourse; Outside
+fac_L3_SCMU_008,note,Street to Mid Landing; Inside
+fac_L3_SCMU_009,note,Street to Mid Landing; Inside
+fac_L3_SCMU_010,note,Street to Mid Landing; Inside
+fac_L3_SCMU_011,note,Street to Mid Landing; Inside
+fac_L3_SCMU_012,note,Street to Mid Landing; Inside
+fac_L3_SCMU_013,note,Mid Landing to Concourse; Inside
+fac_L3_SCMU_014,note,Mid Landing to Concourse; Inside
+fac_L3_SCMU_015,note,Mid Landing to Concourse; Inside
+fac_L3_SCMU_016,note,Mid Landing to Concourse; Inside
+fac_L3_SCMU_017,note,Mid Landing to Concourse; Inside
+fac_L3_SCMU_018,note,Concourse to Platform; Inside
+fac_L3_SCMU_019,note,Concourse to Platform; Inside
+fac_L3_SCMU_020,note,Concourse to Platform; Inside
+fac_L3_SCMU_021,note,Concourse to Platform; Inside
+fac_L3_SCMU_022,note,Concourse to Platform; Inside
+fac_L3_MLXM_001,note,Concourse to Platform; Inside
+fac_L3_MLXM_002,note,Ancillery; Outside
+fac_L3_MLXM_003,note,Ground To Concourse; Outside
+fac_L3_MLXM_004,note,Ground To Concourse; Outside
+fac_L3_MLXM_005,note,Ground To Concourse; Outside
+fac_L3_MLXM_006,note,Concourse To Platform; Inside
+fac_L3_MLXM_007,note,Concourse To Platform; Inside
+fac_L3_MLXM_008,note,Street to Mid Landing; Inside
+fac_L3_MLXM_009,note,Street to Top of Box; Inside
+fac_L3_MLXM_010,note,Street to Concourse; Inside
+fac_L3_MLXM_011,note,Street to Concourse; Inside
+fac_L3_MLXM_012,note,Top of Box to Concourse; Inside
+fac_L3_MLXM_013,note,Top of Box to Concourse; Inside
+fac_L3_MLXM_014,note,Concourse to Platform; Inside
+fac_L3_MLXM_015,note,Concourse to Platform; Inside
+fac_L3_MLXM_016,note,Concourse to Platform; Inside
+fac_L3_MLXM_017,note,Concourse to Platform; Inside
+fac_L3_MLXM_018,note,Concourse to Platform; Inside
+fac_L3_MCLM_001,note,Concourse to Platform; Inside
+fac_L3_MCLM_002,note,Ground To Concourse; Outside
+fac_L3_MCLM_003,note,Ground To Concourse; Outside
+fac_L3_MCLM_004,note,Ground To Concourse; Outside
+fac_L3_MCLM_005,note,Concourse To Platform; Inside
+fac_L3_MCLM_006,note,Concourse To Platform; Inside
+fac_L3_MCLM_007,note,Ancillery; Outside
+fac_L3_MCLM_008,note,Street to Mid Landing; Inside
+fac_L3_MCLM_009,note,Street to Mid Landing; Inside
+fac_L3_MCLM_010,note,Street to Mid Landing; Inside
+fac_L3_MCLM_011,note,Street to Mid Landing; Inside
+fac_L3_MCLM_012,note,Street to Top of Box; Inside
+fac_L3_MCLM_013,note,Street to Top of Box; Inside
+fac_L3_MCLM_014,note,Street to Top of Box; Inside
+fac_L3_MCLM_015,note,Mid Landing to Concourse; Inside
+fac_L3_MCLM_016,note,Mid Landing to Concourse; Inside
+fac_L3_MCLM_017,note,Top of Box to Concourse; Inside
+fac_L3_MCLM_018,note,Top of Box to Concourse; Inside
+fac_L3_MCLM_019,note,Top of Box to Concourse; Inside
+fac_L3_MCLM_020,note,Mid Landing to Concourse; Inside
+fac_L3_MCLM_021,note,Mid Landing to Concourse; Inside
+fac_L3_MCLM_022,note,Concourse to Platform; Inside
+fac_L3_MCLM_023,note,Concourse to Platform; Inside
+fac_L3_MCLM_024,note,Concourse to Platform; Inside
+fac_L3_MCLM_025,note,Concourse to Platform; Inside
+fac_L3_MCLM_026,note,Concourse to Platform; Inside
+fac_L3_GTRM_001,note,Mezzanine to Platform; Inside
+fac_L3_GTRM_002,note,Ground to Top of Box; Inside
+fac_L3_GTRM_003,note,Ground To Concourse; Outside
+fac_L3_GTRM_004,note,Ground To Concourse; Outside
+fac_L3_GTRM_005,note,Ground To Concourse; Outside
+fac_L3_GTRM_006,note,Concourse To Platform; Inside
+fac_L3_GTRM_007,note,Concourse To Platform; Inside
+fac_L3_GTRM_008,note,Ancillery; Outside
+fac_L3_GTRM_009,note,Ground to Top of Box; Inside
+fac_L3_GTRM_010,note,Ground to Top of Box; Inside
+fac_L3_GTRM_011,note,Ground to Top of Box; Inside
+fac_L3_GTRM_012,note,Top of Box to Concourse; Inside
+fac_L3_GTRM_013,note,Top of Box to Concourse; Inside
+fac_L3_GTRM_014,note,Top of Box to Concourse; Inside
+fac_L3_GTRM_015,note,Top of Box to Concourse; Inside
+fac_L3_GTRM_016,note,Concourse to Platform; Inside
+fac_L3_GTRM_017,note,Concourse to Platform; Inside
+fac_L3_GTRM_018,note,Concourse to Platform; Inside
+fac_L3_GTRM_019,note,Concourse to Mezzanine; Inside
+fac_L3_GTRM_020,note,Concourse to Mezzanine; Inside
+fac_L3_GTRM_021,note,Concourse to Platform; Inside
+fac_L3_GTRM_022,note,Concourse to Platform; Inside
+fac_L3_GTRM_023,note,Concourse to Platform; Inside
+fac_L3_GTRM_024,note,Mezzanine to Platform; Inside
+fac_L3_GIRG_001,note,Ground to Top of Box; Inside
+fac_L3_GIRG_002,note,Ground To Concourse; Outside
+fac_L3_GIRG_003,note,Ground To Concourse; Outside
+fac_L3_GIRG_004,note,Concourse To Platform; Inside
+fac_L3_GIRG_005,note,Concourse To Platform; Inside
+fac_L3_GIRG_006,note,Ancillery; Outside
+fac_L3_GIRG_007,note,Ground to Top of Box; Inside
+fac_L3_GIRG_008,note,Ground to Top of Box; Inside
+fac_L3_GIRG_009,note,Ground to Top of Box; Inside
+fac_L3_GIRG_010,note,Top of Box to Concourse; Inside
+fac_L3_GIRG_011,note,Top of Box to Concourse; Inside
+fac_L3_GIRG_012,note,Top of Box to Concourse; Inside
+fac_L3_GIRG_013,note,Top of Box to Concourse; Inside
+fac_L3_GIRG_014,note,Concourse to Mezzanine; Inside
+fac_L3_GIRG_015,note,Concourse to Platform; Inside
+fac_L3_GIRG_016,note,Concourse to Platform; Inside
+fac_L3_GIRG_017,note,Concourse to Platform; Inside
+fac_L3_GIRG_018,note,Concourse to Platform; Inside
+fac_L3_GIRG_019,note,Concourse to Platform; Inside
+fac_L3_GIRG_020,note,Concourse to Platform; Inside
+fac_L3_GIRG_021,note,Concourse to Platform; Inside
+fac_L3_KLBD_001,note,Ground to Top of Box; Inside
+fac_L3_KLBD_002,note,Ground To Concourse; Outside
+fac_L3_KLBD_003,note,Ground To Concourse; Outside
+fac_L3_KLBD_004,note,Concourse To Platform; Inside
+fac_L3_KLBD_005,note,Concourse To Platform; Inside
+fac_L3_KLBD_006,note,Ancillery; Outside
+fac_L3_KLBD_007,note,Ground to Intermediate; Inside
+fac_L3_KLBD_008,note,Ground to Intermediate; Inside
+fac_L3_KLBD_009,note,Ground to Top of Box; Inside
+fac_L3_KLBD_010,note,Intermediate to Concourse; Inside
+fac_L3_KLBD_011,note,Intermediate to Concourse; Inside
+fac_L3_KLBD_012,note,Top of Box to Concourse; Inside
+fac_L3_KLBD_013,note,Top of Box to Concourse; Inside
+fac_L3_KLBD_014,note,Concourse to Mezzanine; Inside
+fac_L3_KLBD_015,note,Concourse to Mezzanine; Inside
+fac_L3_KLBD_016,note,Concourse to Mezzanine; Inside
+fac_L3_KLBD_017,note,Concourse to Mezzanine; Inside
+fac_L3_KLBD_018,note,Mezzanine to Platform; Inside
+fac_L3_KLBD_019,note,Mezzanine to Platform; Inside
+fac_L3_KLBD_020,note,Mezzanine to Platform; Inside
+fac_L3_KLBD_021,note,Mezzanine to Platform; Inside
+fac_L3_KLBD_022,note,Mezzanine to Platform; Inside
+fac_L3_KLBD_023,note,Mezzanine to Platform; Inside
+fac_L3_CSTM_001,note,Ground to Top of Box; Inside
+fac_L3_CSTM_002,note,Ground To Concourse; Outside
+fac_L3_CSTM_003,note,Concourse To Platform; Inside
+fac_L3_CSTM_004,note,Concourse To Platform; Inside
+fac_L3_CSTM_005,note,Ground To Concourse; Outside
+fac_L3_CSTM_006,note,Ground To Concourse; Outside
+fac_L3_CSTM_007,note,Ground To Concourse; Outside
+fac_L3_CSTM_008,note,Ancillery; Outside
+fac_L3_CSTM_009,note,Ground to Top of Box; Inside
+fac_L3_CSTM_010,note,Ground to Top of Box; Inside
+fac_L3_CSTM_011,note,Ground to Top of Box; Inside
+fac_L3_CSTM_012,note,Ground to Top of Box; Inside
+fac_L3_CSTM_013,note,Top of Box to Concourse; Inside
+fac_L3_CSTM_014,note,Top of Box to Concourse; Inside
+fac_L3_CSTM_015,note,Top of Box to Concourse; Inside
+fac_L3_CSTM_016,note,Top of Box to Concourse; Inside
+fac_L3_CSTM_017,note,Top of Box to Concourse; Inside
+fac_L3_CSTM_018,note,Concourse to Platform; Inside
+fac_L3_CSTM_019,note,Concourse to Platform; Inside
+fac_L3_CSTM_020,note,Concourse to Platform; Inside
+fac_L3_CSTM_021,note,Concourse to Platform; Inside
+fac_L3_CSTM_022,note,Concourse to Platform; Inside
+fac_L3_CSTM_023,note,Concourse to Platform; Inside
+fac_L3_CSTM_024,note,Concourse to Platform; Inside
+fac_L3_CSTM_025,note,Concourse to Platform; Inside
+fac_L3_HUC_001,note,Street to Top of Box; Inside
+fac_L3_HUC_002,note,Ground To Concourse; Inside
+fac_L3_HUC_003,note,Ground To Concourse; Inside
+fac_L3_HUC_004,note,Ground To Concourse; Inside
+fac_L3_HUC_005,note,Ground To Concourse; Inside
+fac_L3_HUC_006,note,Ground To Concourse; Inside
+fac_L3_HUC_007,note,Concourse To Platform; Inside
+fac_L3_HUC_008,note,Concourse To Platform; Inside
+fac_L3_HUC_009,note,Concourse To Platform; Inside
+fac_L3_HUC_010,note,Concourse To Platform; Inside
+fac_L3_HUC_011,note,Ground To Concourse; Outside
+fac_L3_HUC_012,note,Street to Top of Box; Inside
+fac_L3_HUC_013,note,Top of Box to Concourse; Inside
+fac_L3_HUC_014,note,Street to Top of Box; Inside
+fac_L3_HUC_015,note,Top of Box to Concourse; Inside
+fac_L3_HUC_016,note,Top of Box to Concourse; Inside
+fac_L3_HUC_017,note,Street to Concourse; Inside
+fac_L3_HUC_018,note,Concourse to Mezzanine; Inside
+fac_L3_HUC_019,note,Concourse to Mezzanine; Inside
+fac_L3_HUC_020,note,Concourse to Mezzanine; Inside
+fac_L3_HUC_021,note,Concourse to Mezzanine; Inside
+fac_L3_HUC_022,note,Mezzanine to Platform; Inside
+fac_L3_HUC_023,note,Mezzanine to Platform; Inside
+fac_L3_HUC_024,note,Mezzanine to Platform; Inside
+fac_L3_HUC_025,note,Mezzanine to Platform; Inside
+fac_L3_CHGM_001,note,Street to Mid Landing; Inside
+fac_L3_CHGM_002,note,Ancillery; Outside
+fac_L3_CHGM_003,note,Ground To Concourse; Inside
+fac_L3_CHGM_004,note,Ground To Concourse; Inside
+fac_L3_CHGM_005,note,Ground To Concourse; Inside
+fac_L3_CHGM_006,note,Concourse To Platform; Inside
+fac_L3_CHGM_007,note,Concourse To Platform; Inside
+fac_L3_CHGM_008,note,Mid Landing to Concourse; Inside
+fac_L3_CHGM_009,note,Street to Mid Landing; Inside
+fac_L3_CHGM_010,note,Mid Landing to Concourse; Inside
+fac_L3_CHGM_011,note,Street to Mid Landing; Inside
+fac_L3_CHGM_012,note,Mid Landing to Concourse; Inside
+fac_L3_CHGM_013,note,Street to Mid Landing; Inside
+fac_L3_CHGM_014,note,Concourse to Platform; Inside
+fac_L3_CHGM_015,note,Concourse to Platform; Inside
+fac_L3_CHGM_016,note,Concourse to Platform; Inside
+fac_L3_CHGM_017,note,Concourse to Platform; Inside
+fac_L3_CHGM_018,note,Concourse to Platform; Inside
+fac_L3_CHGM_019,note,Concourse to Platform; Inside
+fac_L3_VIDB_001,note,Concourse to Platform; Inside
+fac_L3_VIDB_002,note,Mezzanine to Concourse; Inside
+fac_L3_VIDB_003,note,Ground To Concourse; Inside
+fac_L3_VIDB_004,note,Ground To Concourse; Inside
+fac_L3_VIDB_005,note,Ground To Concourse; Inside
+fac_L3_VIDB_006,note,Ground To Concourse; Inside
+fac_L3_VIDB_007,note,Ground To Concourse; Inside
+fac_L3_VIDB_008,note,Concourse To Platform; Inside
+fac_L3_VIDB_009,note,Concourse To Platform; Inside
+fac_L3_VIDB_010,note,Ancillery; Outside
+fac_L3_VIDB_011,note,Street to Mezzanine; Inside
+fac_L3_VIDB_012,note,Street to Mezzanine; Inside
+fac_L3_VIDB_013,note,Street to Mid Landing; Inside
+fac_L3_VIDB_014,note,Street to Mezzanine; Inside
+fac_L3_VIDB_015,note,Street to Mid Landing; Inside
+fac_L3_VIDB_016,note,Mezzanine to Concourse; Inside
+fac_L3_VIDB_017,note,Mezzanine to Concourse; Inside
+fac_L3_VIDB_018,note,Mid Landing to Concourse; Inside
+fac_L3_VIDB_019,note,Mid Landing to Concourse; Inside
+fac_L3_VIDB_020,note,Concourse to Platform; Inside
+fac_L3_VIDB_021,note,Concourse to Platform; Inside
+fac_L3_VIDB_022,note,Concourse to Platform; Inside
+fac_L3_VIDB_023,note,Concourse to Platform; Inside
+fac_L3_VIDB_024,note,Concourse to Platform; Inside
+fac_L3_VIDB_025,note,Street to Subway lvl 01; Inside
+fac_L3_VIDB_026,note,Street to Subway lvl 01; Inside
+fac_L3_VIDB_027,note,Street to Mid Landing; Inside
+fac_L3_VIDB_028,note,Street to Mid Landing; Inside
+fac_L3_VIDB_029,note,Subway lvl 01 to Subway lvl 02; Inside
+fac_L3_VIDB_030,note,Subway lvl 01 to Subway lvl 02; Inside
+fac_L3_VIDB_031,note,Mid Landing to Subway lvl 02; Inside
+fac_L3_VIDB_032,note,Mid Landing to Subway lvl 02; Inside
+fac_L3_CUP_001,note,Street to Mid Landing; Inside
+fac_L3_CUP_002,note,Street to Parking level; Inside
+fac_L3_CUP_003,note,Street to Parking level; Inside
+fac_L3_CUP_004,note,Ancillery; Outside
+fac_L3_CUP_005,note,Ground To Concourse; Inside
+fac_L3_CUP_006,note,Ground To Concourse; Inside
+fac_L3_CUP_007,note,Concourse To Platform; Inside
+fac_L3_CUP_008,note,Concourse To Platform; Inside
+fac_L3_CUP_009,note,Parking level to Concourse; Inside
+fac_L3_CUP_010,note,Parking level to Concourse; Inside
+fac_L3_CUP_011,note,Mid Landing to Concourse; Inside
+fac_L3_CUP_012,note,Concourse to Platform; Inside
+fac_L3_CUP_013,note,Concourse to Platform; Inside
+fac_L3_CUP_014,note,Concourse to Platform; Inside
+fac_L3_CUP_015,note,Concourse to Platform; Inside

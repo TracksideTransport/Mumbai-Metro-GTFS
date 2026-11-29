@@ -41,7 +41,8 @@ Each document is a station object: `gates`, `platforms`, `lifts`, `first_last_tr
 
 - **Gates:** 137 total. Open gates with a reliable location become GTFS entrances (`location_type=2`). Closed gates are omitted. Four Sahar Road gates arrived in UTM zone 43N instead of WGS 84 and were converted (see [line3-exits.md](line3-exits.md)).
 - **Platforms:** typically two (Platform 1 towards Cuffe Parade, Platform 2 towards Aarey JVLR). Bandra-Kurla Complex (`BDRM`) lists four; the feed keeps one platform per direction and notes the rest.
-- **Lifts:** `from` / `to` gate and platform codes were empty, so **no `pathways.txt`** is generated.
+- **Lifts:** each elevator and escalator (official `code`, `description_location`, `divyang_friendly`) is written to the experimental `facilities.txt` (see [line3-facilities.md](line3-facilities.md)). `from` / `to` gate and platform codes were empty, so **no `pathways.txt`** is generated.
+- **`station_facilities`:** official amenity names (toilets, ticket vending, customer care, wifi, parking, and others) become station-level rows in `facilities.txt`, linked to the parent `stop_id`.
 - **`first_last_train`:** the weekdays / Saturday / Sunday arrays were all empty. Official first/last and headways therefore come from the public website widget and press release, not this field.
 
 ## `GET https://portal.mmrcl.com/en/api/v2/line-list/`

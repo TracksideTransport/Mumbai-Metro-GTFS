@@ -15,7 +15,7 @@
 
 A community GTFS feed for **Mumbai Metro** lines that were in passenger service on 29 November 2026: Line 1 (MMOPL), Lines 2A, 2B Phase 1, 7 and 9 Phase 1 (MMMOCL), and Line 3 Aqua (MMRCL). It uses **GTFS Fares v2**, with fare media for the paper, card and app tickets each operator actually offers. It is modelled on [Pune-Metro-GTFS](https://github.com/TracksideTransport/Pune-Metro-GTFS) and the Fares v2 approach of [Mumbai-Suburban-Rail-GTFS](https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS) and [Pune-Suburban-Rail-GTFS](https://github.com/TracksideTransport/Pune-Suburban-Rail-GTFS). It does not use Moovit, m-Indicator, Google or other third-party app data, and it does not reverse-engineer mobile apps.
 
-## Status of feed version `mm-20261129.5`: stops, routes, timetable, shapes and fares
+## Status of feed version `mm-20261129.6`: stops, routes, timetable, shapes and fares
 
 | Item | State |
 |---|---|
@@ -26,7 +26,8 @@ A community GTFS feed for **Mumbai Metro** lines that were in passenger service 
 | Timetable | **24** representative trips, **310** stop times, **20** `frequencies` rows (Line 1 and Line 3 only). MMMOCL patterns are the official first and last trains only (no headway is published). Line 1 and Line 3 use weekday frequencies; MMMOCL first/last trains are daily. Intermediate times are estimated. Details: [`data/timetables/SOURCES.md`](data/timetables/SOURCES.md). |
 | Shapes | **15** polylines from OpenStreetMap route relations, clipped to the stops of each pattern. |
 | Transfers | **6** (3 official interchanges, both ways): Line 1 D.N. Nagar ↔ Line 2A Andheri (West); Line 1 Western Express Highway ↔ Line 7 Gundavali; Line 1 Marol Naka ↔ Line 3 Marol Naka. Minimum time is the OSM walking time, or 180 seconds if shorter. |
-| Validation | MobilityData gtfs-validator **8.0.1**, `--country_code in`: **0 errors**. One warning (`trip_coverage_not_active_for_next7_days`) appears when the validator's date is a Sunday, because Line 1 and Line 3 are weekday-only. Report in `release/validation/` after `make validate`. |
+| Facilities (extension) | Line 3 only: **706** rows in experimental `facilities.txt` (158 elevators, 305 escalators, 243 station amenities), plus `facilities_properties.txt` (463 location notes) and `facilities_properties_definitions.txt`. Linked to the 27 Line 3 parent `stop_id`s. Not part of official GTFS Schedule; see [`docs/line3-facilities.md`](docs/line3-facilities.md). |
+| Validation | MobilityData gtfs-validator **8.0.1**, `--country_code in`: **0 errors**. One warning (`trip_coverage_not_active_for_next7_days`) appears when the validator's date is a Sunday, because Line 1 and Line 3 are weekday-only. Three `unknown_file` INFO notices for the experimental facilities files (not errors). Report in `release/validation/` after `make validate`. |
 
 - **Feed:** `release/mumbai-metro-gtfs.zip`, unzipped copy in `gtfs/`.
 - **Calendar:** 29 Nov 2026 – 28 Nov 2027. Later revisions, blockades and special services are **not** modelled.
@@ -61,7 +62,9 @@ Taken from MMMOCL's "Network Under Operation" page and from MMRCL (Line 3 fully 
 
 Each Line 3 station is a GTFS parent (`location_type=1`, official MMRCL coordinates) with two platform children (`location_type=0`, one per direction: `_SB` towards Cuffe Parade, `_NB` towards Aarey JVLR) and open exits as entrances (`location_type=2`). The official gate letter is in `stop_code` (for example `A1`); `stop_name` is the official destinations joined with `, ` (for example `Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya`); `stop_desc` and `platform_code` are empty. This follows the GTFS Schedule `stops.txt` field definitions (gtfs.org, revised 26 Nov 2026). Closed official gates are omitted. 76 of 123 open official gates have a reliable location and are in the feed (64 from WGS 84 `gate_latitude`/`gate_longitude`, 4 Sahar Road gates converted from UTM zone 43N, 8 from a matching OSM subway entrance within 250 m). **47 open gates are left out** because the official payload had no usable coordinates and no OSM entrance matched the gate letter; they are listed in [`docs/line3-exits.md`](docs/line3-exits.md). Lift `from`/`to` fields were empty, so there is no `pathways.txt`.
 
-The 27 Line 3 stations were cross-checked against the public [`search-by-facility-category`](https://portal.mmrcl.com/en/api/v2/search-by-facility-category/) list: the same 27 codes and names. Two stations have a different AFC code (`VIDN`/`BNDC`, `BDRM`/`BKC`); this feed uses the portal `code` in `stop_id` and `stop_code`, which is also the station-detail URL key. The line-details endpoint is documented as a future GTFS-RT alerts source in [`docs/line3-portal-api.md`](docs/line3-portal-api.md); this feed is Schedule + Fares v2 only.
+Line 3 lifts, escalators and station amenities from the same official station-detail and facility-category payloads are published in the experimental GTFS-Facilities files (`facilities.txt`, `facilities_properties.txt`, `facilities_properties_definitions.txt`). Each facility is linked to the parent station `stop_id`. This is an extension, not official GTFS Schedule; the validator reports those files as `unknown_file` INFO, not errors. Details and field mapping: [`docs/line3-facilities.md`](docs/line3-facilities.md).
+
+The 27 Line 3 stations were cross-checked against the public [`search-by-facility-category`](https://portal.mmrcl.com/en/api/v2/search-by-facility-category/) list: the same 27 codes and names. Two stations have a different AFC code (`VIDN`/`BNDC`, `BDRM`/`BKC`); this feed uses the portal `code` in `stop_id` and `stop_code`, which is also the station-detail URL key. The line-details endpoint is documented as a future GTFS-RT alerts source in [`docs/line3-portal-api.md`](docs/line3-portal-api.md). This feed is Schedule + Fares v2, plus the Line 3 facilities extension; it does not include GTFS-RT.
 
 ## Gaps and why
 
@@ -75,6 +78,7 @@ The 27 Line 3 stations were cross-checked against the public [`search-by-facilit
 8. No child, return, season, concession or tourist fares. No time-varying or special fares (MMRCL's `special_fare` field is not used; the feed uses `fare_amount` only).
 9. Interchanges with Indian Railways, monorail or buses are not modelled.
 10. **47 Line 3 open exits are omitted** because they have no official WGS 84 (or convertible) coordinates and no matching OSM entrance. Closed official gates are also omitted. Bandra-Kurla Complex officially lists four platforms; the feed keeps one per direction. Details: [`docs/line3-exits.md`](docs/line3-exits.md).
+11. **Line 3 facilities have no coordinates**, and the official lift `from`/`to` fields were empty, so there is no `pathways.txt` and `facility_lat`/`facility_lon` are empty. Facilities are not published for Lines 1, 2A, 2B, 7 or 9 (no comparable official per-station inventory). The official flags "Differently Abled Friendly" and "Reserved Spaces for wheelchair in train" are not modelled as facilities. Details: [`docs/line3-facilities.md`](docs/line3-facilities.md).
 
 ## Rebuild
 

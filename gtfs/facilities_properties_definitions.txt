@@ -1,0 +1,2 @@
+property_id,definition,possible_values
+note,"Additional notes or information about the facility, such as the official location description.",Text
