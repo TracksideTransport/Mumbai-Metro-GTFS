@@ -1,0 +1,1011 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-29T05:14:39Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 4264598043,
+  "lat": 19.0860146,
+  "lon": 72.9083147,
+  "tags": {
+    "name": "Gate 3",
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 6233172619,
+  "lat": 19.1152936,
+  "lon": 72.8570927,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "5",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6233175522,
+  "lat": 19.1155617,
+  "lon": 72.8571653,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "4",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6249729380,
+  "lat": 19.1278285,
+  "lon": 72.8308602,
+  "tags": {
+    "name": "DN Nagar",
+    "railway": "subway_entrance",
+    "ref": "4",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6249729384,
+  "lat": 19.1305046,
+  "lon": 72.8206611,
+  "tags": {
+    "entrance": "yes",
+    "name": "Versova",
+    "name:hi": "वर्सोवा",
+    "railway": "subway_entrance",
+    "ref": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 6249730786,
+  "lat": 19.1303627,
+  "lon": 72.8206307,
+  "tags": {
+    "fixme": "Fill in ref",
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 7159653239,
+  "lat": 19.1301444,
+  "lon": 72.8221373,
+  "tags": {
+    "name": "Versova",
+    "name:hi": "वर्सोवा",
+    "railway": "subway_entrance",
+    "ref": "3",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 8443491305,
+  "lat": 19.0592761,
+  "lon": 72.8546113,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "A3"
+  }
+},
+{
+  "type": "node",
+  "id": 10717929061,
+  "lat": 19.0230088,
+  "lon": 73.0481285,
+  "tags": {
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 10717929063,
+  "lat": 19.0230266,
+  "lon": 73.0480119,
+  "tags": {
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 12294377161,
+  "lat": 19.0595777,
+  "lon": 72.8555907,
+  "tags": {
+    "elevator": "no",
+    "railway": "subway_entrance",
+    "ref": "A1",
+    "stairs": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12294377162,
+  "lat": 19.0595397,
+  "lon": 72.8555458,
+  "tags": {
+    "elevator": "yes",
+    "railway": "subway_entrance",
+    "ref": "A1",
+    "stairs": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12307063893,
+  "lat": 19.1082262,
+  "lon": 72.8787207,
+  "tags": {
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 12307063898,
+  "lat": 19.1082341,
+  "lon": 72.8787803,
+  "tags": {
+    "name": "Gate 5 Entry",
+    "railway": "subway_entrance",
+    "ref": "5"
+  }
+},
+{
+  "type": "node",
+  "id": 12307114402,
+  "lat": 19.1080618,
+  "lon": 72.8792909,
+  "tags": {
+    "name": "Exit Gate 4 To Aqua Line",
+    "railway": "subway_entrance",
+    "ref": "4"
+  }
+},
+{
+  "type": "node",
+  "id": 12307248578,
+  "lat": 19.1305998,
+  "lon": 72.8842723,
+  "tags": {
+    "name": "A1",
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 12311587233,
+  "lat": 19.0862402,
+  "lon": 72.9085969,
+  "tags": {
+    "name": "Gate 2B",
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 12311587236,
+  "lat": 19.0863177,
+  "lon": 72.9085310,
+  "tags": {
+    "name": "Gate 2A",
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 12311733716,
+  "lat": 19.0869299,
+  "lon": 72.9079302,
+  "tags": {
+    "name": "Gate 4",
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 12311733717,
+  "lat": 19.0872860,
+  "lon": 72.9079261,
+  "tags": {
+    "name": "Gate 1B",
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 12311733718,
+  "lat": 19.0871783,
+  "lon": 72.9081742,
+  "tags": {
+    "name": "Gate 1A",
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 12317694541,
+  "lat": 19.1282811,
+  "lon": 72.8309311,
+  "tags": {
+    "name": "Gate No.3",
+    "railway": "subway_entrance",
+    "ref": "3",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12317694543,
+  "lat": 19.1284264,
+  "lon": 72.8301819,
+  "tags": {
+    "name": "Gate No.2",
+    "railway": "subway_entrance",
+    "ref": "2",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12317694545,
+  "lat": 19.1286085,
+  "lon": 72.8293850,
+  "tags": {
+    "name": "Gate No.1",
+    "railway": "subway_entrance",
+    "ref": "1",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12317694546,
+  "lat": 19.1282709,
+  "lon": 72.8298368,
+  "tags": {
+    "highway": "elevator",
+    "level": "0;1",
+    "railway": "subway_entrance",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12317694549,
+  "lat": 19.1282721,
+  "lon": 72.8307440,
+  "tags": {
+    "highway": "elevator",
+    "level": "0;1",
+    "railway": "subway_entrance",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12696004072,
+  "lat": 19.0599120,
+  "lon": 72.8555107,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "A2",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12696004073,
+  "lat": 19.0616001,
+  "lon": 72.8537407,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "B1"
+  }
+},
+{
+  "type": "node",
+  "id": 12896168751,
+  "lat": 19.1083961,
+  "lon": 72.8782965,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "A-2"
+  }
+},
+{
+  "type": "node",
+  "id": 12917242605,
+  "lat": 18.9960794,
+  "lon": 72.8188449,
+  "tags": {
+    "name": "A4",
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 12946862339,
+  "lat": 19.0935397,
+  "lon": 72.8537164,
+  "tags": {
+    "name": "Chhatrapati Shivaji Maharaj International Airport - T1",
+    "railway": "subway_entrance",
+    "ref": "A1"
+  }
+},
+{
+  "type": "node",
+  "id": 12946893142,
+  "lat": 19.1303267,
+  "lon": 72.8313736,
+  "tags": {
+    "name": "Andheri (West)",
+    "railway": "subway_entrance",
+    "ref": "A1",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13237759050,
+  "lat": 19.0373412,
+  "lon": 72.8423865,
+  "tags": {
+    "name": "A2",
+    "railway": "subway_entrance",
+    "ref": "A2",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13237759055,
+  "lat": 19.0385802,
+  "lon": 72.8420954,
+  "tags": {
+    "name": "B3",
+    "railway": "subway_entrance",
+    "ref": "B3",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13237759056,
+  "lat": 19.0393932,
+  "lon": 72.8416651,
+  "tags": {
+    "name": "B2",
+    "railway": "subway_entrance",
+    "ref": "B2"
+  }
+},
+{
+  "type": "node",
+  "id": 13237759057,
+  "lat": 19.0388400,
+  "lon": 72.8418103,
+  "tags": {
+    "name": "B1",
+    "railway": "subway_entrance",
+    "ref": "B1"
+  }
+},
+{
+  "type": "node",
+  "id": 13237759058,
+  "lat": 19.0378742,
+  "lon": 72.8420336,
+  "tags": {
+    "name": "A1",
+    "railway": "subway_entrance",
+    "ref": "A1"
+  }
+},
+{
+  "type": "node",
+  "id": 13238072458,
+  "lat": 19.0799830,
+  "lon": 72.8471866,
+  "tags": {
+    "name": "B1",
+    "railway": "subway_entrance",
+    "ref": "B1",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13238072459,
+  "lat": 19.0796033,
+  "lon": 72.8471449,
+  "tags": {
+    "fixme": "Has wheelchair ramps leading up to it from the sidewalk. No idea how to map that since a separate sidewalk doesn't exist and if I try to add it routing is broken and to fix it I can only think of adding separate sidewalk mapping but that's overkill.",
+    "highway": "elevator",
+    "name": "B1",
+    "railway": "subway_entrance",
+    "ref": "B1",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13238072460,
+  "lat": 19.0796626,
+  "lon": 72.8466405,
+  "tags": {
+    "name": "B2",
+    "railway": "subway_entrance",
+    "ref": "B2",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13238072461,
+  "lat": 19.0790430,
+  "lon": 72.8466068,
+  "tags": {
+    "fixme": "Has wheelchair ramps leading up to it from the sidewalk. No idea how to map that since a separate sidewalk doesn't exist and if I try to add it routing is broken and to fix it I can only think of adding separate sidewalk mapping but that's overkill.",
+    "highway": "elevator",
+    "name": "B2",
+    "railway": "subway_entrance",
+    "ref": "B2",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13238072462,
+  "lat": 19.0774524,
+  "lon": 72.8465612,
+  "tags": {
+    "name": "A2",
+    "railway": "subway_entrance",
+    "ref": "A2",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13238072463,
+  "lat": 19.0778938,
+  "lon": 72.8465818,
+  "tags": {
+    "fixme": "Has wheelchair ramps leading up to it from the sidewalk. No idea how to map that since a separate sidewalk doesn't exist and if I try to add it routing is broken and to fix it I can only think of adding separate sidewalk mapping but that's overkill.",
+    "highway": "elevator",
+    "name": "A2",
+    "railway": "subway_entrance",
+    "ref": "A2",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13238072464,
+  "lat": 19.0774425,
+  "lon": 72.8470977,
+  "tags": {
+    "fixme": "Has wheelchair ramps leading up to it from the sidewalk. No idea how to map that since a separate sidewalk doesn't exist and if I try to add it routing is broken and to fix it I can only think of adding separate sidewalk mapping but that's overkill.",
+    "highway": "elevator",
+    "name": "A1",
+    "railway": "subway_entrance",
+    "ref": "A1",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13238072465,
+  "lat": 19.0770616,
+  "lon": 72.8470839,
+  "tags": {
+    "name": "A1",
+    "railway": "subway_entrance",
+    "ref": "A1",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13238493324,
+  "lat": 19.1397952,
+  "lon": 72.8315679,
+  "tags": {
+    "name": "Lower Oshiwara",
+    "name:hi": "लोअर ओशिवारा",
+    "railway": "subway_entrance",
+    "ref": "B1",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13238493326,
+  "lat": 19.1397124,
+  "lon": 72.8318365,
+  "tags": {
+    "name": "Lower Oshiwara",
+    "name:hi": "लोअर ओशिवारा",
+    "railway": "subway_entrance",
+    "ref": "B2",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13238493339,
+  "lat": 19.1401805,
+  "lon": 72.8318459,
+  "tags": {
+    "highway": "elevator",
+    "level": "0;1",
+    "name": "Lower Oshiwara",
+    "name:hi": "लोअर ओशिवारा",
+    "railway": "subway_entrance",
+    "ref": "B2",
+    "ref:elevator": "4",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13238493340,
+  "lat": 19.1458546,
+  "lon": 72.8333322,
+  "tags": {
+    "capacity:persons": "13",
+    "fee": "no",
+    "highway": "elevator",
+    "level": "0;1",
+    "maxweight": "1000kg",
+    "name": "Oshiwara",
+    "railway": "subway_entrance",
+    "ref": "B2",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13240659433,
+  "lat": 19.1299399,
+  "lon": 72.8220013,
+  "tags": {
+    "entrance": "yes",
+    "level": "0",
+    "name": "Versova",
+    "name:hi": "वर्सोवा",
+    "railway": "subway_entrance",
+    "ref": "5",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13240733188,
+  "lat": 19.1299753,
+  "lon": 72.8220097,
+  "tags": {
+    "entrance": "yes",
+    "level": "0",
+    "name": "Versova",
+    "name:hi": "वर्सोवा",
+    "railway": "subway_entrance",
+    "ref": "4",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13240733191,
+  "lat": 19.1303522,
+  "lon": 72.8215985,
+  "tags": {
+    "entrance": "yes",
+    "name": "Versova",
+    "name:hi": "वर्सोवा",
+    "railway": "subway_entrance",
+    "ref": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 13381178009,
+  "lat": 19.1080911,
+  "lon": 72.8801896,
+  "tags": {
+    "access": "yes",
+    "entrance": "yes",
+    "name": "Marol Naka",
+    "name:hi": "मरोल नाका",
+    "railway": "subway_entrance",
+    "ref": "2",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13382963172,
+  "lat": 19.1705505,
+  "lon": 72.8587723,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "A",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13382963174,
+  "lat": 19.1691327,
+  "lon": 72.8586571,
+  "tags": {
+    "level": "0",
+    "railway": "subway_entrance",
+    "ref": "B",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13387660175,
+  "lat": 19.2343487,
+  "lon": 72.8629565,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "B"
+  }
+},
+{
+  "type": "node",
+  "id": 13420305654,
+  "lat": 18.9913916,
+  "lon": 72.8210086,
+  "tags": {
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 13464335937,
+  "lat": 18.9346714,
+  "lon": 72.8327460,
+  "tags": {
+    "name": "Hutatma Chowk Metro B2 (Lift)",
+    "name:en": "Hutatma Chowk Metro B2 (Lift)",
+    "railway": "subway_entrance",
+    "ref": "B2"
+  }
+},
+{
+  "type": "node",
+  "id": 13470129555,
+  "lat": 18.9330035,
+  "lon": 72.8283534,
+  "tags": {
+    "railway": "subway_entrance",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13470129587,
+  "lat": 18.9332980,
+  "lon": 72.8278034,
+  "tags": {
+    "railway": "subway_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 13471766151,
+  "lat": 18.9297312,
+  "lon": 72.8252976,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "A2"
+  }
+},
+{
+  "type": "node",
+  "id": 13506627012,
+  "lat": 19.0230463,
+  "lon": 72.8386258,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "A4"
+  }
+},
+{
+  "type": "node",
+  "id": 13507403010,
+  "lat": 19.0228349,
+  "lon": 72.8387076,
+  "tags": {
+    "highway": "elevator",
+    "railway": "subway_entrance",
+    "ref": "A1",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13507403014,
+  "lat": 19.0226962,
+  "lon": 72.8383235,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "A3"
+  }
+},
+{
+  "type": "node",
+  "id": 13649538883,
+  "lat": 18.9474110,
+  "lon": 72.8266171,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "B1"
+  }
+},
+{
+  "type": "node",
+  "id": 13649538896,
+  "lat": 18.9463324,
+  "lon": 72.8272498,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "A1"
+  }
+},
+{
+  "type": "node",
+  "id": 14005709002,
+  "lat": 19.0591236,
+  "lon": 72.8553780,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "A4"
+  }
+},
+{
+  "type": "node",
+  "id": 14100567574,
+  "lat": 18.9399723,
+  "lon": 72.8343386,
+  "tags": {
+    "level": "-1",
+    "name": "Chhatrapati Shivaji Maharaj Terminus;General Post Office (GPO)",
+    "name:en": "Chhatrapati Shivaji Maharaj Terminus;General Post Office (GPO)",
+    "name:mr": "छत्रपती शिवाजी महाराज टर्मिनस;मुख्य टपाल कार्यालय (जी.पी.ओ.)",
+    "railway": "subway_entrance",
+    "ref": "A2"
+  }
+},
+{
+  "type": "node",
+  "id": 14100567586,
+  "lat": 18.9418022,
+  "lon": 72.8317126,
+  "tags": {
+    "entrance": "yes",
+    "level": "0",
+    "name": "Metro INOX Cinema;Bombay Hospital",
+    "name:en": "Metro INOX Cinema;Bombay Hospital",
+    "name:mr": "मेट्रो आयनॉक्स चित्रपटगृह;बॉम्बे रुग्णालय",
+    "railway": "subway_entrance",
+    "ref": "B2",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14100567592,
+  "lat": 18.9420189,
+  "lon": 72.8318539,
+  "tags": {
+    "entrance": "yes",
+    "level": "0",
+    "name": "Cama and Albless Hospitals;St. Xavier's College",
+    "name:en": "Cama and Albless Hospitals;St. Xavier's College",
+    "name:mr": "कामा व आल्ब्लेस रूग्णालये;सेंट झेवियर्स महाविद्यालय",
+    "railway": "subway_entrance",
+    "ref": "B1",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14100567593,
+  "lat": 18.9417855,
+  "lon": 72.8321515,
+  "tags": {
+    "entrance": "yes",
+    "level": "0",
+    "name": "Cama and Albless Hospitals;St. Xavier's College",
+    "name:en": "Cama and Albless Hospitals;St. Xavier's College",
+    "name:mr": "कामा व आल्ब्लेस रूग्णालये;सेंट झेवियर्स महाविद्यालय",
+    "railway": "subway_entrance",
+    "ref": "B1",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14100567595,
+  "lat": 18.9354970,
+  "lon": 72.8332159,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "B3",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14100628905,
+  "lat": 18.9398546,
+  "lon": 72.8341925,
+  "tags": {
+    "entrance": "yes",
+    "level": "0",
+    "name": "Ballard Estate, Fort;Bombay Gymkhana",
+    "name:en": "Ballard Estate, Fort;Bombay Gymkhana",
+    "name:mr": "बॅलार्ड इस्टेट, फोर्ट;मुंबई जिमखाना",
+    "railway": "subway_entrance",
+    "ref": "A3",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14100628906,
+  "lat": 18.9361457,
+  "lon": 72.8339366,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "B4"
+  }
+},
+{
+  "type": "node",
+  "id": 14100628916,
+  "lat": 18.9400569,
+  "lon": 72.8341354,
+  "tags": {
+    "entrance": "yes",
+    "name": "Ballard Estate, Fort;Bombay Gymkhana",
+    "name:en": "Ballard Estate, Fort;Bombay Gymkhana",
+    "name:mr": "बॅलार्ड इस्टेट, फोर्ट;मुंबई जिमखाना",
+    "railway": "subway_entrance",
+    "ref": "A3",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14101252979,
+  "lat": 18.9523652,
+  "lon": 72.8219144,
+  "tags": {
+    "name": "Girgaon Chowpatty;Kranti Nagar",
+    "name:en": "Girgaon Chowpatty;Kranti Nagar",
+    "name:hi": "गिरगाव चौपाटी;क्रांती नगर",
+    "name:mr": "गिरगाव चौपाटी;क्रांती नगर",
+    "railway": "subway_entrance",
+    "ref": "B1"
+  }
+},
+{
+  "type": "node",
+  "id": 14101252987,
+  "lat": 18.9316471,
+  "lon": 72.8266414,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "B2"
+  }
+},
+{
+  "type": "node",
+  "id": 14101252997,
+  "lat": 18.9316757,
+  "lon": 72.8272519,
+  "tags": {
+    "railway": "subway_entrance",
+    "ref": "B1"
+  }
+},
+{
+  "type": "node",
+  "id": 14101276016,
+  "lat": 18.9306625,
+  "lon": 72.8256525,
+  "tags": {
+    "name": "Yashodhan;The Cricket Club of India Ltd (CCI)",
+    "railway": "subway_entrance",
+    "ref": "A4",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14158954592,
+  "lat": 19.1458946,
+  "lon": 72.8332849,
+  "tags": {
+    "name": "Oshiwara",
+    "name:hi": "ओशिवरा",
+    "railway": "subway_entrance",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14158954596,
+  "lat": 19.1461921,
+  "lon": 72.8334943,
+  "tags": {
+    "name": "Oshiwara",
+    "name:hi": "ओशिवरा",
+    "railway": "subway_entrance",
+    "ref": "B1",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14197793983,
+  "lat": 19.1297505,
+  "lon": 72.8316696,
+  "tags": {
+    "name": "Andheri (West)",
+    "railway": "subway_entrance",
+    "ref": "A2",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14423346632,
+  "lat": 19.1458928,
+  "lon": 72.8341758,
+  "tags": {
+    "name": "Oshiwara",
+    "name:hi": "ओशिवरा",
+    "public_transport": "station",
+    "railway": "subway_entrance",
+    "ref": "A2",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14423346661,
+  "lat": 19.1459251,
+  "lon": 72.8346343,
+  "tags": {
+    "name": "Oshiwara",
+    "name:hi": "ओशिवरा",
+    "public_transport": "station",
+    "railway": "subway_entrance",
+    "ref": "A2",
+    "subway": "yes",
+    "wheelchair": "no"
+  }
+}
+
+  ]
+}

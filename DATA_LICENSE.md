@@ -4,9 +4,9 @@ The **code** in `scripts/` is MIT (see `LICENSE`). The **data** is not MIT.
 
 | Path | Derived from | Licence / terms |
 |---|---|---|
-| `data/osm/*.json` | OpenStreetMap via Overpass API (read-only) | **ODbL 1.0**: (c) OpenStreetMap contributors |
+| `data/osm/*.json` (including `entrances.json`) | OpenStreetMap via Overpass API (read-only) | **ODbL 1.0**: (c) OpenStreetMap contributors |
 | `gtfs/shapes.txt`, stop coordinates in `gtfs/stops.txt`, and fare distances that use track kilometres | Extracted or computed from OpenStreetMap (station positions, route geometry) | **ODbL 1.0** (Derived Database): (c) OpenStreetMap contributors |
-| `data/stations.json` official names; `data/timetables/timetable.json`; `data/fares/raw/` | Official public operator websites and the public JSON those sites use for their own pages (MMOPL, MMMOCL, MMRCL / portal.mmrcl.com), retrieved 29 Nov 2026 | Facts from official public timetables, fare calculators and press releases, cited; not an official copy |
+| `data/stations.json` official names; `data/timetables/timetable.json`; `data/fares/raw/`; `data/source/mmrcl/` (including `station-detail/`, `search-by-facility-category.json`, `line-details-LN3.json`) | Official public operator websites and the public JSON those sites use for their own pages (MMOPL, MMMOCL, MMRCL / portal.mmrcl.com), retrieved 29 Nov 2026 | Facts from official public timetables, fare calculators, station-detail gates and press releases, cited; not an official copy |
 | `data/source/mmmocl/*.svg` | Official MMMOCL line-map SVGs (line colours `#FFC600` and `#DA291C`) | Operator artwork used only as a source of the published colour values; not redistributed as a map product |
 | Line 1 route colour `#00AEEF` in `data/network.json` and `gtfs/routes.txt` | English Wikipedia Module:Adjacent stations/Mumbai Metro, revision 1378696473 (2026-10-05) | **CC BY-SA 4.0**: Wikipedia contributors (the colour value only; no module prose is copied) |
 | `gtfs/` and `release/*.zip` as a whole | All of the above | **ODbL 1.0** as a database (it contains OSM-derived stop locations and shapes), with the attributions in `attributions.txt` |

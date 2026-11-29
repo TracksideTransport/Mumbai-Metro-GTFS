@@ -1,0 +1,133 @@
+ARYJ: Exit A1/B1 included from osm_entrance/12307248578 at 19.130600,72.884272 divyang=True
+SEPZ: Exit A1 included from mmrcl_station_detail at 19.124677,72.872841 divyang=True
+SEPZ: Exit A2 included from mmrcl_station_detail at 19.125773,72.873261 divyang=True
+SEPZ: Exit B1 included from mmrcl_station_detail at 19.126611,72.874208 divyang=False
+SEPZ: Exit B2 included from mmrcl_station_detail at 19.125824,72.873643 divyang=False
+MIDC: Exit A1 included from mmrcl_station_detail at 19.117519,72.873421 divyang=True
+MIDC: Exit A2 included from mmrcl_station_detail at 19.117519,72.873421 divyang=False
+MIDC: Exit B1 included from mmrcl_station_detail at 19.117553,72.872935 divyang=False
+MIDC: Exit B2 included from mmrcl_station_detail at 19.117266,72.873348 divyang=False
+MNK: Exit A1 included from mmrcl_station_detail at 19.108325,72.878618 divyang=False
+MNK: Exit A2 included from mmrcl_station_detail at 19.108436,72.878289 divyang=False
+MNK: Exit B1 included from mmrcl_station_detail at 19.108674,72.878665 divyang=False
+MNK: Exit B2 included from mmrcl_station_detail at 19.108754,72.878286 divyang=False
+CSIA: closed official gates omitted: B1
+CSIA: Exit A1 included from mmrcl_station_detail at 19.101761,72.874611 divyang=False
+CSIA: Exit A2 included from mmrcl_station_detail at 19.101993,72.873619 divyang=False
+SHRR: Exit A1 included from mmrcl_station_detail at 19.102111,72.866184 divyang=False
+SHRR: Exit A2 included from mmrcl_station_detail_utm43n at 19.102913,72.865139 divyang=False
+SHRR: Exit A3 included from mmrcl_station_detail_utm43n at 19.102929,72.865537 divyang=False
+SHRR: Exit A4 included from mmrcl_station_detail_utm43n at 19.102661,72.865530 divyang=False
+SHRR: Exit A5 included from mmrcl_station_detail_utm43n at 19.102644,72.865131 divyang=False
+SHRR: Exit B1 included from mmrcl_station_detail at 19.102654,72.865548 divyang=False
+CIAD: Exit A1 included from mmrcl_station_detail at 19.093523,72.853744 divyang=True
+CIAD: Exit B1 included from mmrcl_station_detail at 19.095607,72.852099 divyang=True
+STZM: closed official gates omitted: A1
+STZM: Exit A2 included from mmrcl_station_detail at 19.077721,72.846594 divyang=False
+STZM: Exit B1 included from mmrcl_station_detail at 19.079873,72.847193 divyang=True
+STZM: Exit B2 included from mmrcl_station_detail at 19.079504,72.846625 divyang=True
+VIDN: Exit A1 included from mmrcl_station_detail at 19.069764,72.849452 divyang=False
+VIDN: Exit A2 included from mmrcl_station_detail at 19.069447,72.849989 divyang=False
+VIDN: Exit B1 included from mmrcl_station_detail at 19.070371,72.849107 divyang=False
+VIDN: Exit B2 included from mmrcl_station_detail at 19.070930,72.849170 divyang=True
+BDRM: official API lists 4 platforms Platform No. 3 towards Cuffe Parade; Platform No. 2B towards Aarey JVLR; Platform No. 2A towards Aarey JVLR; Platform No. 1 towards Aarey JVLR — feed includes one platform per direction.
+BDRM: Exit A5 included from mmrcl_station_detail at 19.058520,72.855365 divyang=False
+BDRM: Exit A4 included from mmrcl_station_detail at 19.059232,72.855302 divyang=True
+BDRM: Exit A3 included from mmrcl_station_detail at 19.059426,72.854842 divyang=True
+BDRM: Exit B1 included from mmrcl_station_detail at 19.061620,72.853844 divyang=True
+BDRM: Exit A2 included from mmrcl_station_detail at 19.059830,72.855375 divyang=False
+BDRM: Exit A1 included from mmrcl_station_detail at 19.059538,72.855765 divyang=False
+DHAV: Exit A2 included from mmrcl_station_detail at 19.046304,72.849523 divyang=False
+DHAV: Exit B2 included from mmrcl_station_detail at 19.046577,72.850632 divyang=True
+DHAV: Exit B1 included from mmrcl_station_detail at 19.046302,72.851287 divyang=True
+DHAV: Exit A1 included from mmrcl_station_detail at 19.046018,72.849367 divyang=True
+SDIT: Exit B2 included from mmrcl_station_detail at 19.037430,72.842140 divyang=False
+SDIT: Exit B1 included from mmrcl_station_detail at 19.037880,72.842080 divyang=False
+SDIT: Exit A1 included from mmrcl_station_detail at 19.039510,72.841600 divyang=False
+SDIT: Exit A2 included from mmrcl_station_detail at 19.038600,72.842130 divyang=False
+SDIT: Exit B3 included from mmrcl_station_detail at 19.038180,72.842230 divyang=False
+DDRM: closed official gates omitted: B2, A1
+DDRM: Exit A3 included from mmrcl_station_detail at 19.022620,72.838330 divyang=False
+DDRM: Exit A4 included from mmrcl_station_detail at 19.023020,72.838600 divyang=False
+DDRM: Exit B3 included from mmrcl_station_detail at 19.024500,72.839920 divyang=False
+DDRM: Exit B1 included from mmrcl_station_detail at 19.024270,72.839980 divyang=False
+DDRM: Exit A2 included from mmrcl_station_detail at 19.022530,72.838400 divyang=False
+SIDV: Exit A2 included from mmrcl_station_detail at 19.016930,72.829740 divyang=False
+SIDV: Exit A3 included from mmrcl_station_detail at 19.016790,72.829890 divyang=False
+SIDV: Exit A4 included from mmrcl_station_detail at 19.016510,72.830500 divyang=False
+SIDV: Exit B1 included from mmrcl_station_detail at 19.015740,72.831720 divyang=False
+SIDV: Exit A5 included from mmrcl_station_detail at 19.015370,72.829960 divyang=False
+SIDV: Exit A1 included from mmrcl_station_detail at 19.016220,72.828900 divyang=False
+SIDV: Exit B2 included from mmrcl_station_detail at 19.015510,72.832030 divyang=False
+WOR: Exit A1 included from mmrcl_station_detail at 19.007800,72.818700 divyang=False
+WOR: Exit B1 included from mmrcl_station_detail at 19.008700,72.819200 divyang=True
+WOR: Exit B3 included from mmrcl_station_detail at 19.009300,72.819600 divyang=True
+WOR: Exit B4 included from mmrcl_station_detail at 19.008800,72.820000 divyang=False
+WOR: Exit A2 included from mmrcl_station_detail at 19.008000,72.819200 divyang=True
+WOR: Exit B2 included from mmrcl_station_detail at 19.009025,72.819337 divyang=False
+ACA: closed official gates omitted: B3, B4, B1
+ACA: Exit A2 included from mmrcl_station_detail at 18.996300,72.818400 divyang=False
+ACA: Exit B2 included from mmrcl_station_detail at 18.997700,72.817600 divyang=True
+ACA: Exit B5 included from mmrcl_station_detail at 18.997600,72.818000 divyang=False
+ACA: Exit A4 included from mmrcl_station_detail at 18.996000,72.818800 divyang=True
+ACA: Exit A3 included from mmrcl_station_detail at 18.997417,72.818134 divyang=False
+ACA: Exit A1 included from mmrcl_station_detail at 18.995932,72.818847 divyang=False
+SCMU: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance
+SCMU: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance
+SCMU: open gate 'B3' omitted — no MMRCL coordinates and no matching OSM entrance
+SCMU: open gate 'A3' omitted — no MMRCL coordinates and no matching OSM entrance
+SCMU: open gate 'A4' omitted — no MMRCL coordinates and no matching OSM entrance
+SCMU: open gate 'A6' omitted — no MMRCL coordinates and no matching OSM entrance
+MLXM: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance
+MLXM: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance
+MLXM: open gate 'B3' omitted — no MMRCL coordinates and no matching OSM entrance
+MLXM: open gate 'B5' omitted — no MMRCL coordinates and no matching OSM entrance
+MLXM: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
+MLXM: open gate 'A4' omitted — no MMRCL coordinates and no matching OSM entrance
+MCLM: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance
+MCLM: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
+MCLM: open gate 'A4' omitted — no MMRCL coordinates and no matching OSM entrance
+MCLM: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance
+MCLM: open gate 'B3' omitted — no MMRCL coordinates and no matching OSM entrance
+MCLM: open gate 'B4' omitted — no MMRCL coordinates and no matching OSM entrance
+MCLM: open gate 'A5' omitted — no MMRCL coordinates and no matching OSM entrance
+GTRM: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
+GTRM: open gate 'B1' omitted — no MMRCL coordinates and no matching OSM entrance
+GTRM: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance
+GIRG: closed official gates omitted: A1
+GIRG: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
+GIRG: open gate 'B1' omitted — no MMRCL coordinates and no matching OSM entrance
+KLBD: closed official gates omitted: A1
+KLBD: Exit B1 included from osm_entrance/13649538883 at 18.947411,72.826617 divyang=False
+KLBD: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
+CSTM: open gate 'A3' omitted — no MMRCL coordinates and no matching OSM entrance
+CSTM: open gate 'A4' omitted — no MMRCL coordinates and no matching OSM entrance
+CSTM: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance
+CSTM: open gate 'B1' omitted — no MMRCL coordinates and no matching OSM entrance
+CSTM: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance
+CSTM: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
+HUC: closed official gates omitted: B1, A4
+HUC: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance
+HUC: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
+HUC: open gate 'A3' omitted — no MMRCL coordinates and no matching OSM entrance
+HUC: Exit B2 included from osm_entrance/13464335937 at 18.934671,72.832746 divyang=False
+HUC: Exit B3 included from osm_entrance/14100567595 at 18.935497,72.833216 divyang=False
+HUC: Exit B4 included from osm_entrance/14100628906 at 18.936146,72.833937 divyang=False
+CHGM: closed official gates omitted: A3, A5
+CHGM: Exit A2 included from osm_entrance/13471766151 at 18.929731,72.825298 divyang=False
+CHGM: open gate 'A4' omitted — no MMRCL coordinates and no matching OSM entrance
+CHGM: Exit B2 included from osm_entrance/14101252987 at 18.931647,72.826641 divyang=False
+CHGM: Exit B1 included from osm_entrance/14101252997 at 18.931676,72.827252 divyang=False
+CHGM: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance
+VIDB: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance
+VIDB: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
+VIDB: open gate 'B3' omitted — no MMRCL coordinates and no matching OSM entrance
+VIDB: open gate 'B4' omitted — no MMRCL coordinates and no matching OSM entrance
+VIDB: open gate 'B5' omitted — no MMRCL coordinates and no matching OSM entrance
+VIDB: open gate 'B1' omitted — no MMRCL coordinates and no matching OSM entrance
+VIDB: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance
+VIDB: open gate 'A3' omitted — no MMRCL coordinates and no matching OSM entrance
+CUP: closed official gates omitted: B1
+CUP: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
+CUP: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance
+CUP: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance

@@ -1,8 +1,8 @@
 route_id,service_id,trip_id,trip_headsign,direction_id,shape_id
 L1,weekday,l1_full_d0_rep,Ghatkopar,0,shp_L1_0
 L1,weekday,l1_full_d1_rep,Versova,1,shp_L1_1
-L3,weekday,l3_full_d0_rep,Cuffe Parade,0,shp_L3_0
-L3,weekday,l3_full_d1_rep,Aarey JVLR,1,shp_L3_1
+L3,weekday,l3_full_d0_rep,Cuffe Parade,0,shp_L3_d0_L3_ARYJ_SB_L3_CUP_SB
+L3,weekday,l3_full_d1_rep,Aarey JVLR,1,shp_L3_d1_L3_CUP_NB_L3_ARYJ_NB
 L2A,daily,l2a_full_d0_first,Andheri West,0,shp_L2A_0
 L2A,daily,l2a_full_d0_last,Andheri West,0,shp_L2A_0
 L2A,daily,l2a_full_d1_first,Dahisar (East),1,shp_L2A_1

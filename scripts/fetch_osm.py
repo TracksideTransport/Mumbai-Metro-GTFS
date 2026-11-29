@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh the OSM extracts in data/osm/ (route geometry + station nodes).
+"""Refresh the OSM extracts in data/osm/ (route geometry, station nodes and subway entrances).
 
 Overpass instances are frequently at capacity, so several mirrors are tried.
 This script is read-only: it never writes to the OpenStreetMap API.
@@ -15,7 +15,7 @@ MIRRORS = [
     "https://overpass.private.coffee/api/interpreter",
     "https://overpass.kumi.systems/api/interpreter",
 ]
-BBOX = "18.95,72.78,19.32,73.05"
+BBOX = "18.85,72.78,19.40,73.15"  # includes Line 3 south of Churchgate
 QUERIES = {
     "routes.json": (
         f'[out:json][timeout:120];rel["route"~"subway|light_rail"]'
@@ -28,6 +28,9 @@ QUERIES = {
       node["railway"="stop"]["subway"="yes"]({BBOX});
       node["public_transport"="stop_position"]["name"]({BBOX});
     );out body;""",
+    "entrances.json": f"""[out:json][timeout:180];
+node["railway"="subway_entrance"]({BBOX});
+out body;""",
 }
 
 

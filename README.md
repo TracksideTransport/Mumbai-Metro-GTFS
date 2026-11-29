@@ -15,12 +15,12 @@
 
 A community GTFS feed for **Mumbai Metro** lines that were in passenger service on 29 November 2026: Line 1 (MMOPL), Lines 2A, 2B Phase 1, 7 and 9 Phase 1 (MMMOCL), and Line 3 Aqua (MMRCL). It uses **GTFS Fares v2**, with fare media for the paper, card and app tickets each operator actually offers. It is modelled on [Pune-Metro-GTFS](https://github.com/TracksideTransport/Pune-Metro-GTFS) and the Fares v2 approach of [Mumbai-Suburban-Rail-GTFS](https://github.com/TracksideTransport/Mumbai-Suburban-Rail-GTFS) and [Pune-Suburban-Rail-GTFS](https://github.com/TracksideTransport/Pune-Suburban-Rail-GTFS). It does not use Moovit, m-Indicator, Google or other third-party app data, and it does not reverse-engineer mobile apps.
 
-## Status of feed version `mm-20261129.1`: stops, routes, timetable, shapes and fares
+## Status of feed version `mm-20261129.2`: stops, routes, timetable, shapes and fares
 
 | Item | State |
 |---|---|
 | Agencies | **3**: MMOPL (`https://www.reliancemumbaimetro.com/`), MMMOCL (`https://www.mmmocl.co.in/`), MMRCL (`https://mmrcl.com/`). One agency per operator. |
-| Stations | **78** unique stations, **79** platforms and **1** parent station (`DAHISAR_EAST`, with Line 2A and Line 9 children). Official names from the operators; coordinates snapped to OpenStreetMap track (OSM extract 29 Nov 2026). |
+| Stations | **78** unique stations. **28** parent stations (27 Line 3 stations plus `DAHISAR_EAST`), **106** platforms, **76** Line 3 entrances (`location_type=2`). Official names from the operators. Line 3 parents use official MMRCL coordinates; platforms are snapped to the OpenStreetMap track; entrances use official gate coordinates, UTM 43N conversions, or a matching OSM `subway_entrance` (extract 29 Nov 2026). |
 | Routes | **7**: Line 1 Versova–Ghatkopar (Blue `#00AEEF`); Line 2A Dahisar (East)–Andheri (West) (Yellow `#FFC600`); Line 2B Phase 1 Chembur–Maharashtra Nagar (Mandale) (Yellow `#FFC600`); Line 3 Aarey JVLR–Cuffe Parade (Aqua `#059DB2`, official code `LN3`, 27 stations, 33.61 km); Line 7 Gundavali–Ovaripada (Red `#DA291C`); Line 9 Phase 1 Dahisar (East)–Kashigaon (Red `#DA291C`); Line 7/9 through Gundavali–Kashigaon (Red `#DA291C`). |
 | Fares | Adult single journey, every intra-network station pair: **1,920** `fare_leg_rules`, **58** `fare_products` (amounts ₹10–₹70), **6** `fare_media`, **4** networks, **4** `fare_leg_join_rules`. See [`docs/fares.md`](docs/fares.md). |
 | Timetable | **24** representative trips, **310** stop times, **20** `frequencies` rows (Line 1 and Line 3 only). MMMOCL patterns are the official first and last trains only (no headway is published). Line 1 and Line 3 use weekday frequencies; MMMOCL first/last trains are daily. Intermediate times are estimated. Details: [`data/timetables/SOURCES.md`](data/timetables/SOURCES.md). |
@@ -56,6 +56,13 @@ Taken from MMMOCL's "Network Under Operation" page and from MMRCL (Line 3 fully 
 - `rider_categories.txt`: `adult` (default). Each fare product is an adult single journey on one of those media.
 - `fare_leg_join_rules.txt`: consecutive legs on the *same* network are one effective leg (for example a Line 2A short working plus a through 2A train, or a Line 7 train plus a Line 9 train). A change between different networks (Line 1 to Line 3, or Line 2A to Line 2B) is two tickets. No `fare_transfer_rules` are defined, because those would add a second fare on top of the first.
 
+
+## Line 3 station model (parents, platforms, exits)
+
+Each Line 3 station is a GTFS parent (`location_type=1`, official MMRCL coordinates) with two platform children (`location_type=0`, one per direction: `_SB` towards Cuffe Parade, `_NB` towards Aarey JVLR) and open exits as entrances (`location_type=2`, `stop_name` like `Exit A1`). Closed official gates are omitted. 76 of 123 open official gates have a reliable location and are in the feed (64 from WGS 84 `gate_latitude`/`gate_longitude`, 4 Sahar Road gates converted from UTM zone 43N, 8 from a matching OSM subway entrance within 250 m). **47 open gates are left out** because the official payload had no usable coordinates and no OSM entrance matched the gate letter; they are listed in [`docs/line3-exits.md`](docs/line3-exits.md). Lift `from`/`to` fields were empty, so there is no `pathways.txt`.
+
+The 27 Line 3 stations were cross-checked against the public [`search-by-facility-category`](https://portal.mmrcl.com/en/api/v2/search-by-facility-category/) list: the same 27 codes and names. Two stations have a different AFC code (`VIDN`/`BNDC`, `BDRM`/`BKC`); this feed uses the portal `code` in `stop_id` and `stop_code`, which is also the station-detail URL key. The line-details endpoint is documented as a future GTFS-RT alerts source in [`docs/line3-portal-api.md`](docs/line3-portal-api.md); this feed is Schedule + Fares v2 only.
+
 ## Gaps and why
 
 1. **Stop times are estimated.** Operators publish first and last trains, and in some cases a headway, but not a public station-to-station timetable. Intermediate arrival and departure times are run along the shape at a commercial speed of 30 km/h, and arrival equals departure at every stop. Treat them as a travel-time sketch, not as a clock-face timetable.
@@ -67,6 +74,7 @@ Taken from MMMOCL's "Network Under Operation" page and from MMRCL (Line 3 fully 
 7. **Line 2B station count.** The official fare table includes Chembur and Diamond Garden (six stops); the network page still says five stations. Chembur is included because the calculator sells tickets from it.
 8. No child, return, season, concession or tourist fares. No time-varying or special fares (MMRCL's `special_fare` field is not used; the feed uses `fare_amount` only).
 9. Interchanges with Indian Railways, monorail or buses are not modelled.
+10. **47 Line 3 open exits are omitted** because they have no official WGS 84 (or convertible) coordinates and no matching OSM entrance. Closed official gates are also omitted. Bandra-Kurla Complex officially lists four platforms; the feed keeps one per direction. Details: [`docs/line3-exits.md`](docs/line3-exits.md).
 
 ## Rebuild
 
