@@ -1,133 +1,133 @@
-ARYJ: Exit A1/B1 included from osm_entrance/12307248578 at 19.130600,72.884272 divyang=True
-SEPZ: Exit A1 included from mmrcl_station_detail at 19.124677,72.872841 divyang=True
-SEPZ: Exit A2 included from mmrcl_station_detail at 19.125773,72.873261 divyang=True
-SEPZ: Exit B1 included from mmrcl_station_detail at 19.126611,72.874208 divyang=False
-SEPZ: Exit B2 included from mmrcl_station_detail at 19.125824,72.873643 divyang=False
-MIDC: Exit A1 included from mmrcl_station_detail at 19.117519,72.873421 divyang=True
-MIDC: Exit A2 included from mmrcl_station_detail at 19.117519,72.873421 divyang=False
-MIDC: Exit B1 included from mmrcl_station_detail at 19.117553,72.872935 divyang=False
-MIDC: Exit B2 included from mmrcl_station_detail at 19.117266,72.873348 divyang=False
-MNK: Exit A1 included from mmrcl_station_detail at 19.108325,72.878618 divyang=False
-MNK: Exit A2 included from mmrcl_station_detail at 19.108436,72.878289 divyang=False
-MNK: Exit B1 included from mmrcl_station_detail at 19.108674,72.878665 divyang=False
-MNK: Exit B2 included from mmrcl_station_detail at 19.108754,72.878286 divyang=False
+ARYJ: Exit A1/B1 included from osm_entrance/12307248578 at 19.130600,72.884272 divyang=True; leads to Powai, Seepz
+SEPZ: Exit A1 included from mmrcl_station_detail at 19.124677,72.872841 divyang=True; leads to SEEPZ Gate No.1, To MIDC Andheri
+SEPZ: Exit A2 included from mmrcl_station_detail at 19.125773,72.873261 divyang=True; leads to SEEPZ Bus Depot, JVLR Road
+SEPZ: Exit B1 included from mmrcl_station_detail at 19.126611,72.874208 divyang=False; leads to SEEPZ Gate No.3, MIDC Central Road
+SEPZ: Exit B2 included from mmrcl_station_detail at 19.125824,72.873643 divyang=False; leads to MIDC Central Road, Power System Operation Corporation
+MIDC: Exit A1 included from mmrcl_station_detail at 19.117519,72.873421 divyang=True; leads to Road No.16, Seepz
+MIDC: Exit A2 included from mmrcl_station_detail at 19.117519,72.873421 divyang=False; leads to Marol Gaon
+MIDC: Exit B1 included from mmrcl_station_detail at 19.117553,72.872935 divyang=False; leads to E. S. I. C, Akurti Center
+MIDC: Exit B2 included from mmrcl_station_detail at 19.117266,72.873348 divyang=False; leads to Road No.16, Seepz
+MNK: Exit A1 included from mmrcl_station_detail at 19.108325,72.878618 divyang=False; leads to Metro Blue Line. Marol Station, Andheri - Kurla Road
+MNK: Exit A2 included from mmrcl_station_detail at 19.108436,72.878289 divyang=False; leads to Andheri - Kurla Road, International Airport
+MNK: Exit B1 included from mmrcl_station_detail at 19.108674,72.878665 divyang=False; leads to Metro Blue Line. Marol Station, Pearl Academy
+MNK: Exit B2 included from mmrcl_station_detail at 19.108754,72.878286 divyang=False; leads to Marol Fire Brigade, Marol - Marushil Road
 CSIA: closed official gates omitted: B1
-CSIA: Exit A1 included from mmrcl_station_detail at 19.101761,72.874611 divyang=False
-CSIA: Exit A2 included from mmrcl_station_detail at 19.101993,72.873619 divyang=False
-SHRR: Exit A1 included from mmrcl_station_detail at 19.102111,72.866184 divyang=False
-SHRR: Exit A2 included from mmrcl_station_detail_utm43n at 19.102913,72.865139 divyang=False
-SHRR: Exit A3 included from mmrcl_station_detail_utm43n at 19.102929,72.865537 divyang=False
-SHRR: Exit A4 included from mmrcl_station_detail_utm43n at 19.102661,72.865530 divyang=False
-SHRR: Exit A5 included from mmrcl_station_detail_utm43n at 19.102644,72.865131 divyang=False
-SHRR: Exit B1 included from mmrcl_station_detail at 19.102654,72.865548 divyang=False
-CIAD: Exit A1 included from mmrcl_station_detail at 19.093523,72.853744 divyang=True
-CIAD: Exit B1 included from mmrcl_station_detail at 19.095607,72.852099 divyang=True
+CSIA: Exit A1 included from mmrcl_station_detail at 19.101761,72.874611 divyang=False; leads to Sahar Cargo, Chhatrapati Shivaji Maharaj International Airport-T2
+CSIA: Exit A2 included from mmrcl_station_detail at 19.101993,72.873619 divyang=False; leads to Sahar Cargo, Chhatrapati Shivaji Maharaj International Airport-T2
+SHRR: Exit A1 included from mmrcl_station_detail at 19.102111,72.866184 divyang=False; leads to Western Express Highway, Marol
+SHRR: Exit A2 included from mmrcl_station_detail_utm43n at 19.102913,72.865139 divyang=False; leads to Sahar Village, Sahar Cargo
+SHRR: Exit A3 included from mmrcl_station_detail_utm43n at 19.102929,72.865537 divyang=False; leads to Sahar Village, Sahar Cargo
+SHRR: Exit A4 included from mmrcl_station_detail_utm43n at 19.102661,72.865530 divyang=False; leads to Sahar Village, Chakala [J.B Nagar]
+SHRR: Exit A5 included from mmrcl_station_detail_utm43n at 19.102644,72.865131 divyang=False; leads to Sahar Village, Chakala [J.B Nagar]
+SHRR: Exit B1 included from mmrcl_station_detail at 19.102654,72.865548 divyang=False; leads to Sahar Cargo, Chakala [J.B Nagar]
+CIAD: Exit A1 included from mmrcl_station_detail at 19.093523,72.853744 divyang=True; leads to Western Express Highway, Chhatrapati Shivaji Maharaj International Airport-T1
+CIAD: Exit B1 included from mmrcl_station_detail at 19.095607,72.852099 divyang=True; leads to Milan Flyover, Vile Parle Railway Station
 STZM: closed official gates omitted: A1
-STZM: Exit A2 included from mmrcl_station_detail at 19.077721,72.846594 divyang=False
-STZM: Exit B1 included from mmrcl_station_detail at 19.079873,72.847193 divyang=True
-STZM: Exit B2 included from mmrcl_station_detail at 19.079504,72.846625 divyang=True
-VIDN: Exit A1 included from mmrcl_station_detail at 19.069764,72.849452 divyang=False
-VIDN: Exit A2 included from mmrcl_station_detail at 19.069447,72.849989 divyang=False
-VIDN: Exit B1 included from mmrcl_station_detail at 19.070371,72.849107 divyang=False
-VIDN: Exit B2 included from mmrcl_station_detail at 19.070930,72.849170 divyang=True
+STZM: Exit A2 included from mmrcl_station_detail at 19.077721,72.846594 divyang=False; leads to Hanuman Tekdi, Maratha Colony
+STZM: Exit B1 included from mmrcl_station_detail at 19.079873,72.847193 divyang=True; leads to Vakola, Kalina Military Campus
+STZM: Exit B2 included from mmrcl_station_detail at 19.079504,72.846625 divyang=True; leads to Santacruz Railway Station, Sen Nagar
+VIDN: Exit A1 included from mmrcl_station_detail at 19.069764,72.849452 divyang=False; leads to Government Colony Bandra, I. E. S Junior College
+VIDN: Exit A2 included from mmrcl_station_detail at 19.069447,72.849989 divyang=False; leads to University of Mumbai [Kalina University], Ascend International School
+VIDN: Exit B1 included from mmrcl_station_detail at 19.070371,72.849107 divyang=False; leads to Western Express Highway, Teacher's Colony
+VIDN: Exit B2 included from mmrcl_station_detail at 19.070930,72.849170 divyang=True; leads to University of Mumbai [Kalina University], Uttar Bhartiya Sangh
 BDRM: official API lists 4 platforms Platform No. 3 towards Cuffe Parade; Platform No. 2B towards Aarey JVLR; Platform No. 2A towards Aarey JVLR; Platform No. 1 towards Aarey JVLR — feed includes one platform per direction.
-BDRM: Exit A5 included from mmrcl_station_detail at 19.058520,72.855365 divyang=False
-BDRM: Exit A4 included from mmrcl_station_detail at 19.059232,72.855302 divyang=True
-BDRM: Exit A3 included from mmrcl_station_detail at 19.059426,72.854842 divyang=True
-BDRM: Exit B1 included from mmrcl_station_detail at 19.061620,72.853844 divyang=True
-BDRM: Exit A2 included from mmrcl_station_detail at 19.059830,72.855375 divyang=False
-BDRM: Exit A1 included from mmrcl_station_detail at 19.059538,72.855765 divyang=False
-DHAV: Exit A2 included from mmrcl_station_detail at 19.046304,72.849523 divyang=False
-DHAV: Exit B2 included from mmrcl_station_detail at 19.046577,72.850632 divyang=True
-DHAV: Exit B1 included from mmrcl_station_detail at 19.046302,72.851287 divyang=True
-DHAV: Exit A1 included from mmrcl_station_detail at 19.046018,72.849367 divyang=True
-SDIT: Exit B2 included from mmrcl_station_detail at 19.037430,72.842140 divyang=False
-SDIT: Exit B1 included from mmrcl_station_detail at 19.037880,72.842080 divyang=False
-SDIT: Exit A1 included from mmrcl_station_detail at 19.039510,72.841600 divyang=False
-SDIT: Exit A2 included from mmrcl_station_detail at 19.038600,72.842130 divyang=False
-SDIT: Exit B3 included from mmrcl_station_detail at 19.038180,72.842230 divyang=False
+BDRM: Exit A5 included from mmrcl_station_detail at 19.058520,72.855365 divyang=False; leads to Bandra-Kurla Complex 'E' Block, Mumbai Metropolitian Region Development Authority[MMRDA]
+BDRM: Exit A4 included from mmrcl_station_detail at 19.059232,72.855302 divyang=True; leads to ITO Junction, Family Court
+BDRM: Exit A3 included from mmrcl_station_detail at 19.059426,72.854842 divyang=True; leads to ITO Junction, Kala Nagar
+BDRM: Exit B1 included from mmrcl_station_detail at 19.061620,72.853844 divyang=True; leads to Sant Dyaneshwar Nagar, Office of District Collector, Mumbai Surburban
+BDRM: Exit A2 included from mmrcl_station_detail at 19.059830,72.855375 divyang=False; leads to Bharat Nagar, Asian Heart Institute
+BDRM: Exit A1 included from mmrcl_station_detail at 19.059538,72.855765 divyang=False; leads to Bandra-Kurla Complex 'E' Block, National Stock Exchange [NSE]
+DHAV: Exit A2 included from mmrcl_station_detail at 19.046304,72.849523 divyang=False; leads to Dharavi 60 Feet Road, Khemkar Chowk
+DHAV: Exit B2 included from mmrcl_station_detail at 19.046577,72.850632 divyang=True; leads to Leather Goods Market, Dharavi T Junction / Ganpatrao Tapase Chowk
+DHAV: Exit B1 included from mmrcl_station_detail at 19.046302,72.851287 divyang=True; leads to Sion Central Suburban Railway Station, Dharavi Bus Depot
+DHAV: Exit A1 included from mmrcl_station_detail at 19.046018,72.849367 divyang=True; leads to Dharavi 60 Feet Road, Sion Hospital & Medical College
+SDIT: Exit B2 included from mmrcl_station_detail at 19.037430,72.842140 divyang=False; leads to Hazrat Makhdoom Shah Baba Dargah, Mahim Fort
+SDIT: Exit B1 included from mmrcl_station_detail at 19.037880,72.842080 divyang=False; leads to Hazrat Fakhruddin Shah Baba Dargah, Wanjewadi
+SDIT: Exit A1 included from mmrcl_station_detail at 19.039510,72.841600 divyang=False; leads to P.D. Hinduja Hospital, Shree Shitaladevi Temple
+SDIT: Exit A2 included from mmrcl_station_detail at 19.038600,72.842130 divyang=False; leads to Paradise E Square, Mahim Railway Station
+SDIT: Exit B3 included from mmrcl_station_detail at 19.038180,72.842230 divyang=False; leads to Mahim Railway Station, St.Michal's Church
 DDRM: closed official gates omitted: B2, A1
-DDRM: Exit A3 included from mmrcl_station_detail at 19.022620,72.838330 divyang=False
-DDRM: Exit A4 included from mmrcl_station_detail at 19.023020,72.838600 divyang=False
-DDRM: Exit B3 included from mmrcl_station_detail at 19.024500,72.839920 divyang=False
-DDRM: Exit B1 included from mmrcl_station_detail at 19.024270,72.839980 divyang=False
-DDRM: Exit A2 included from mmrcl_station_detail at 19.022530,72.838400 divyang=False
-SIDV: Exit A2 included from mmrcl_station_detail at 19.016930,72.829740 divyang=False
-SIDV: Exit A3 included from mmrcl_station_detail at 19.016790,72.829890 divyang=False
-SIDV: Exit A4 included from mmrcl_station_detail at 19.016510,72.830500 divyang=False
-SIDV: Exit B1 included from mmrcl_station_detail at 19.015740,72.831720 divyang=False
-SIDV: Exit A5 included from mmrcl_station_detail at 19.015370,72.829960 divyang=False
-SIDV: Exit A1 included from mmrcl_station_detail at 19.016220,72.828900 divyang=False
-SIDV: Exit B2 included from mmrcl_station_detail at 19.015510,72.832030 divyang=False
-WOR: Exit A1 included from mmrcl_station_detail at 19.007800,72.818700 divyang=False
-WOR: Exit B1 included from mmrcl_station_detail at 19.008700,72.819200 divyang=True
-WOR: Exit B3 included from mmrcl_station_detail at 19.009300,72.819600 divyang=True
-WOR: Exit B4 included from mmrcl_station_detail at 19.008800,72.820000 divyang=False
-WOR: Exit A2 included from mmrcl_station_detail at 19.008000,72.819200 divyang=True
-WOR: Exit B2 included from mmrcl_station_detail at 19.009025,72.819337 divyang=False
+DDRM: Exit A3 included from mmrcl_station_detail at 19.022620,72.838330 divyang=False; leads to Shushrusha Hospital, Dadar Chowpatty
+DDRM: Exit A4 included from mmrcl_station_detail at 19.023020,72.838600 divyang=False; leads to Chatrapati Shivaiji Maharaj Park, Dr.Babasaheb Ambedkar (Smarak) Chaitybhoomi, Institute of Hotel Management(Catering College), Dadar
+DDRM: Exit B3 included from mmrcl_station_detail at 19.024500,72.839920 divyang=False; leads to Chatrapati Shivaiji Maharaj Park, Balasaheb Thackeray Rashtriya Smarak
+DDRM: Exit B1 included from mmrcl_station_detail at 19.024270,72.839980 divyang=False; leads to Shiv Sena Bhawan, Plaza Cinema
+DDRM: Exit A2 included from mmrcl_station_detail at 19.022530,72.838400 divyang=False; leads to Ranade Road, Dadar Railway Station
+SIDV: Exit A2 included from mmrcl_station_detail at 19.016930,72.829740 divyang=False; leads to Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya
+SIDV: Exit A3 included from mmrcl_station_detail at 19.016790,72.829890 divyang=False; leads to Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya
+SIDV: Exit A4 included from mmrcl_station_detail at 19.016510,72.830500 divyang=False; leads to Shree Siddhivinayak Mandir, Kakasaheb Gadgil Marg
+SIDV: Exit B1 included from mmrcl_station_detail at 19.015740,72.831720 divyang=False; leads to Kakasaheb Gadgil Marg, Convent Girls High School
+SIDV: Exit A5 included from mmrcl_station_detail at 19.015370,72.829960 divyang=False; leads to Ravindra Natya Mandir, Sayani Marg
+SIDV: Exit A1 included from mmrcl_station_detail at 19.016220,72.828900 divyang=False; leads to Shree Siddhivinayak Mandir, Sane Guruji Vidyalaya
+SIDV: Exit B2 included from mmrcl_station_detail at 19.015510,72.832030 divyang=False; leads to Rachna Sansad Academy, Appasaheb Marathe Marg
+WOR: Exit A1 included from mmrcl_station_detail at 19.007800,72.818700 divyang=False; leads to Worli Police Station, Maharashtra State Police Housing & Welfare Corporation Ltd
+WOR: Exit B1 included from mmrcl_station_detail at 19.008700,72.819200 divyang=True; leads to Glaxo Smith Kline
+WOR: Exit B3 included from mmrcl_station_detail at 19.009300,72.819600 divyang=True; leads to Worli Fire Station, Maharastra Riffle Association
+WOR: Exit B4 included from mmrcl_station_detail at 19.008800,72.820000 divyang=False; leads to Aditya Birla Center, BMC Pay & Park
+WOR: Exit A2 included from mmrcl_station_detail at 19.008000,72.819200 divyang=True; leads to Kamala Mills Compound, Lodha World One
+WOR: Exit B2 included from mmrcl_station_detail at 19.009025,72.819337 divyang=False; leads to Dr. Ravindra Kulkarni Chowk Sasmira
 ACA: closed official gates omitted: B3, B4, B1
-ACA: Exit A2 included from mmrcl_station_detail at 18.996300,72.818400 divyang=False
-ACA: Exit B2 included from mmrcl_station_detail at 18.997700,72.817600 divyang=True
-ACA: Exit B5 included from mmrcl_station_detail at 18.997600,72.818000 divyang=False
-ACA: Exit A4 included from mmrcl_station_detail at 18.996000,72.818800 divyang=True
-ACA: Exit A3 included from mmrcl_station_detail at 18.997417,72.818134 divyang=False
-ACA: Exit A1 included from mmrcl_station_detail at 18.995932,72.818847 divyang=False
-SCMU: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance
-SCMU: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance
-SCMU: open gate 'B3' omitted — no MMRCL coordinates and no matching OSM entrance
-SCMU: open gate 'A3' omitted — no MMRCL coordinates and no matching OSM entrance
-SCMU: open gate 'A4' omitted — no MMRCL coordinates and no matching OSM entrance
-SCMU: open gate 'A6' omitted — no MMRCL coordinates and no matching OSM entrance
-MLXM: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance
-MLXM: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance
-MLXM: open gate 'B3' omitted — no MMRCL coordinates and no matching OSM entrance
-MLXM: open gate 'B5' omitted — no MMRCL coordinates and no matching OSM entrance
-MLXM: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
-MLXM: open gate 'A4' omitted — no MMRCL coordinates and no matching OSM entrance
-MCLM: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance
-MCLM: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
-MCLM: open gate 'A4' omitted — no MMRCL coordinates and no matching OSM entrance
-MCLM: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance
-MCLM: open gate 'B3' omitted — no MMRCL coordinates and no matching OSM entrance
-MCLM: open gate 'B4' omitted — no MMRCL coordinates and no matching OSM entrance
-MCLM: open gate 'A5' omitted — no MMRCL coordinates and no matching OSM entrance
-GTRM: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
-GTRM: open gate 'B1' omitted — no MMRCL coordinates and no matching OSM entrance
-GTRM: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance
+ACA: Exit A2 included from mmrcl_station_detail at 18.996300,72.818400 divyang=False; leads to MCGM Worli Engineering Hub
+ACA: Exit B2 included from mmrcl_station_detail at 18.997700,72.817600 divyang=True; leads to Acharya Atre Chowk
+ACA: Exit B5 included from mmrcl_station_detail at 18.997600,72.818000 divyang=False; leads to Consulate General Of The Republic Of Korea [South Korea], Acharya Atre Chowk
+ACA: Exit A4 included from mmrcl_station_detail at 18.996000,72.818800 divyang=True; leads to Mahanagar Palika Yangraha Bus Stop, Ambe International Humane
+ACA: Exit A3 included from mmrcl_station_detail at 18.997417,72.818134 divyang=False; leads to Konark Empress
+ACA: Exit A1 included from mmrcl_station_detail at 18.995932,72.818847 divyang=False; leads to MCGM Engineering Hub, Nehru Science Centre
+SCMU: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Mahalaxmi Race Course, Amateur Riders' Club
+SCMU: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Nehru Science Centre, Nehru Planetarium
+SCMU: open gate 'B3' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Four Seasons Hotel, ST Peter's Cemetery
+SCMU: open gate 'A3' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Haji Usman Seth Rakhangi Chowk, Namaste Tower
+SCMU: open gate 'A4' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Haji Usman Seth Rakhangi Chowk, Mahalaxmi Sports Stadium
+SCMU: open gate 'A6' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Anand Niketan General Hospital, Famous Studio
+MLXM: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance; leads to RTO Colony, Ghas Gali Road, Belvedere Court
+MLXM: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Dhobi Ghat, Mahalaxmi Suburban Railway Station[Western]
+MLXM: open gate 'B3' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Vivarea Tower A, Bellagio Residency
+MLXM: open gate 'B5' omitted — no MMRCL coordinates and no matching OSM entrance; leads to RTO Colony, Ghas Gali Road, Agripada Police Station
+MLXM: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Agripada Police Station, Kalpatura Heights
+MLXM: open gate 'A4' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Vivarea Tower C&D, One Mahalaxmi
+MCLM: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Lamington Road, Nathani Heights
+MCLM: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Mumbai Central Suburban Railway Station [Western], Bellasis Road
+MCLM: open gate 'A4' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Mumbai Central Railway Station, Mumbai Central Suburban Railway Station [Western]
+MCLM: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Nair Hospital Dental College & Hostel, Nair Hospital
+MCLM: open gate 'B3' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Nair Hospital Dental College & Hostel, Nair Hospital
+MCLM: open gate 'B4' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Maratha Mandir, Maratha Mandir's Babasaheb Gawde Institute Of Technology
+MCLM: open gate 'A5' omitted — no MMRCL coordinates and no matching OSM entrance; leads to MSRTC Intercity Bus Depot, Jehengir Boman Behram Road
+GTRM: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Shree Babulnath Mandir, August Kranti Maiden
+GTRM: open gate 'B1' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Nana Chowk, Hanging Gardens
+GTRM: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Malabar Hills, BMC D Ward Office
 GIRG: closed official gates omitted: A1
-GIRG: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
-GIRG: open gate 'B1' omitted — no MMRCL coordinates and no matching OSM entrance
+GIRG: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Chira Bazar Mini Fire Station, Giragaon Mukya Dakhghar
+GIRG: open gate 'B1' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Giragaon Chowpatty, Kranti Nagar
 KLBD: closed official gates omitted: A1
-KLBD: Exit B1 included from osm_entrance/13649538883 at 18.947411,72.826617 divyang=False
-KLBD: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
-CSTM: open gate 'A3' omitted — no MMRCL coordinates and no matching OSM entrance
-CSTM: open gate 'A4' omitted — no MMRCL coordinates and no matching OSM entrance
-CSTM: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance
-CSTM: open gate 'B1' omitted — no MMRCL coordinates and no matching OSM entrance
-CSTM: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance
-CSTM: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
+KLBD: Exit B1 included from osm_entrance/13649538883 at 18.947411,72.826617 divyang=False; leads to Kalbadevi Temple, Zaveri Bazar
+KLBD: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance; leads to C Ward Office, S.K. Patil Garden
+CSTM: open gate 'A3' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Court of Small Cases, Bombay Gymkhana
+CSTM: open gate 'A4' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Press Club, Azad Maidan
+CSTM: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Brihanmumbai Muncipal Corporation Head Office, Chief Metropolitian Magistrate Court
+CSTM: open gate 'B1' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Cama & Albless Hospital, St. Xavier's College
+CSTM: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Metro INOX Cinema, Bombay Hospital
+CSTM: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Chhatrapati Shivaji Maharaj Terminus, Manish Market
 HUC: closed official gates omitted: B1, A4
-HUC: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance
-HUC: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
-HUC: open gate 'A3' omitted — no MMRCL coordinates and no matching OSM entrance
-HUC: Exit B2 included from osm_entrance/13464335937 at 18.934671,72.832746 divyang=False
-HUC: Exit B3 included from osm_entrance/14100567595 at 18.935497,72.833216 divyang=False
-HUC: Exit B4 included from osm_entrance/14100628906 at 18.936146,72.833937 divyang=False
+HUC: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Hutatma Memorial, Bombay High Court
+HUC: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Siddharth College Of Law, Fountain Telecom
+HUC: open gate 'A3' omitted — no MMRCL coordinates and no matching OSM entrance; leads to The J.N. Petit Library & Reading Room, The J.B. Petit High School
+HUC: Exit B2 included from osm_entrance/13464335937 at 18.934671,72.832746 divyang=False; leads to Jeevan Udyog Building, The Cathedral & John Cannon Middle School
+HUC: Exit B3 included from osm_entrance/14100567595 at 18.935497,72.833216 divyang=False; leads to Navsari Building, Bandhkam Bhavan
+HUC: Exit B4 included from osm_entrance/14100628906 at 18.936146,72.833937 divyang=False; leads to Chhatrapati Shivaji Maharaj Terminus, Bora Bazar
 CHGM: closed official gates omitted: A3, A5
-CHGM: Exit A2 included from osm_entrance/13471766151 at 18.929731,72.825298 divyang=False
-CHGM: open gate 'A4' omitted — no MMRCL coordinates and no matching OSM entrance
-CHGM: Exit B2 included from osm_entrance/14101252987 at 18.931647,72.826641 divyang=False
-CHGM: Exit B1 included from osm_entrance/14101252997 at 18.931676,72.827252 divyang=False
-CHGM: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance
-VIDB: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance
-VIDB: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
-VIDB: open gate 'B3' omitted — no MMRCL coordinates and no matching OSM entrance
-VIDB: open gate 'B4' omitted — no MMRCL coordinates and no matching OSM entrance
-VIDB: open gate 'B5' omitted — no MMRCL coordinates and no matching OSM entrance
-VIDB: open gate 'B1' omitted — no MMRCL coordinates and no matching OSM entrance
-VIDB: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance
-VIDB: open gate 'A3' omitted — no MMRCL coordinates and no matching OSM entrance
+CHGM: Exit A2 included from osm_entrance/13471766151 at 18.929731,72.825298 divyang=False; leads to Air India Building, Life Insurrance Corporation Of India
+CHGM: open gate 'A4' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Yashodhan, The Cricket Club of India Ltd[CCI]
+CHGM: Exit B2 included from osm_entrance/14101252987 at 18.931647,72.826641 divyang=False; leads to Churchgate Railway Station, Wankhede Stadium
+CHGM: Exit B1 included from osm_entrance/14101252997 at 18.931676,72.827252 divyang=False; leads to Eros Cinema, Cross Maidan
+CHGM: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Mantralaya, Petroleum House
+VIDB: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Veej Bhavan, Badhwar Park
+VIDB: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Manora - Navin Amadar Niwas, Nariman Point Fire Station
+VIDB: open gate 'B3' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Manora - Navin Amadar Niwas, Free Press Journal Marg
+VIDB: open gate 'B4' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Air India Building, National Centre Performing Arts [NCPA]
+VIDB: open gate 'B5' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Maharashtra Vidhan Bhavan, Cr2 Mall
+VIDB: open gate 'B1' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Mantralaya, New Administrative Build. Govt. of Maharashtra
+VIDB: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Sachivalaya Gymkhana, Oval Maidan
+VIDB: open gate 'A3' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Manora - Navin Amadar Niwas, Nariman Point Fire Station
 CUP: closed official gates omitted: B1
-CUP: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance
-CUP: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance
-CUP: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance
+CUP: open gate 'A2' omitted — no MMRCL coordinates and no matching OSM entrance; leads to World Trade Center, Colaba Woods Garden
+CUP: open gate 'B2' omitted — no MMRCL coordinates and no matching OSM entrance; leads to President Hotel, G.D. Somani School
+CUP: open gate 'A1' omitted — no MMRCL coordinates and no matching OSM entrance; leads to Backbay Bus Depot, Navy Nagar

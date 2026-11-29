@@ -113,6 +113,46 @@ def is_wgs84_mumbai(lat, lon):
     return 18.8 <= lat <= 19.5 and 72.7 <= lon <= 73.2
 
 
+def tidy_official(text):
+    """Keep official wording; only collapse whitespace (including around commas)."""
+    s = re.sub(r"\s+", " ", (text or "").strip())
+    s = re.sub(r"\s*,\s*", ", ", s)
+    letters = [c for c in s if c.isalpha()]
+    if letters and all(c.isupper() for c in letters):
+        # Title-case an all-caps phrase, then restore likely acronyms of 2+ letters
+        # already handled by not touching mixed-case official strings.
+        s = s.title()
+    return s
+
+
+def official_gate_destinations(gate):
+    out, seen = [], set()
+    for loc in gate.get("locations") or []:
+        raw = loc.get("location") if isinstance(loc, dict) else loc
+        text = tidy_official(raw or "")
+        if not text:
+            continue
+        key = text.casefold()
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(text)
+    return out
+
+
+def exit_name_and_desc(gate_name, dests, name_max=80):
+    """Concise stop_name; longer official landmark lists go in stop_desc."""
+    if not dests:
+        return f"Exit {gate_name}", ""
+    full = ", ".join(dests)
+    long_name = f"Exit {gate_name} – {full}"
+    if len(long_name) <= name_max:
+        return long_name, (full if len(dests) > 1 else "")
+    return f"Exit {gate_name} – {dests[0]}", full
+
+
+
+
 
 def node_ll(nid):
     n = OSM_NODES.get(int(nid))
@@ -379,9 +419,12 @@ def build_line3_hierarchy():
                         lat, lon, source = float(e["lat"]), float(e["lon"]), f"osm_entrance/{e['id']}"
                         used_ent.add(e["id"])
                         break
+            dests = official_gate_destinations(g)
+            dest_label = ", ".join(dests) if dests else ""
             if lat is None:
                 L3_ENTRANCE_NOTES.append(
                     f"{code}: open gate {gname!r} omitted — no MMRCL coordinates and no matching OSM entrance"
+                    + (f"; leads to {dest_label}" if dest_label else "; no destination given")
                 )
                 continue
             eid = f"{parent_id}_E_{gate_slug(gname)}"
@@ -391,15 +434,17 @@ def build_line3_hierarchy():
                 eid = f"{base}_{n}"
                 n += 1
             STOP_XY[eid] = (lat, lon)
+            stop_name, stop_desc = exit_name_and_desc(gname, dests)
             L3_EXTRA_STOPS.append({
-                "stop_id": eid, "name": f"Exit {gname}", "loc_type": 2,
+                "stop_id": eid, "name": stop_name, "loc_type": 2,
                 "parent": parent_id, "code": g.get("gate_code") or "",
                 "wheelchair": "1" if g.get("divyang_friendly") else "2",
-                "platform_code": "",
+                "platform_code": "", "desc": stop_desc,
             })
             L3_ENTRANCE_NOTES.append(
                 f"{code}: Exit {gname} included from {source} at {lat:.6f},{lon:.6f} "
                 f"divyang={bool(g.get('divyang_friendly'))}"
+                + (f"; leads to {dest_label}" if dest_label else "; no destination given")
             )
 
 
@@ -707,13 +752,13 @@ def main():
     areas, stop_areas = [], []
     seen_stops = set()
 
-    def add_stop(stop_id, name, loc_type, parent, code=None, wheelchair="", platform_code=""):
+    def add_stop(stop_id, name, loc_type, parent, code=None, wheelchair="", platform_code="", desc=""):
         if stop_id in seen_stops:
             return
         seen_stops.add(stop_id)
         lat, lon = STOP_XY[stop_id]
         stops_rows.append((
-            stop_id, code or "", name, f"{lat:.6f}", f"{lon:.6f}", loc_type, parent or "",
+            stop_id, code or "", name, desc or "", f"{lat:.6f}", f"{lon:.6f}", loc_type, parent or "",
             wheelchair or "", platform_code or "",
         ))
         # fare area: parents and standalone platforms get an area; child platforms
@@ -737,6 +782,7 @@ def main():
         add_stop(
             rec["stop_id"], rec["name"], rec["loc_type"], rec["parent"],
             rec.get("code") or "", rec.get("wheelchair") or "", rec.get("platform_code") or "",
+            rec.get("desc") or "",
         )
 
     # ---- transfers for official interchanges if the walk is short
@@ -1056,13 +1102,13 @@ def main():
 
     new_rows = []
     for row in stops_rows:
-        stop_id, code, name, lat, lon, loc_type, parent, wh, pcode = row
+        stop_id, code, name, desc, lat, lon, loc_type, parent, wh, pcode = row
         # Snap only boarding platforms onto the track. Parents keep official
         # (or OSM) station coordinates; entrances keep gate coordinates.
         if loc_type == 0:
             nlat, nlon = snap(float(lat), float(lon))
             STOP_XY[stop_id] = (nlat, nlon)
-            row = (stop_id, code, name, f"{nlat:.6f}", f"{nlon:.6f}", loc_type, parent, wh, pcode)
+            row = (stop_id, code, name, desc, f"{nlat:.6f}", f"{nlon:.6f}", loc_type, parent, wh, pcode)
         new_rows.append(row)
     stops_rows = new_rows
     # Recompute non-Line-3 parent centroids from snapped children (Dahisar East).
@@ -1072,9 +1118,9 @@ def main():
             STOP_XY[p["stop_id"]] = (sum(x[0] for x in xs) / len(xs), sum(x[1] for x in xs) / len(xs))
             plat, plon = STOP_XY[p["stop_id"]]
             stops_rows = [
-                (sid, code, name, f"{plat:.6f}", f"{plon:.6f}", loc, par, wh, pcode) if sid == p["stop_id"] else
-                (sid, code, name, la, lo, loc, par, wh, pcode)
-                for sid, code, name, la, lo, loc, par, wh, pcode in stops_rows
+                (sid, code, name, desc, f"{plat:.6f}", f"{plon:.6f}", loc, par, wh, pcode) if sid == p["stop_id"] else
+                (sid, code, name, desc, la, lo, loc, par, wh, pcode)
+                for sid, code, name, desc, la, lo, loc, par, wh, pcode in stops_rows
             ]
 
     # ---- write
@@ -1083,7 +1129,7 @@ def main():
     write_gtfs("routes.txt", routes,
                ["route_id", "agency_id", "route_short_name", "route_long_name", "route_type", "route_color", "route_text_color"])
     write_gtfs("stops.txt", stops_rows,
-               ["stop_id", "stop_code", "stop_name", "stop_lat", "stop_lon", "location_type", "parent_station", "wheelchair_boarding", "platform_code"])
+               ["stop_id", "stop_code", "stop_name", "stop_desc", "stop_lat", "stop_lon", "location_type", "parent_station", "wheelchair_boarding", "platform_code"])
     used_shapes = {row[5] for row in trips}
     shapes = [s for s in shapes if s[0] in used_shapes]
     write_gtfs("shapes.txt", shapes,
@@ -1138,7 +1184,7 @@ def main():
 
     notes_path = DATA / "source" / "mmrcl" / "entrance-notes.txt"
     notes_path.write_text("\n".join(L3_ENTRANCE_NOTES) + "\n", encoding="utf-8")
-    n_ent = sum(1 for r in stops_rows if r[5] == 2)
+    n_ent = sum(1 for r in stops_rows if r[6] == 2)
     n_omit = sum(1 for n in L3_ENTRANCE_NOTES if "omitted — no MMRCL" in n)
     n_closed = sum(1 for n in L3_ENTRANCE_NOTES if "closed official gates omitted" in n)
     print(f"stops {len(stops_rows)} trips {len(trips)} stop_times {len(stop_times)} "
