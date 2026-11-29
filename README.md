@@ -1,5 +1,7 @@
 # Mumbai-Metro-GTFS
 
+[![Validate GTFS](https://github.com/TracksideTransport/Mumbai-Metro-GTFS/actions/workflows/validate.yml/badge.svg)](https://github.com/TracksideTransport/Mumbai-Metro-GTFS/actions/workflows/validate.yml)
+
 > **COMMUNITY-GENERATED AND COMMUNITY-MAINTAINED. UNOFFICIAL.** This feed is compiled and maintained by volunteers. It is not produced, endorsed, verified or supported by, and not affiliated with, Mumbai Metro One Private Limited (MMOPL), Maha Mumbai Metro Operation Corporation Limited (MMMOCL), Mumbai Metro Rail Corporation Limited (MMRCL), the Mumbai Metropolitan Region Development Authority (MMRDA), or the Government of Maharashtra. Times and fares come from the operators' public websites and fare calculators, and some timetable detail is estimated where the operators do not publish it, so either may be wrong or out of date. **Always check times and fares on official channels (station counter, the operator's app or website) before you travel.**
 
 ## Community notes
