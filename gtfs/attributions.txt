@@ -1,0 +1,7 @@
+attribution_id,organization_name,is_producer,is_operator,is_authority,attribution_url
+ttx,"TracksideTransport (community-maintained, unofficial)",1,0,0,https://github.com/TracksideTransport/Mumbai-Metro-GTFS
+osm,"(c) OpenStreetMap contributors, ODbL 1.0 (stop coordinates, shapes.txt)",1,0,0,https://www.openstreetmap.org/copyright
+mmopl,"Mumbai Metro One Private Limited (operator; Line 1 timetable and official fare calculator on reliancemumbaimetro.com, retrieved 29 Nov 2026)",0,1,0,https://www.reliancemumbaimetro.com/
+mmmocl,"Maha Mumbai Metro Operation Corporation Limited (operator; Network Under Operation, Train Time Table, Fare Table / fare calculator and Fare Media pages on mmmocl.co.in, retrieved 29 Nov 2026)",0,1,0,https://www.mmmocl.co.in/
+mmrcl,"Mumbai Metro Rail Corporation Limited (operator; official website and public portal.mmrcl.com JSON used by mmrcl.com for Line 3 stations, colour, fares and press releases, retrieved 29 Nov 2026)",0,1,0,https://mmrcl.com/
+wikipedia_colors,"Wikipedia contributors, Module:Adjacent stations/Mumbai Metro, revision 1378696473 (5 Oct 2026), CC BY-SA 4.0 — Line 1 colour #00AEEF only (no official hex was found on the operator site)",1,0,0,https://en.wikipedia.org/w/index.php?title=Module:Adjacent_stations/Mumbai_Metro&oldid=1378696473

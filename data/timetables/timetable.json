@@ -1,0 +1,249 @@
+{
+  "sources": {
+    "line1_schedule": {
+      "url": "https://www.reliancemumbaimetro.com/metro-train-schedule.aspx",
+      "retrieved": "2026-11-29",
+      "text": "The first train from Versova is at 05:30 hrs and Ghatkopar at 05:30 hrs. The last train from Versova is at 23:25 hrs. The last train from Ghatkopar is at 23:50 hrs. The headway between each train on weekdays (Monday to Friday) is 3.5 minutes during peak hours and gradually increases to 7 minutes during non-peak hours. On Saturdays, Sundays and public holidays a different schedule is followed depending on commuter footfall. Timing subject to change."
+    },
+    "mmmocl_timetable": {
+      "url": "https://www.mmmocl.co.in/train-time-table",
+      "retrieved": "2026-11-29",
+      "note": "Official first and last trains only. No headway or intermediate times published."
+    },
+    "line3_website_i18n": {
+      "source": "MMRCL website (mmrcl.com) passenger home first/last widget, English i18n in the public JS bundle main.fce792ad.js, retrieved 2026-11-29",
+      "first": "First metro runs from Aarey JVLR at 05:55AM",
+      "last": "Last metro runs from Cuffe Parade at 10:30PM",
+      "old_headway_note": "The same widget still says a headway of 5 minutes and 55 seconds. That figure is older than the 2 November 2026 service increase and is not used for weekday peak."
+    },
+    "line3_press_2026-11-03": {
+      "title": "46 Additional Train services on Aqua Line from 2nd Nov -Less waiting and fast travel",
+      "date": "2026-11-03",
+      "url_page": "https://mmrcl.com (press release list /en/api/v2/press-release-list/)",
+      "document": "https://mmrcl-development.s3.amazonaws.com/media/documents/46_Additional_Train_services_on_Aqua_Line_from_2nd_Nov_-Less_waiting_and_fast_travel.docx",
+      "facts": "Weekday daily trips increased from 291 to 337 with effect from 2 November 2026. Peak-hour headway reduced from 4 minutes 50 seconds to 4 minutes 25 seconds. Weekend services continue as per a separate (unpublished here) weekend timetable. Full-section operations Aarey JVLR to Cuffe Parade."
+    },
+    "line3_ticket_window": {
+      "source": "https://portal.mmrcl.com/api/v2/metro-downtime (public, retrieved 2026-11-29)",
+      "first_ticket_time": "05:45:00",
+      "last_ticket_time": "23:15:00",
+      "note": "Ticket sales window, not necessarily first/last train times. Last ticket 23:15 is later than the website last-train figure of 22:30 from Cuffe Parade; this feed uses the published first/last train times, not the ticket window."
+    }
+  },
+  "services": {
+    "weekday": {
+      "monday": 1,
+      "tuesday": 1,
+      "wednesday": 1,
+      "thursday": 1,
+      "friday": 1,
+      "saturday": 0,
+      "sunday": 0
+    },
+    "daily": {
+      "monday": 1,
+      "tuesday": 1,
+      "wednesday": 1,
+      "thursday": 1,
+      "friday": 1,
+      "saturday": 1,
+      "sunday": 1
+    }
+  },
+  "patterns": [
+    {
+      "id": "l1_full",
+      "route_id": "L1",
+      "service_id": "weekday",
+      "station_group": "L1",
+      "direction_0_headsign": "Ghatkopar",
+      "direction_1_headsign": "Versova",
+      "first": {
+        "0": "05:30:00",
+        "1": "05:30:00"
+      },
+      "last": {
+        "0": "23:25:00",
+        "1": "23:50:00"
+      },
+      "note": "Last from Versova 23:25, last from Ghatkopar 23:50 (direction_id 1 is Ghatkopar to Versova).",
+      "frequencies": {
+        "mode": "peak_offpeak",
+        "peak_headway_secs": 210,
+        "offpeak_headway_secs": 420,
+        "peak_windows_unconfirmed": [
+          [
+            "08:00:00",
+            "11:00:00"
+          ],
+          [
+            "17:00:00",
+            "20:00:00"
+          ]
+        ],
+        "peak_windows_note": "Official source says 3.5 min peak / 7 min off-peak on weekdays but does not publish the peak-hour clock times. The windows used to expand frequencies are an unconfirmed assumption and are flagged in the README."
+      }
+    },
+    {
+      "id": "l3_full",
+      "route_id": "L3",
+      "service_id": "weekday",
+      "station_group": "L3",
+      "direction_0_headsign": "Cuffe Parade",
+      "direction_1_headsign": "Aarey JVLR",
+      "first": {
+        "0": "05:55:00",
+        "1": "05:55:00"
+      },
+      "last": {
+        "0": "22:30:00",
+        "1": "22:30:00"
+      },
+      "note": "Official widget publishes first from Aarey JVLR 05:55 and last from Cuffe Parade 22:30. The opposite first/last are not separately published; this feed uses the same clock times both ways and flags that gap.",
+      "frequencies": {
+        "mode": "peak_offpeak_fitted_to_trip_count",
+        "peak_headway_secs": 265,
+        "weekday_trips_official": 337,
+        "peak_windows_unconfirmed": [
+          [
+            "08:00:00",
+            "11:00:00"
+          ],
+          [
+            "17:00:00",
+            "21:00:00"
+          ]
+        ],
+        "note": "Peak headway 4 min 25 s is official from 2 Nov 2026. Peak clock times are not published (unconfirmed windows). Off-peak headway is fitted so weekday trips in both directions stay close to the official 337 trips."
+      }
+    },
+    {
+      "id": "l2a_full",
+      "route_id": "L2A",
+      "service_id": "daily",
+      "station_group": "L2A",
+      "direction_0_headsign": "Andheri West",
+      "direction_1_headsign": "Dahisar (East)",
+      "first": {
+        "0": "06:00:00",
+        "1": "05:55:00"
+      },
+      "last": {
+        "0": "22:35:00",
+        "1": "23:00:00"
+      },
+      "note": "First: Dahisar (East) to Andheri (West) 06:00; Andheri (West) to Dahisar (East) 05:55. Last: Dahisar (East) to Andheri (West) 22:35; Andheri (West) to Dahisar (East) 23:00. direction_id 0 follows data/stations.json L2A order (Dahisar East to Andheri West).",
+      "trips": "first_last_only"
+    },
+    {
+      "id": "l2a_dahanukarwadi_dahisar",
+      "route_id": "L2A",
+      "service_id": "daily",
+      "from_stop": "L2A_DAHANUKARWADI",
+      "to_stop": "L2A_DAHISAR_EAST",
+      "direction_0_headsign": "Dahisar (East)",
+      "direction_1_headsign": "Dahanukarwadi",
+      "first": {
+        "0": "05:55:00",
+        "1": "05:55:00"
+      },
+      "last": {
+        "0": "23:35:00",
+        "1": null
+      },
+      "note": "First both ways 05:55 (Dahanukarwadi to Dahisar East / the reverse first is also listed as 05:55). Last published only Dahisar (East) to Dahanukarwadi 23:35.",
+      "trips": "first_last_only"
+    },
+    {
+      "id": "l2a_dahanukarwadi_andheri",
+      "route_id": "L2A",
+      "service_id": "daily",
+      "from_stop": "L2A_DAHANUKARWADI",
+      "to_stop": "L2A_ANDHERI_WEST",
+      "direction_0_headsign": "Andheri West",
+      "direction_1_headsign": "Dahanukarwadi",
+      "first": {
+        "0": "05:50:00",
+        "1": null
+      },
+      "last": {
+        "0": null,
+        "1": null
+      },
+      "note": "Only a first train Dahanukarwadi to Andheri (West) 05:50 is published for this short working.",
+      "trips": "first_last_only"
+    },
+    {
+      "id": "l79_through",
+      "route_id": "L7_9",
+      "service_id": "daily",
+      "station_group": "L7_9",
+      "direction_0_headsign": "Kashigaon",
+      "direction_1_headsign": "Gundavali",
+      "first": {
+        "0": "06:00:00",
+        "1": "05:50:00"
+      },
+      "last": {
+        "0": "23:00:00",
+        "1": "22:30:00"
+      },
+      "note": "First: Gundavali to Kashigaon 06:00; Kashigaon to Gundavali 05:50. Last: Gundavali to Kashigaon 23:00; Kashigaon to Gundavali 22:30.",
+      "trips": "first_last_only"
+    },
+    {
+      "id": "l7_dahisar_gundavali",
+      "route_id": "L7",
+      "service_id": "daily",
+      "station_group": "L7_from_dahisar",
+      "direction_0_headsign": "Gundavali",
+      "direction_1_headsign": "Dahisar (East)",
+      "first": {
+        "0": "05:58:00",
+        "1": null
+      },
+      "last": {
+        "0": "22:38:00",
+        "1": null
+      },
+      "note": "First and last published only Dahisar (East) to Gundavali (05:58 / 22:38).",
+      "trips": "first_last_only"
+    },
+    {
+      "id": "l9_full",
+      "route_id": "L9",
+      "service_id": "daily",
+      "station_group": "L9",
+      "direction_0_headsign": "Kashigaon",
+      "direction_1_headsign": "Dahisar (East)",
+      "first": {
+        "0": "06:33:00",
+        "1": null
+      },
+      "last": {
+        "0": "23:33:00",
+        "1": null
+      },
+      "note": "First and last published only Dahisar (East) to Kashigaon (06:33 / 23:33).",
+      "trips": "first_last_only"
+    },
+    {
+      "id": "l2b_full",
+      "route_id": "L2B",
+      "service_id": "daily",
+      "station_group": "L2B",
+      "direction_0_headsign": "Maharashtra Nagar-Mandale",
+      "direction_1_headsign": "Chembur",
+      "first": {
+        "0": "06:00:00",
+        "1": "06:00:00"
+      },
+      "last": {
+        "0": "22:30:00",
+        "1": "22:15:00"
+      },
+      "note": "First both ways 06:00. Last: Chembur to Maharashtra Nagar - Mandale 22:30; Maharashtra Nagar - Mandale to Chembur 22:15. This feed runs the pattern over all 6 fare-table stops including Chembur.",
+      "trips": "first_last_only"
+    }
+  ]
+}

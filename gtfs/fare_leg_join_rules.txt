@@ -1,0 +1,5 @@
+from_network_id,to_network_id
+mmople_line1,mmople_line1
+mmmocl_2a79,mmmocl_2a79
+mmmocl_2b,mmmocl_2b
+mmrcl_line3,mmrcl_line3

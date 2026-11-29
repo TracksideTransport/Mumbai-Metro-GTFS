@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+release/validation/
+validator-report/
+gtfs-validator.jar
+/mumbai-metro-gtfs.zip

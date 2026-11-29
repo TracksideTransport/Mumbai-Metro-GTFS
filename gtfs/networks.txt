@@ -1,0 +1,5 @@
+network_id,network_name
+mmople_line1,Mumbai Metro Line 1 (MMOPL)
+mmmocl_2a79,"Maha Mumbai Metro Lines 2A, 7 and 9 (MMMOCL)"
+mmmocl_2b,Maha Mumbai Metro Line 2B Phase 1 (MMMOCL)
+mmrcl_line3,Mumbai Metro Line 3 Aqua (MMRCL)

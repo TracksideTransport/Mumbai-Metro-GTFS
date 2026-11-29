@@ -1,0 +1,25 @@
+route_id,service_id,trip_id,trip_headsign,direction_id,shape_id
+L1,weekday,l1_full_d0_rep,Ghatkopar,0,shp_L1_0
+L1,weekday,l1_full_d1_rep,Versova,1,shp_L1_1
+L3,weekday,l3_full_d0_rep,Cuffe Parade,0,shp_L3_0
+L3,weekday,l3_full_d1_rep,Aarey JVLR,1,shp_L3_1
+L2A,daily,l2a_full_d0_first,Andheri West,0,shp_L2A_0
+L2A,daily,l2a_full_d0_last,Andheri West,0,shp_L2A_0
+L2A,daily,l2a_full_d1_first,Dahisar (East),1,shp_L2A_1
+L2A,daily,l2a_full_d1_last,Dahisar (East),1,shp_L2A_1
+L2A,daily,l2a_dahanukarwadi_dahisar_d0_first,Dahisar (East),0,shp_L2A_d0_L2A_DAHANUKARWADI_L2A_DAHISAR_EAST
+L2A,daily,l2a_dahanukarwadi_dahisar_d0_last,Dahisar (East),0,shp_L2A_d0_L2A_DAHANUKARWADI_L2A_DAHISAR_EAST
+L2A,daily,l2a_dahanukarwadi_dahisar_d1_first,Dahanukarwadi,1,shp_L2A_d1_L2A_DAHISAR_EAST_L2A_DAHANUKARWADI
+L2A,daily,l2a_dahanukarwadi_andheri_d0_first,Andheri West,0,shp_L2A_d0_L2A_DAHANUKARWADI_L2A_ANDHERI_WEST
+L7_9,daily,l79_through_d0_first,Kashigaon,0,shp_L7_9_0
+L7_9,daily,l79_through_d0_last,Kashigaon,0,shp_L7_9_0
+L7_9,daily,l79_through_d1_first,Gundavali,1,shp_L7_9_1
+L7_9,daily,l79_through_d1_last,Gundavali,1,shp_L7_9_1
+L7,daily,l7_dahisar_gundavali_d0_first,Gundavali,0,shp_L7_0
+L7,daily,l7_dahisar_gundavali_d0_last,Gundavali,0,shp_L7_0
+L9,daily,l9_full_d0_first,Kashigaon,0,shp_L9_0
+L9,daily,l9_full_d0_last,Kashigaon,0,shp_L9_0
+L2B,daily,l2b_full_d0_first,Maharashtra Nagar-Mandale,0,shp_L2B_0
+L2B,daily,l2b_full_d0_last,Maharashtra Nagar-Mandale,0,shp_L2B_0
+L2B,daily,l2b_full_d1_first,Chembur,1,shp_L2B_1
+L2B,daily,l2b_full_d1_last,Chembur,1,shp_L2B_1

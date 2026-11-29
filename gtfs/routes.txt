@@ -1,0 +1,8 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color,route_text_color
+L1,MMOPL,1,Versova–Ghatkopar (Blue),1,00AEEF,FFFFFF
+L2A,MMMOCL,2A,Dahisar (East)–Andheri (West) (Yellow),1,FFC600,000000
+L2B,MMMOCL,2B,"Chembur–Maharashtra Nagar (Mandale) (Yellow, Phase 1)",1,FFC600,000000
+L3,MMRCL,3,Aarey JVLR–Cuffe Parade (Aqua),1,059DB2,FFFFFF
+L7,MMMOCL,7,Gundavali–Ovaripada (Red),1,DA291C,FFFFFF
+L9,MMMOCL,9,"Dahisar (East)–Kashigaon (Red, Phase 1)",1,DA291C,FFFFFF
+L7_9,MMMOCL,7/9,Gundavali–Kashigaon through service (Red),1,DA291C,FFFFFF

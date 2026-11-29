@@ -1,0 +1,176 @@
+{
+  "feed_start": "20261129",
+  "feed_end": "20271128",
+  "feed_version": "mm-20261129.1",
+  "timezone": "Asia/Kolkata",
+  "lang": "en",
+  "currency": "INR",
+  "commercial_speed_kmh": 30,
+  "agencies": [
+    {
+      "agency_id": "MMOPL",
+      "agency_name": "Mumbai Metro One Private Limited",
+      "agency_url": "https://www.reliancemumbaimetro.com/",
+      "agency_phone": ""
+    },
+    {
+      "agency_id": "MMMOCL",
+      "agency_name": "Maha Mumbai Metro Operation Corporation Limited",
+      "agency_url": "https://www.mmmocl.co.in/",
+      "agency_phone": ""
+    },
+    {
+      "agency_id": "MMRCL",
+      "agency_name": "Mumbai Metro Rail Corporation Limited",
+      "agency_url": "https://mmrcl.com/",
+      "agency_phone": ""
+    }
+  ],
+  "routes": [
+    {
+      "route_id": "L1",
+      "agency_id": "MMOPL",
+      "route_short_name": "1",
+      "route_long_name": "Versova–Ghatkopar (Blue)",
+      "route_color": "00AEEF",
+      "route_text_color": "FFFFFF",
+      "color_source": "wikipedia_adjacent_stations",
+      "color_note": "No official hex found on reliancemumbaimetro.com; Wikipedia Module:Adjacent stations/Mumbai Metro rev 1378696473 (2026-10-05), CC BY-SA, Blue = #00AEEF",
+      "network_id": "mmople_line1",
+      "osm_relations": {
+        "0": 3808111,
+        "1": 7684032
+      },
+      "official_length_km": 11.4,
+      "official_length_source": "MMMOCL Network Under Operation page (retrieved 2026-11-29) lists Line 1 as 11.4 km"
+    },
+    {
+      "route_id": "L2A",
+      "agency_id": "MMMOCL",
+      "route_short_name": "2A",
+      "route_long_name": "Dahisar (East)–Andheri (West) (Yellow)",
+      "route_color": "FFC600",
+      "route_text_color": "000000",
+      "color_source": "official_svg",
+      "color_note": "MMMOCL official line map SVG lines2a-map-for-white-bg.svg uses #ffc600 (retrieved 2026-11-29)",
+      "network_id": "mmmocl_2a79",
+      "osm_relations": {
+        "0": 13989913,
+        "1": 13989912
+      },
+      "official_length_km": 18.6,
+      "n_stations_official": 17
+    },
+    {
+      "route_id": "L2B",
+      "agency_id": "MMMOCL",
+      "route_short_name": "2B",
+      "route_long_name": "Chembur–Maharashtra Nagar (Mandale) (Yellow, Phase 1)",
+      "route_color": "FFC600",
+      "route_text_color": "000000",
+      "color_source": "official_svg",
+      "color_note": "MMMOCL official line map SVG line2b-phase1-for-white-bg.svg uses #ffc600 (retrieved 2026-11-29)",
+      "network_id": "mmmocl_2b",
+      "osm_relations": {
+        "0": 20403809,
+        "1": 20403808
+      },
+      "official_length_km": 5.58,
+      "n_stations_official_page": 5,
+      "n_stations_fare_table": 6,
+      "note": "Network Under Operation says 5 stations (Deshbhakt N.G. Acharya Udyan – Diamond Garden, Chembur to Maharashtra Nagar). The official fare calculator also lists a Chembur stop, and OSM has both Chembur and Diamond Garden on the Line 2B relation. This feed includes both (6 stops)."
+    },
+    {
+      "route_id": "L3",
+      "agency_id": "MMRCL",
+      "route_short_name": "3",
+      "route_long_name": "Aarey JVLR–Cuffe Parade (Aqua)",
+      "route_color": "059DB2",
+      "route_text_color": "FFFFFF",
+      "color_source": "official_api",
+      "color_note": "MMRCL official website API /en/api/v2/line-list/ and /en/api/v2/line-details/LN3/ field line_color #059DB2 (retrieved 2026-11-29)",
+      "network_id": "mmrcl_line3",
+      "osm_relations": {
+        "0": 7898597,
+        "1": 17876723
+      },
+      "official_length_km": 33.61,
+      "n_stations_official": 27,
+      "line_code": "LN3"
+    },
+    {
+      "route_id": "L7",
+      "agency_id": "MMMOCL",
+      "route_short_name": "7",
+      "route_long_name": "Gundavali–Ovaripada (Red)",
+      "route_color": "DA291C",
+      "route_text_color": "FFFFFF",
+      "color_source": "official_svg",
+      "color_note": "MMMOCL official line map SVG line7-map-for-white-bg.svg uses #da291c (retrieved 2026-11-29)",
+      "network_id": "mmmocl_2a79",
+      "osm_relations": {
+        "0": 13989914,
+        "1": 13989915
+      },
+      "official_length_km": 16.5,
+      "n_stations_official": 13,
+      "terminus_note": "Official Line 7 terminus is Ovaripada (not Dahisar East). Through trains continue onto Line 9."
+    },
+    {
+      "route_id": "L9",
+      "agency_id": "MMMOCL",
+      "route_short_name": "9",
+      "route_long_name": "Dahisar (East)–Kashigaon (Red, Phase 1)",
+      "route_color": "DA291C",
+      "route_text_color": "FFFFFF",
+      "color_source": "official_svg",
+      "color_note": "MMMOCL official line map SVG line9-phase1-for-white-bg.svg uses #da291c (retrieved 2026-11-29)",
+      "network_id": "mmmocl_2a79",
+      "osm_relations": {
+        "0": 20403865,
+        "1": 20403864
+      },
+      "official_length_km_phase1": 4.68,
+      "n_stations_official": 4
+    },
+    {
+      "route_id": "L7_9",
+      "agency_id": "MMMOCL",
+      "route_short_name": "7/9",
+      "route_long_name": "Gundavali–Kashigaon through service (Red)",
+      "route_color": "DA291C",
+      "route_text_color": "FFFFFF",
+      "color_source": "official_svg",
+      "color_note": "Same official red as Lines 7 and 9. Through services are listed on the MMMOCL Train Time Table (retrieved 2026-11-29).",
+      "network_id": "mmmocl_2a79",
+      "osm_relations": {
+        "0": [
+          13989914,
+          20403865
+        ],
+        "1": [
+          20403864,
+          13989915
+        ]
+      }
+    }
+  ],
+  "networks": [
+    {
+      "network_id": "mmople_line1",
+      "network_name": "Mumbai Metro Line 1 (MMOPL)"
+    },
+    {
+      "network_id": "mmmocl_2a79",
+      "network_name": "Maha Mumbai Metro Lines 2A, 7 and 9 (MMMOCL)"
+    },
+    {
+      "network_id": "mmmocl_2b",
+      "network_name": "Maha Mumbai Metro Line 2B Phase 1 (MMMOCL)"
+    },
+    {
+      "network_id": "mmrcl_line3",
+      "network_name": "Mumbai Metro Line 3 Aqua (MMRCL)"
+    }
+  ]
+}

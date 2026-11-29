@@ -1,0 +1,7 @@
+fare_media_id,fare_media_name,fare_media_type
+paper_qr,Paper QR ticket (single journey),1
+smart_card,Smart card,2
+ncmc_card,Mumbai1 (NCMC) card,2
+metroconnect3,MetroConnect3 app,4
+mumbai_one_app,Mumbai One ticketing app,4
+mobile_qr,"Mobile QR ticket (Paytm, PhonePe or WhatsApp)",4

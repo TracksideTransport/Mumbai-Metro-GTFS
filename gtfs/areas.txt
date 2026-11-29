@@ -1,0 +1,79 @@
+area_id,area_name
+DAHISAR_EAST,Dahisar (East)
+L1_VERSOVA,Versova
+L1_DN_NAGAR,DN Nagar
+L1_AZAD_NAGAR,Azad Nagar
+L1_ANDHERI,Andheri
+L1_WEH,Western Express Highway
+L1_CHAKALA,Chakala
+L1_AIRPORT_ROAD,Airport Road
+L1_MAROL_NAKA,Marol Naka
+L1_SAKI_NAKA,Saki Naka
+L1_ASALPHA,Asalpha
+L1_JAGRUTI_NAGAR,Jagruti Nagar
+L1_GHATKOPAR,Ghatkopar
+L2A_ANAND_NAGAR,Anand Nagar
+L2A_KANDARPADA,Kandarpada
+L2A_MANDAPESHWAR,Mandapeshwar - I. C. Colony
+L2A_EKSAR,Eksar
+L2A_BORIVALI_WEST,Borivali (West)
+L2A_SHIMPOLI,Shimpoli
+L2A_KANDIVALI_WEST,Kandivali (West)
+L2A_DAHANUKARWADI,Dahanukarwadi
+L2A_VALNAI,Valnai-Meeth Chowky
+L2A_MALAD_WEST,Malad West
+L2A_LOWER_MALAD,Lower Malad
+L2A_BANGUR_NAGAR,Bangur Nagar
+L2A_GOREGAON_WEST,Goregaon West
+L2A_OSHIWARA,Oshiwara
+L2A_LOWER_OSHIWARA,Lower Oshiwara
+L2A_ANDHERI_WEST,Andheri West
+L2B_CHEMBUR,Chembur
+L2B_DIAMOND_GARDEN,"Deshbhakt N.G. Acharya Udyan - Diamond Garden, Chembur"
+L2B_SHIVAJI_CHOWK,Ch. Shivaji Maharaj Chowk (Chembur)
+L2B_DEONAR,Deonar
+L2B_MANKHURD,Mankhurd
+L2B_MANDALE,Maharashtra Nagar-Mandale
+L3_ARYJ,Aarey JVLR
+L3_SEPZ,SEEPZ
+L3_MIDC,MIDC-Andheri
+L3_MNK,Marol Naka
+L3_CSIA,CSMI-Airport - T2
+L3_SHRR,Sahar Road
+L3_CIAD,CSMI Airport-T1
+L3_STZM,Santacruz Metro
+L3_VIDN,Bandra Colony
+L3_BDRM,Bandra-Kurla Complex
+L3_DHAV,Dharavi
+L3_SDIT,Shitala Devi Mandir
+L3_DDRM,Dadar Metro
+L3_SIDV,Siddhivinayak
+L3_WOR,Worli
+L3_ACA,Acharya Atre Chowk
+L3_SCMU,Science Centre
+L3_MLXM,Mahalaxmi Metro
+L3_MCLM,Jagannath Shankar Sheth Metro
+L3_GTRM,Grant Road Metro
+L3_GIRG,Girgaon
+L3_KLBD,Kalbadevi
+L3_CSTM,Chhatrapati Shivaji Maharaj Terminus Metro
+L3_HUC,Hutatma Chowk
+L3_CHGM,Churchgate Metro
+L3_VIDB,Vidhan Bhavan
+L3_CUP,Cuffe Parade
+L7_GUNDAVALI,Gundavali
+L7_MOGRA,Mogra
+L7_JOGESHWARI_EAST,Jogeshwari (East)
+L7_GOREGAON_EAST,Goregaon (East)
+L7_AAREY,Aarey
+L7_DINDOSHI,Dindoshi
+L7_KURAR,Kurar
+L7_AKURLI,Akurli
+L7_POISAR,Poisar
+L7_MAGATHANE,Magathane
+L7_DEVIPADA,Devipada
+L7_RASHTRIYA_UDYAN,Rashtriya Udyan
+L7_OVARIPADA,Ovaripada
+L9_PANDURANGWADI,Pandurangwadi
+L9_MIRAGAON,Miragaon
+L9_KASHIGAON,Kashigaon

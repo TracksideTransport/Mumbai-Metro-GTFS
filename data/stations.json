@@ -1,0 +1,503 @@
+{
+  "lines": {
+    "L1": [
+      {
+        "stop_id": "L1_VERSOVA",
+        "name": "Versova",
+        "osm_node": 623881991
+      },
+      {
+        "stop_id": "L1_DN_NAGAR",
+        "name": "DN Nagar",
+        "osm_node": 623881914
+      },
+      {
+        "stop_id": "L1_AZAD_NAGAR",
+        "name": "Azad Nagar",
+        "osm_node": 3389150482
+      },
+      {
+        "stop_id": "L1_ANDHERI",
+        "name": "Andheri",
+        "osm_node": 3389150481
+      },
+      {
+        "stop_id": "L1_WEH",
+        "name": "Western Express Highway",
+        "osm_node": 3389150483
+      },
+      {
+        "stop_id": "L1_CHAKALA",
+        "name": "Chakala",
+        "osm_node": 3389210700
+      },
+      {
+        "stop_id": "L1_AIRPORT_ROAD",
+        "name": "Airport Road",
+        "osm_node": 3175794769
+      },
+      {
+        "stop_id": "L1_MAROL_NAKA",
+        "name": "Marol Naka",
+        "osm_node": 3175794775
+      },
+      {
+        "stop_id": "L1_SAKI_NAKA",
+        "name": "Saki Naka",
+        "osm_node": 3389210701
+      },
+      {
+        "stop_id": "L1_ASALPHA",
+        "name": "Asalpha",
+        "osm_node": 3389249957
+      },
+      {
+        "stop_id": "L1_JAGRUTI_NAGAR",
+        "name": "Jagruti Nagar",
+        "osm_node": 3175794773
+      },
+      {
+        "stop_id": "L1_GHATKOPAR",
+        "name": "Ghatkopar",
+        "osm_node": 3175794772
+      }
+    ],
+    "L2A": [
+      {
+        "stop_id": "L2A_DAHISAR_EAST",
+        "name": "Dahisar (East)",
+        "osm_node": 9630752979,
+        "parent_station": "DAHISAR_EAST"
+      },
+      {
+        "stop_id": "L2A_ANAND_NAGAR",
+        "name": "Anand Nagar",
+        "osm_node": 9630642180
+      },
+      {
+        "stop_id": "L2A_KANDARPADA",
+        "name": "Kandarpada",
+        "osm_node": 9630642177,
+        "osm_name": "Rushi Sankul"
+      },
+      {
+        "stop_id": "L2A_MANDAPESHWAR",
+        "name": "Mandapeshwar - I. C. Colony",
+        "osm_node": 5777542729
+      },
+      {
+        "stop_id": "L2A_EKSAR",
+        "name": "Eksar",
+        "osm_node": 9630642174
+      },
+      {
+        "stop_id": "L2A_BORIVALI_WEST",
+        "name": "Borivali (West)",
+        "osm_node": 9495487058
+      },
+      {
+        "stop_id": "L2A_SHIMPOLI",
+        "name": "Shimpoli",
+        "osm_node": 5777542701
+      },
+      {
+        "stop_id": "L2A_KANDIVALI_WEST",
+        "name": "Kandivali (West)",
+        "osm_node": 5777542693
+      },
+      {
+        "stop_id": "L2A_DAHANUKARWADI",
+        "name": "Dahanukarwadi",
+        "osm_node": 9630642168
+      },
+      {
+        "stop_id": "L2A_VALNAI",
+        "name": "Valnai-Meeth Chowky",
+        "osm_node": 5777542679
+      },
+      {
+        "stop_id": "L2A_MALAD_WEST",
+        "name": "Malad West",
+        "osm_node": 5777542670
+      },
+      {
+        "stop_id": "L2A_LOWER_MALAD",
+        "name": "Lower Malad",
+        "osm_node": 5777542659
+      },
+      {
+        "stop_id": "L2A_BANGUR_NAGAR",
+        "name": "Bangur Nagar",
+        "osm_node": 12196197981
+      },
+      {
+        "stop_id": "L2A_GOREGAON_WEST",
+        "name": "Goregaon West",
+        "osm_node": 5777542640
+      },
+      {
+        "stop_id": "L2A_OSHIWARA",
+        "name": "Oshiwara",
+        "osm_node": 5777542631
+      },
+      {
+        "stop_id": "L2A_LOWER_OSHIWARA",
+        "name": "Lower Oshiwara",
+        "osm_node": 10576726750
+      },
+      {
+        "stop_id": "L2A_ANDHERI_WEST",
+        "name": "Andheri West",
+        "osm_node": 5777542614
+      }
+    ],
+    "L2B": [
+      {
+        "stop_id": "L2B_CHEMBUR",
+        "name": "Chembur",
+        "osm_node": 5777542438
+      },
+      {
+        "stop_id": "L2B_DIAMOND_GARDEN",
+        "name": "Deshbhakt N.G. Acharya Udyan - Diamond Garden, Chembur",
+        "osm_node": 13606518656
+      },
+      {
+        "stop_id": "L2B_SHIVAJI_CHOWK",
+        "name": "Ch. Shivaji Maharaj Chowk (Chembur)",
+        "osm_node": 5777542424
+      },
+      {
+        "stop_id": "L2B_DEONAR",
+        "name": "Deonar",
+        "osm_node": 5777542413
+      },
+      {
+        "stop_id": "L2B_MANKHURD",
+        "name": "Mankhurd",
+        "osm_node": 5777542403
+      },
+      {
+        "stop_id": "L2B_MANDALE",
+        "name": "Maharashtra Nagar-Mandale",
+        "osm_node": 13701995268
+      }
+    ],
+    "L3": [
+      {
+        "stop_id": "L3_ARYJ",
+        "name": "Aarey JVLR",
+        "stop_code": "ARYJ",
+        "afc_code": "ARYJ",
+        "osm_node": 12074903239
+      },
+      {
+        "stop_id": "L3_SEPZ",
+        "name": "SEEPZ",
+        "stop_code": "SEPZ",
+        "afc_code": "SEPZ",
+        "osm_node": 12074903238
+      },
+      {
+        "stop_id": "L3_MIDC",
+        "name": "MIDC-Andheri",
+        "stop_code": "MIDC",
+        "afc_code": "MIDC",
+        "osm_node": 12074903236
+      },
+      {
+        "stop_id": "L3_MNK",
+        "name": "Marol Naka",
+        "stop_code": "MNK",
+        "afc_code": "MNK",
+        "osm_node": 12074903233
+      },
+      {
+        "stop_id": "L3_CSIA",
+        "name": "CSMI-Airport - T2",
+        "stop_code": "CSIA",
+        "afc_code": "CSIA",
+        "osm_node": 12074903232
+      },
+      {
+        "stop_id": "L3_SHRR",
+        "name": "Sahar Road",
+        "stop_code": "SHRR",
+        "afc_code": "SHRR",
+        "osm_node": 12074903230
+      },
+      {
+        "stop_id": "L3_CIAD",
+        "name": "CSMI Airport-T1",
+        "stop_code": "CIAD",
+        "afc_code": "CIAD",
+        "osm_node": 12074903228
+      },
+      {
+        "stop_id": "L3_STZM",
+        "name": "Santacruz Metro",
+        "stop_code": "STZM",
+        "afc_code": "STZM",
+        "osm_node": 12074903226
+      },
+      {
+        "stop_id": "L3_VIDN",
+        "name": "Bandra Colony",
+        "stop_code": "VIDN",
+        "afc_code": "BNDC",
+        "osm_node": 12074903224
+      },
+      {
+        "stop_id": "L3_BDRM",
+        "name": "Bandra-Kurla Complex",
+        "stop_code": "BDRM",
+        "afc_code": "BKC",
+        "osm_node": 12074903222
+      },
+      {
+        "stop_id": "L3_DHAV",
+        "name": "Dharavi",
+        "stop_code": "DHAV",
+        "afc_code": "DHAV",
+        "osm_node": 5221297188
+      },
+      {
+        "stop_id": "L3_SDIT",
+        "name": "Shitala Devi Mandir",
+        "stop_code": "SDIT",
+        "afc_code": "SDIT",
+        "osm_node": 5221297196
+      },
+      {
+        "stop_id": "L3_DDRM",
+        "name": "Dadar Metro",
+        "stop_code": "DDRM",
+        "afc_code": "DDRM",
+        "osm_node": 5221297205
+      },
+      {
+        "stop_id": "L3_SIDV",
+        "name": "Siddhivinayak",
+        "stop_code": "SIDV",
+        "afc_code": "SIDV",
+        "osm_node": 5221295394
+      },
+      {
+        "stop_id": "L3_WOR",
+        "name": "Worli",
+        "stop_code": "WOR",
+        "afc_code": "WOR",
+        "osm_node": 5221295399
+      },
+      {
+        "stop_id": "L3_ACA",
+        "name": "Acharya Atre Chowk",
+        "stop_code": "ACA",
+        "afc_code": "ACA",
+        "osm_node": 5221297425
+      },
+      {
+        "stop_id": "L3_SCMU",
+        "name": "Science Centre",
+        "stop_code": "SCMU",
+        "afc_code": "SCMU",
+        "osm_node": 5221297427
+      },
+      {
+        "stop_id": "L3_MLXM",
+        "name": "Mahalaxmi Metro",
+        "stop_code": "MLXM",
+        "afc_code": "MLXM",
+        "osm_node": 5221297435
+      },
+      {
+        "stop_id": "L3_MCLM",
+        "name": "Jagannath Shankar Sheth Metro",
+        "stop_code": "MCLM",
+        "afc_code": "MCLM",
+        "osm_node": 5221297443
+      },
+      {
+        "stop_id": "L3_GTRM",
+        "name": "Grant Road Metro",
+        "stop_code": "GTRM",
+        "afc_code": "GTRM",
+        "osm_node": 5221297448
+      },
+      {
+        "stop_id": "L3_GIRG",
+        "name": "Girgaon",
+        "stop_code": "GIRG",
+        "afc_code": "GIRG",
+        "osm_node": 5221295402
+      },
+      {
+        "stop_id": "L3_KLBD",
+        "name": "Kalbadevi",
+        "stop_code": "KLBD",
+        "afc_code": "KLBD",
+        "osm_node": 5221297463
+      },
+      {
+        "stop_id": "L3_CSTM",
+        "name": "Chhatrapati Shivaji Maharaj Terminus Metro",
+        "stop_code": "CSTM",
+        "afc_code": "CSTM",
+        "osm_node": 13207029321
+      },
+      {
+        "stop_id": "L3_HUC",
+        "name": "Hutatma Chowk",
+        "stop_code": "HUC",
+        "afc_code": "HUC",
+        "osm_node": 5221295404
+      },
+      {
+        "stop_id": "L3_CHGM",
+        "name": "Churchgate Metro",
+        "stop_code": "CHGM",
+        "afc_code": "CHGM",
+        "osm_node": 5221297484
+      },
+      {
+        "stop_id": "L3_VIDB",
+        "name": "Vidhan Bhavan",
+        "stop_code": "VIDB",
+        "afc_code": "VIDB",
+        "osm_node": 5221297488
+      },
+      {
+        "stop_id": "L3_CUP",
+        "name": "Cuffe Parade",
+        "stop_code": "CUP",
+        "afc_code": "CUP",
+        "osm_node": 5221297495
+      }
+    ],
+    "L7": [
+      {
+        "stop_id": "L7_GUNDAVALI",
+        "name": "Gundavali",
+        "osm_node": 5220954818
+      },
+      {
+        "stop_id": "L7_MOGRA",
+        "name": "Mogra",
+        "osm_node": 5220954744
+      },
+      {
+        "stop_id": "L7_JOGESHWARI_EAST",
+        "name": "Jogeshwari (East)",
+        "osm_node": 5220954743
+      },
+      {
+        "stop_id": "L7_GOREGAON_EAST",
+        "name": "Goregaon (East)",
+        "osm_node": 5220954742
+      },
+      {
+        "stop_id": "L7_AAREY",
+        "name": "Aarey",
+        "osm_node": 5220954741
+      },
+      {
+        "stop_id": "L7_DINDOSHI",
+        "name": "Dindoshi",
+        "osm_node": 5220954738
+      },
+      {
+        "stop_id": "L7_KURAR",
+        "name": "Kurar",
+        "osm_node": 9130397819
+      },
+      {
+        "stop_id": "L7_AKURLI",
+        "name": "Akurli",
+        "osm_node": 9130397818
+      },
+      {
+        "stop_id": "L7_POISAR",
+        "name": "Poisar",
+        "osm_node": 9130397817,
+        "osm_name": "Mahindra & Mahindra"
+      },
+      {
+        "stop_id": "L7_MAGATHANE",
+        "name": "Magathane",
+        "osm_node": 5220954766
+      },
+      {
+        "stop_id": "L7_DEVIPADA",
+        "name": "Devipada",
+        "osm_node": 5220954735
+      },
+      {
+        "stop_id": "L7_RASHTRIYA_UDYAN",
+        "name": "Rashtriya Udyan",
+        "osm_node": 5220954734
+      },
+      {
+        "stop_id": "L7_OVARIPADA",
+        "name": "Ovaripada",
+        "osm_node": 5220954733
+      }
+    ],
+    "L9": [
+      {
+        "stop_id": "L9_DAHISAR_EAST",
+        "name": "Dahisar (East)",
+        "osm_node": 13702056210,
+        "parent_station": "DAHISAR_EAST"
+      },
+      {
+        "stop_id": "L9_PANDURANGWADI",
+        "name": "Pandurangwadi",
+        "osm_node": 9130240845,
+        "osm_name": "Penkarpada Gaon"
+      },
+      {
+        "stop_id": "L9_MIRAGAON",
+        "name": "Miragaon",
+        "osm_node": 5226162367
+      },
+      {
+        "stop_id": "L9_KASHIGAON",
+        "name": "Kashigaon",
+        "osm_node": 9130240848
+      }
+    ]
+  },
+  "parents": [
+    {
+      "stop_id": "DAHISAR_EAST",
+      "name": "Dahisar (East)",
+      "children": [
+        "L2A_DAHISAR_EAST",
+        "L9_DAHISAR_EAST"
+      ],
+      "note": "Line 2A and Line 9 (and through Line 7/9 trains) interchange here. Official name is the same. Children are per-line OSM platform nodes."
+    }
+  ],
+  "official_interchanges_to_consider": [
+    {
+      "a": "L1_MAROL_NAKA",
+      "b": "L3_MNK",
+      "source": "MMRCL station-detail for Marol Naka lists interchange=true; MMMOCL network page notes Line 3 connections elsewhere. Line 1 and Line 3 both have a Marol Naka station."
+    },
+    {
+      "a": "L1_WEH",
+      "b": "L7_GUNDAVALI",
+      "source": "MMMOCL Network Under Operation: Line 7 interchange 'Western Express Highway (WEH) (With Line 1)'."
+    },
+    {
+      "a": "L1_DN_NAGAR",
+      "b": "L2A_ANDHERI_WEST",
+      "source": "MMMOCL Network Under Operation: Line 2A interchange 'DN Nagar (With Line 1)'. Line 2A's official fare list has no DN Nagar stop; Andheri West / Lower Oshiwara are the nearby 2A stations."
+    },
+    {
+      "a": "L1_DN_NAGAR",
+      "b": "L2A_LOWER_OSHIWARA",
+      "source": "Same official 2A–Line 1 interchange note; pick the closer OSM station in the build."
+    }
+  ]
+}

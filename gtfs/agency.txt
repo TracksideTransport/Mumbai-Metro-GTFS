@@ -1,0 +1,4 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang
+MMOPL,Mumbai Metro One Private Limited,https://www.reliancemumbaimetro.com/,Asia/Kolkata,en
+MMMOCL,Maha Mumbai Metro Operation Corporation Limited,https://www.mmmocl.co.in/,Asia/Kolkata,en
+MMRCL,Mumbai Metro Rail Corporation Limited,https://mmrcl.com/,Asia/Kolkata,en

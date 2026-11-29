@@ -1,0 +1,8 @@
+network_id,route_id
+mmople_line1,L1
+mmmocl_2a79,L2A
+mmmocl_2b,L2B
+mmrcl_line3,L3
+mmmocl_2a79,L7
+mmmocl_2a79,L9
+mmmocl_2a79,L7_9

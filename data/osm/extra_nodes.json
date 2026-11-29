@@ -1,0 +1,190 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-29T05:17:52Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 5221295404,
+  "lat": 18.9341699,
+  "lon": 72.8325200,
+  "tags": {
+    "name": "Hutatma Chowk",
+    "name:mr": "हुतात्मा चौक",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2025-10-09",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5221297463,
+  "lat": 18.9463455,
+  "lon": 72.8272045,
+  "tags": {
+    "name": "Kalbadevi",
+    "name:en": "Kalbadevi",
+    "name:mr": "काळबादेवी",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "1",
+    "start_date": "2025-10-09",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5221297484,
+  "lat": 18.9314819,
+  "lon": 72.8269617,
+  "tags": {
+    "name": "Churchgate",
+    "name:mr": "चर्चगेट",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2025-10-09",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5221297488,
+  "lat": 18.9248087,
+  "lon": 72.8255503,
+  "tags": {
+    "name": "Vidhan Bhavan",
+    "name:mr": "विधान भवन",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2025-10-09",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5221297495,
+  "lat": 18.9135434,
+  "lon": 72.8207486,
+  "tags": {
+    "name": "Cuffe Parade",
+    "name:hi": "कफ़ परेड",
+    "name:mr": "कफ परेड",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2025-10-09",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5777542365,
+  "lat": 18.9407842,
+  "lon": 72.8318464,
+  "tags": {
+    "name": "Chhatrapati Shivaji Maharaj Terminus",
+    "name:en": "Chhatrapati Shivaji Maharaj Terminus",
+    "name:mr": "छत्रपती शिवाजी महाराज टर्मिनस",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "2",
+    "start_date": "2025-10-09",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5777542371,
+  "lat": 18.9341779,
+  "lon": 72.8325079,
+  "tags": {
+    "name": "Hutatma Chowk",
+    "name:mr": "हुतात्मा चौक",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2025-10-09",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5777542381,
+  "lat": 18.9314857,
+  "lon": 72.8269319,
+  "tags": {
+    "name": "Churchgate",
+    "name:mr": "चर्चगेट",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2025-10-09",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5777542385,
+  "lat": 18.9247501,
+  "lon": 72.8254387,
+  "tags": {
+    "name": "Vidhan Bhavan",
+    "name:mr": "विधान भवन",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2025-10-09",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5777542392,
+  "lat": 18.9135766,
+  "lon": 72.8206879,
+  "tags": {
+    "name": "Cuffe Parade",
+    "name:hi": "कफ़ परेड",
+    "name:mr": "कफ परेड",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "start_date": "2025-10-09",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8615193242,
+  "lat": 18.9463104,
+  "lon": 72.8271998,
+  "tags": {
+    "name": "Kalbadevi",
+    "name:en": "Kalbadevi",
+    "name:mr": "काळबादेवी",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "2",
+    "start_date": "2025-10-09",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13207029321,
+  "lat": 18.9408731,
+  "lon": 72.8319001,
+  "tags": {
+    "name": "Chhatrapati Shivaji Maharaj Terminus",
+    "name:en": "Chhatrapati Shivaji Maharaj Terminus",
+    "name:mr": "छत्रपती शिवाजी महाराज टर्मिनस",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "1",
+    "start_date": "2025-10-09",
+    "subway": "yes"
+  }
+}
+
+  ]
+}
